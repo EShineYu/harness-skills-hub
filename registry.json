@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-07-07T17:16:16+08:00",
+  "minimum_source_stars": 10000,
+  "skills": [
+    {
+      "slug": "systematic-debugging",
+      "name": "systematic-debugging",
+      "category": "software-engineering-development",
+      "tags": ["debugging", "root-cause", "bugs", "engineering"],
+      "source_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+      "evidence_url": "https://api.github.com/repos/obra/superpowers",
+      "stars": 248159,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/systematic-debugging",
+        "claude-code": "~/.claude/skills/systematic-debugging"
+      },
+      "skill_path": "skills/software-engineering-development/systematic-debugging",
+      "usage_doc": "docs/skills/systematic-debugging.md",
+      "status": "official"
+    },
+    {
+      "slug": "test-driven-development",
+      "name": "test-driven-development",
+      "category": "software-engineering-development",
+      "tags": ["tdd", "testing", "design", "implementation"],
+      "source_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+      "evidence_url": "https://api.github.com/repos/obra/superpowers",
+      "stars": 248159,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/test-driven-development",
+        "claude-code": "~/.claude/skills/test-driven-development"
+      },
+      "skill_path": "skills/software-engineering-development/test-driven-development",
+      "usage_doc": "docs/skills/test-driven-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "github-ci-repair",
+      "name": "github-ci-repair",
+      "category": "software-engineering-development",
+      "tags": ["github", "ci", "pull-request", "build-failure"],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23331,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/github-ci-repair",
+        "claude-code": "~/.claude/skills/github-ci-repair"
+      },
+      "skill_path": "skills/software-engineering-development/github-ci-repair",
+      "usage_doc": "docs/skills/github-ci-repair.md",
+      "status": "official",
+      "aliases": ["gh-fix-ci"]
+    },
+    {
+      "slug": "playwright-e2e-verification",
+      "name": "playwright-e2e-verification",
+      "category": "testing-qa",
+      "tags": ["playwright", "browser", "e2e", "frontend"],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/playwright",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23331,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/playwright-e2e-verification",
+        "claude-code": "~/.claude/skills/playwright-e2e-verification"
+      },
+      "skill_path": "skills/testing-qa/playwright-e2e-verification",
+      "usage_doc": "docs/skills/playwright-e2e-verification.md",
+      "status": "official",
+      "aliases": ["playwright"]
+    },
+    {
+      "slug": "webapp-testing",
+      "name": "webapp-testing",
+      "category": "testing-qa",
+      "tags": ["webapp", "browser-testing", "ux", "qa"],
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "evidence_url": "https://api.github.com/repos/anthropics/skills",
+      "stars": 159007,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/webapp-testing",
+        "claude-code": "~/.claude/skills/webapp-testing"
+      },
+      "skill_path": "skills/testing-qa/webapp-testing",
+      "usage_doc": "docs/skills/webapp-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "security-threat-modeling",
+      "name": "security-threat-modeling",
+      "category": "security",
+      "tags": ["security", "threat-model", "risk", "architecture"],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23331,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/security-threat-modeling",
+        "claude-code": "~/.claude/skills/security-threat-modeling"
+      },
+      "skill_path": "skills/security/security-threat-modeling",
+      "usage_doc": "docs/skills/security-threat-modeling.md",
+      "status": "official",
+      "aliases": ["security-threat-model"]
+    },
+    {
+      "slug": "codex-skill-creator",
+      "name": "codex-skill-creator",
+      "category": "docs-knowledge",
+      "tags": ["codex", "skills", "authoring", "documentation"],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23331,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/codex-skill-creator",
+        "claude-code": "~/.claude/skills/codex-skill-creator"
+      },
+      "skill_path": "skills/docs-knowledge/codex-skill-creator",
+      "usage_doc": "docs/skills/codex-skill-creator.md",
+      "status": "official",
+      "aliases": ["skill-creator"]
+    },
+    {
+      "slug": "mcp-builder",
+      "name": "mcp-builder",
+      "category": "devops-cloud-sre",
+      "tags": ["mcp", "tooling", "integration", "automation"],
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "evidence_url": "https://api.github.com/repos/anthropics/skills",
+      "stars": 159007,
+      "stars_checked_at": "2026-07-07T17:16:16+08:00",
+      "clients": ["codex", "claude-code", "cursor", "windsurf", "continue", "cline", "roo-code"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mcp-builder",
+        "claude-code": "~/.claude/skills/mcp-builder"
+      },
+      "skill_path": "skills/devops-cloud-sre/mcp-builder",
+      "usage_doc": "docs/skills/mcp-builder.md",
+      "status": "official"
+    }
+  ]
+}

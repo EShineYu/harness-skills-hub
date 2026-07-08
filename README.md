@@ -29,20 +29,25 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `productivity-automation` | 效率与自动化 | Productivity and automation |
 | `domain-specific` | 业务/领域专项 | Domain-specific workflows |
 
-## 首批 Skills / Initial Skills
+## Skills
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
-| `systematic-debugging` | `software-engineering-development` | 248159 | [中文/English](docs/skills/systematic-debugging.md) |
-| `test-driven-development` | `software-engineering-development` | 248159 | [中文/English](docs/skills/test-driven-development.md) |
-| `github-ci-repair` | `software-engineering-development` | 23331 | [中文/English](docs/skills/github-ci-repair.md) |
-| `playwright-e2e-verification` | `testing-qa` | 23331 | [中文/English](docs/skills/playwright-e2e-verification.md) |
-| `webapp-testing` | `testing-qa` | 159007 | [中文/English](docs/skills/webapp-testing.md) |
-| `security-threat-modeling` | `security` | 23331 | [中文/English](docs/skills/security-threat-modeling.md) |
-| `codex-skill-creator` | `docs-knowledge` | 23331 | [中文/English](docs/skills/codex-skill-creator.md) |
-| `mcp-builder` | `devops-cloud-sre` | 159007 | [中文/English](docs/skills/mcp-builder.md) |
+| `systematic-debugging` | `software-engineering-development` | 249287 | [中文/English](docs/skills/systematic-debugging.md) |
+| `test-driven-development` | `software-engineering-development` | 249287 | [中文/English](docs/skills/test-driven-development.md) |
+| `github-ci-repair` | `software-engineering-development` | 23377 | [中文/English](docs/skills/github-ci-repair.md) |
+| `playwright-e2e-verification` | `testing-qa` | 23377 | [中文/English](docs/skills/playwright-e2e-verification.md) |
+| `webapp-testing` | `testing-qa` | 159338 | [中文/English](docs/skills/webapp-testing.md) |
+| `security-threat-modeling` | `security` | 23377 | [中文/English](docs/skills/security-threat-modeling.md) |
+| `codex-skill-creator` | `docs-knowledge` | 23377 | [中文/English](docs/skills/codex-skill-creator.md) |
+| `mcp-builder` | `devops-cloud-sre` | 159338 | [中文/English](docs/skills/mcp-builder.md) |
+| `kubernetes-deployment-review` | `devops-cloud-sre` | 123475 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
+| `rag-pipeline-evaluation` | `data-ai-ml` | 141288 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
+| `storybook-component-workflow` | `product-design` | 90514 | [中文/English](docs/skills/storybook-component-workflow.md) |
+| `n8n-workflow-automation` | `productivity-automation` | 195628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
+| `postgres-schema-migration-review` | `domain-specific` | 21397 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 
-Star snapshot time: `2026-07-07T17:16:16+08:00`.
+Latest star snapshot time: `2026-07-08T17:38:23+08:00`.
 
 ## 安装 / Install
 

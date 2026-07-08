@@ -12,7 +12,7 @@
 cp -R skills/software-engineering-development/test-driven-development ~/.codex/skills/test-driven-development
 ```
 
-来源证据：`obra/superpowers`，检查时 stars 为 `248159`，时间 `2026-07-07T17:16:16+08:00`。
+来源证据：`obra/superpowers`，检查时 stars 为 `249287`，时间 `2026-07-08T17:38:23+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/software-engineering-development/test-driven-development ~/.codex/skills/test-driven-development
 ```
 
-Source evidence: `obra/superpowers`, `248159` stars at `2026-07-07T17:16:16+08:00`.
+Source evidence: `obra/superpowers`, `249287` stars at `2026-07-08T17:38:23+08:00`.

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-08T17:38:23+08:00",
+  "generated_at": "2026-07-09T17:31:53+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -59,6 +59,42 @@
       "aliases": ["gh-fix-ci"]
     },
     {
+      "slug": "nextjs-app-router-review",
+      "name": "nextjs-app-router-review",
+      "category": "software-engineering-development",
+      "tags": ["nextjs", "react", "app-router", "server-components", "frontend"],
+      "source_url": "https://github.com/vercel/next.js",
+      "evidence_url": "https://api.github.com/repos/vercel/next.js",
+      "stars": 140424,
+      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nextjs-app-router-review",
+        "claude-code": "~/.claude/skills/nextjs-app-router-review"
+      },
+      "skill_path": "skills/software-engineering-development/nextjs-app-router-review",
+      "usage_doc": "docs/skills/nextjs-app-router-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "ruff-python-quality",
+      "name": "ruff-python-quality",
+      "category": "software-engineering-development",
+      "tags": ["python", "ruff", "lint", "format", "ci"],
+      "source_url": "https://github.com/astral-sh/ruff",
+      "evidence_url": "https://api.github.com/repos/astral-sh/ruff",
+      "stars": 48483,
+      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ruff-python-quality",
+        "claude-code": "~/.claude/skills/ruff-python-quality"
+      },
+      "skill_path": "skills/software-engineering-development/ruff-python-quality",
+      "usage_doc": "docs/skills/ruff-python-quality.md",
+      "status": "official"
+    },
+    {
       "slug": "playwright-e2e-verification",
       "name": "playwright-e2e-verification",
       "category": "testing-qa",
@@ -93,6 +129,24 @@
       },
       "skill_path": "skills/testing-qa/webapp-testing",
       "usage_doc": "docs/skills/webapp-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "vitest-unit-testing",
+      "name": "vitest-unit-testing",
+      "category": "testing-qa",
+      "tags": ["vitest", "unit-testing", "mocks", "coverage", "vite"],
+      "source_url": "https://github.com/vitest-dev/vitest",
+      "evidence_url": "https://api.github.com/repos/vitest-dev/vitest",
+      "stars": 16819,
+      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vitest-unit-testing",
+        "claude-code": "~/.claude/skills/vitest-unit-testing"
+      },
+      "skill_path": "skills/testing-qa/vitest-unit-testing",
+      "usage_doc": "docs/skills/vitest-unit-testing.md",
       "status": "official"
     },
     {
@@ -170,6 +224,24 @@
       "status": "official"
     },
     {
+      "slug": "terraform-plan-review",
+      "name": "terraform-plan-review",
+      "category": "devops-cloud-sre",
+      "tags": ["terraform", "iac", "cloud", "plan", "state"],
+      "source_url": "https://github.com/hashicorp/terraform",
+      "evidence_url": "https://api.github.com/repos/hashicorp/terraform",
+      "stars": 48879,
+      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/terraform-plan-review",
+        "claude-code": "~/.claude/skills/terraform-plan-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/terraform-plan-review",
+      "usage_doc": "docs/skills/terraform-plan-review.md",
+      "status": "official"
+    },
+    {
       "slug": "rag-pipeline-evaluation",
       "name": "rag-pipeline-evaluation",
       "category": "data-ai-ml",
@@ -239,6 +311,24 @@
       },
       "skill_path": "skills/domain-specific/postgres-schema-migration-review",
       "usage_doc": "docs/skills/postgres-schema-migration-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "fastapi-service-contract-review",
+      "name": "fastapi-service-contract-review",
+      "category": "domain-specific",
+      "tags": ["fastapi", "python", "openapi", "api-contract", "backend"],
+      "source_url": "https://github.com/fastapi/fastapi",
+      "evidence_url": "https://api.github.com/repos/fastapi/fastapi",
+      "stars": 100284,
+      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/fastapi-service-contract-review",
+        "claude-code": "~/.claude/skills/fastapi-service-contract-review"
+      },
+      "skill_path": "skills/domain-specific/fastapi-service-contract-review",
+      "usage_doc": "docs/skills/fastapi-service-contract-review.md",
       "status": "official"
     }
   ]

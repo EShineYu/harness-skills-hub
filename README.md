@@ -36,18 +36,23 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `systematic-debugging` | `software-engineering-development` | 249287 | [中文/English](docs/skills/systematic-debugging.md) |
 | `test-driven-development` | `software-engineering-development` | 249287 | [中文/English](docs/skills/test-driven-development.md) |
 | `github-ci-repair` | `software-engineering-development` | 23377 | [中文/English](docs/skills/github-ci-repair.md) |
+| `nextjs-app-router-review` | `software-engineering-development` | 140424 | [中文/English](docs/skills/nextjs-app-router-review.md) |
+| `ruff-python-quality` | `software-engineering-development` | 48483 | [中文/English](docs/skills/ruff-python-quality.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23377 | [中文/English](docs/skills/playwright-e2e-verification.md) |
 | `webapp-testing` | `testing-qa` | 159338 | [中文/English](docs/skills/webapp-testing.md) |
+| `vitest-unit-testing` | `testing-qa` | 16819 | [中文/English](docs/skills/vitest-unit-testing.md) |
 | `security-threat-modeling` | `security` | 23377 | [中文/English](docs/skills/security-threat-modeling.md) |
 | `codex-skill-creator` | `docs-knowledge` | 23377 | [中文/English](docs/skills/codex-skill-creator.md) |
 | `mcp-builder` | `devops-cloud-sre` | 159338 | [中文/English](docs/skills/mcp-builder.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123475 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
+| `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `rag-pipeline-evaluation` | `data-ai-ml` | 141288 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
 | `storybook-component-workflow` | `product-design` | 90514 | [中文/English](docs/skills/storybook-component-workflow.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 195628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21397 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
+| `fastapi-service-contract-review` | `domain-specific` | 100284 | [中文/English](docs/skills/fastapi-service-contract-review.md) |
 
-Latest star snapshot time: `2026-07-08T17:38:23+08:00`.
+Latest star snapshot time: `2026-07-09T17:31:53+08:00`.
 
 ## 安装 / Install
 

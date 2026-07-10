@@ -1,18 +1,103 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-08T17:38:23+08:00",
+  "generated_at": "2026-07-10T17:32:35+08:00",
   "minimum_source_stars": 10000,
   "skills": [
+    {
+      "slug": "fastapi-service-development",
+      "name": "fastapi-service-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "fastapi",
+        "api",
+        "python",
+        "pydantic",
+        "openapi"
+      ],
+      "source_url": "https://github.com/fastapi/fastapi",
+      "evidence_url": "https://api.github.com/repos/fastapi/fastapi",
+      "stars": 100308,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/fastapi-service-development",
+        "claude-code": "~/.claude/skills/fastapi-service-development"
+      },
+      "skill_path": "skills/software-engineering-development/fastapi-service-development",
+      "usage_doc": "docs/skills/fastapi-service-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "github-ci-repair",
+      "name": "github-ci-repair",
+      "category": "software-engineering-development",
+      "tags": [
+        "github",
+        "ci",
+        "pull-request",
+        "build-failure"
+      ],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23475,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/github-ci-repair",
+        "claude-code": "~/.claude/skills/github-ci-repair"
+      },
+      "skill_path": "skills/software-engineering-development/github-ci-repair",
+      "usage_doc": "docs/skills/github-ci-repair.md",
+      "status": "official",
+      "aliases": [
+        "gh-fix-ci"
+      ]
+    },
     {
       "slug": "systematic-debugging",
       "name": "systematic-debugging",
       "category": "software-engineering-development",
-      "tags": ["debugging", "root-cause", "bugs", "engineering"],
+      "tags": [
+        "debugging",
+        "root-cause",
+        "bugs",
+        "engineering"
+      ],
       "source_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
       "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 249287,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 251334,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/systematic-debugging",
         "claude-code": "~/.claude/skills/systematic-debugging"
@@ -25,12 +110,27 @@
       "slug": "test-driven-development",
       "name": "test-driven-development",
       "category": "software-engineering-development",
-      "tags": ["tdd", "testing", "design", "implementation"],
+      "tags": [
+        "tdd",
+        "testing",
+        "design",
+        "implementation"
+      ],
       "source_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
       "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 249287,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 251334,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/test-driven-development",
         "claude-code": "~/.claude/skills/test-driven-development"
@@ -40,34 +140,30 @@
       "status": "official"
     },
     {
-      "slug": "github-ci-repair",
-      "name": "github-ci-repair",
-      "category": "software-engineering-development",
-      "tags": ["github", "ci", "pull-request", "build-failure"],
-      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
-      "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
-      "install_paths": {
-        "codex": "~/.codex/skills/github-ci-repair",
-        "claude-code": "~/.claude/skills/github-ci-repair"
-      },
-      "skill_path": "skills/software-engineering-development/github-ci-repair",
-      "usage_doc": "docs/skills/github-ci-repair.md",
-      "status": "official",
-      "aliases": ["gh-fix-ci"]
-    },
-    {
       "slug": "playwright-e2e-verification",
       "name": "playwright-e2e-verification",
       "category": "testing-qa",
-      "tags": ["playwright", "browser", "e2e", "frontend"],
+      "tags": [
+        "playwright",
+        "browser",
+        "e2e",
+        "frontend"
+      ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/playwright",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 23475,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/playwright-e2e-verification",
         "claude-code": "~/.claude/skills/playwright-e2e-verification"
@@ -75,18 +171,69 @@
       "skill_path": "skills/testing-qa/playwright-e2e-verification",
       "usage_doc": "docs/skills/playwright-e2e-verification.md",
       "status": "official",
-      "aliases": ["playwright"]
+      "aliases": [
+        "playwright"
+      ]
+    },
+    {
+      "slug": "pytest-test-suite-design",
+      "name": "pytest-test-suite-design",
+      "category": "testing-qa",
+      "tags": [
+        "pytest",
+        "python",
+        "testing",
+        "fixtures",
+        "regression"
+      ],
+      "source_url": "https://github.com/pytest-dev/pytest",
+      "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
+      "stars": 14324,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pytest-test-suite-design",
+        "claude-code": "~/.claude/skills/pytest-test-suite-design"
+      },
+      "skill_path": "skills/testing-qa/pytest-test-suite-design",
+      "usage_doc": "docs/skills/pytest-test-suite-design.md",
+      "status": "official"
     },
     {
       "slug": "webapp-testing",
       "name": "webapp-testing",
       "category": "testing-qa",
-      "tags": ["webapp", "browser-testing", "ux", "qa"],
+      "tags": [
+        "webapp",
+        "browser-testing",
+        "ux",
+        "qa"
+      ],
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
       "evidence_url": "https://api.github.com/repos/anthropics/skills",
-      "stars": 159338,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 159973,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/webapp-testing",
         "claude-code": "~/.claude/skills/webapp-testing"
@@ -96,71 +243,31 @@
       "status": "official"
     },
     {
-      "slug": "security-threat-modeling",
-      "name": "security-threat-modeling",
-      "category": "security",
-      "tags": ["security", "threat-model", "risk", "architecture"],
-      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
-      "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
-      "install_paths": {
-        "codex": "~/.codex/skills/security-threat-modeling",
-        "claude-code": "~/.claude/skills/security-threat-modeling"
-      },
-      "skill_path": "skills/security/security-threat-modeling",
-      "usage_doc": "docs/skills/security-threat-modeling.md",
-      "status": "official",
-      "aliases": ["security-threat-model"]
-    },
-    {
-      "slug": "codex-skill-creator",
-      "name": "codex-skill-creator",
-      "category": "docs-knowledge",
-      "tags": ["codex", "skills", "authoring", "documentation"],
-      "source_url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
-      "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
-      "install_paths": {
-        "codex": "~/.codex/skills/codex-skill-creator",
-        "claude-code": "~/.claude/skills/codex-skill-creator"
-      },
-      "skill_path": "skills/docs-knowledge/codex-skill-creator",
-      "usage_doc": "docs/skills/codex-skill-creator.md",
-      "status": "official",
-      "aliases": ["skill-creator"]
-    },
-    {
-      "slug": "mcp-builder",
-      "name": "mcp-builder",
-      "category": "devops-cloud-sre",
-      "tags": ["mcp", "tooling", "integration", "automation"],
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
-      "evidence_url": "https://api.github.com/repos/anthropics/skills",
-      "stars": 159338,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
-      "install_paths": {
-        "codex": "~/.codex/skills/mcp-builder",
-        "claude-code": "~/.claude/skills/mcp-builder"
-      },
-      "skill_path": "skills/devops-cloud-sre/mcp-builder",
-      "usage_doc": "docs/skills/mcp-builder.md",
-      "status": "official"
-    },
-    {
       "slug": "kubernetes-deployment-review",
       "name": "kubernetes-deployment-review",
       "category": "devops-cloud-sre",
-      "tags": ["kubernetes", "helm", "kustomize", "deployment", "sre"],
+      "tags": [
+        "kubernetes",
+        "helm",
+        "kustomize",
+        "deployment",
+        "sre"
+      ],
       "source_url": "https://github.com/kubernetes/kubernetes",
       "evidence_url": "https://api.github.com/repos/kubernetes/kubernetes",
-      "stars": 123475,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 123670,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/kubernetes-deployment-review",
         "claude-code": "~/.claude/skills/kubernetes-deployment-review"
@@ -170,15 +277,98 @@
       "status": "official"
     },
     {
+      "slug": "mcp-builder",
+      "name": "mcp-builder",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "mcp",
+        "tooling",
+        "integration",
+        "automation"
+      ],
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "evidence_url": "https://api.github.com/repos/anthropics/skills",
+      "stars": 159973,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/mcp-builder",
+        "claude-code": "~/.claude/skills/mcp-builder"
+      },
+      "skill_path": "skills/devops-cloud-sre/mcp-builder",
+      "usage_doc": "docs/skills/mcp-builder.md",
+      "status": "official"
+    },
+    {
+      "slug": "terraform-infrastructure-review",
+      "name": "terraform-infrastructure-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "terraform",
+        "iac",
+        "infrastructure",
+        "plan",
+        "cloud"
+      ],
+      "source_url": "https://github.com/hashicorp/terraform",
+      "evidence_url": "https://api.github.com/repos/hashicorp/terraform",
+      "stars": 49042,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/terraform-infrastructure-review",
+        "claude-code": "~/.claude/skills/terraform-infrastructure-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/terraform-infrastructure-review",
+      "usage_doc": "docs/skills/terraform-infrastructure-review.md",
+      "status": "official"
+    },
+    {
       "slug": "rag-pipeline-evaluation",
       "name": "rag-pipeline-evaluation",
       "category": "data-ai-ml",
-      "tags": ["rag", "langchain", "llm", "retrieval", "evaluation"],
+      "tags": [
+        "rag",
+        "langchain",
+        "llm",
+        "retrieval",
+        "evaluation"
+      ],
       "source_url": "https://github.com/langchain-ai/langchain",
       "evidence_url": "https://api.github.com/repos/langchain-ai/langchain",
-      "stars": 141288,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 141453,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/rag-pipeline-evaluation",
         "claude-code": "~/.claude/skills/rag-pipeline-evaluation"
@@ -188,15 +378,171 @@
       "status": "official"
     },
     {
+      "slug": "security-threat-modeling",
+      "name": "security-threat-modeling",
+      "category": "security",
+      "tags": [
+        "security",
+        "threat-model",
+        "risk",
+        "architecture"
+      ],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23475,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/security-threat-modeling",
+        "claude-code": "~/.claude/skills/security-threat-modeling"
+      },
+      "skill_path": "skills/security/security-threat-modeling",
+      "usage_doc": "docs/skills/security-threat-modeling.md",
+      "status": "official",
+      "aliases": [
+        "security-threat-model"
+      ]
+    },
+    {
+      "slug": "supabase-rls-policy-review",
+      "name": "supabase-rls-policy-review",
+      "category": "security",
+      "tags": [
+        "supabase",
+        "postgresql",
+        "rls",
+        "security",
+        "multi-tenant"
+      ],
+      "source_url": "https://github.com/supabase/supabase",
+      "evidence_url": "https://api.github.com/repos/supabase/supabase",
+      "stars": 106086,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/supabase-rls-policy-review",
+        "claude-code": "~/.claude/skills/supabase-rls-policy-review"
+      },
+      "skill_path": "skills/security/supabase-rls-policy-review",
+      "usage_doc": "docs/skills/supabase-rls-policy-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "codex-skill-creator",
+      "name": "codex-skill-creator",
+      "category": "docs-knowledge",
+      "tags": [
+        "codex",
+        "skills",
+        "authoring",
+        "documentation"
+      ],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23475,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/codex-skill-creator",
+        "claude-code": "~/.claude/skills/codex-skill-creator"
+      },
+      "skill_path": "skills/docs-knowledge/codex-skill-creator",
+      "usage_doc": "docs/skills/codex-skill-creator.md",
+      "status": "official",
+      "aliases": [
+        "skill-creator"
+      ]
+    },
+    {
+      "slug": "docusaurus-docs-site-maintenance",
+      "name": "docusaurus-docs-site-maintenance",
+      "category": "docs-knowledge",
+      "tags": [
+        "docusaurus",
+        "documentation",
+        "mdx",
+        "docs-site",
+        "navigation"
+      ],
+      "source_url": "https://github.com/facebook/docusaurus",
+      "evidence_url": "https://api.github.com/repos/facebook/docusaurus",
+      "stars": 65555,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/docusaurus-docs-site-maintenance",
+        "claude-code": "~/.claude/skills/docusaurus-docs-site-maintenance"
+      },
+      "skill_path": "skills/docs-knowledge/docusaurus-docs-site-maintenance",
+      "usage_doc": "docs/skills/docusaurus-docs-site-maintenance.md",
+      "status": "official"
+    },
+    {
       "slug": "storybook-component-workflow",
       "name": "storybook-component-workflow",
       "category": "product-design",
-      "tags": ["storybook", "components", "design-system", "accessibility", "visual-regression"],
+      "tags": [
+        "storybook",
+        "components",
+        "design-system",
+        "accessibility",
+        "visual-regression"
+      ],
       "source_url": "https://github.com/storybookjs/storybook",
       "evidence_url": "https://api.github.com/repos/storybookjs/storybook",
-      "stars": 90514,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 90645,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/storybook-component-workflow",
         "claude-code": "~/.claude/skills/storybook-component-workflow"
@@ -209,12 +555,28 @@
       "slug": "n8n-workflow-automation",
       "name": "n8n-workflow-automation",
       "category": "productivity-automation",
-      "tags": ["n8n", "workflow", "automation", "webhook", "operations"],
+      "tags": [
+        "n8n",
+        "workflow",
+        "automation",
+        "webhook",
+        "operations"
+      ],
       "source_url": "https://github.com/n8n-io/n8n",
       "evidence_url": "https://api.github.com/repos/n8n-io/n8n",
-      "stars": 195628,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 195914,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/n8n-workflow-automation",
         "claude-code": "~/.claude/skills/n8n-workflow-automation"
@@ -227,12 +589,28 @@
       "slug": "postgres-schema-migration-review",
       "name": "postgres-schema-migration-review",
       "category": "domain-specific",
-      "tags": ["postgresql", "database", "schema", "migration", "indexes"],
+      "tags": [
+        "postgresql",
+        "database",
+        "schema",
+        "migration",
+        "indexes"
+      ],
       "source_url": "https://github.com/postgres/postgres",
       "evidence_url": "https://api.github.com/repos/postgres/postgres",
-      "stars": 21397,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "stars": 21422,
+      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
         "codex": "~/.codex/skills/postgres-schema-migration-review",
         "claude-code": "~/.claude/skills/postgres-schema-migration-review"

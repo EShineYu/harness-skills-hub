@@ -12,7 +12,7 @@
 cp -R skills/security/supabase-rls-policy-review ~/.codex/skills/supabase-rls-policy-review
 ```
 
-来源证据：`supabase/supabase`，检查时 stars 为 `106086`，时间 `2026-07-10T17:32:35+08:00`。
+来源证据：`supabase/supabase`，检查时 stars 为 `106144`，时间 `2026-07-11T17:34:55+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/security/supabase-rls-policy-review ~/.codex/skills/supabase-rls-policy-review
 ```
 
-Source evidence: `supabase/supabase`, `106086` stars at `2026-07-10T17:32:35+08:00`.
+Source evidence: `supabase/supabase`, `106144` stars at `2026-07-11T17:34:55+08:00`.

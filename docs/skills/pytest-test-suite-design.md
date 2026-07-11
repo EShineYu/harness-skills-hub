@@ -12,7 +12,7 @@
 cp -R skills/testing-qa/pytest-test-suite-design ~/.codex/skills/pytest-test-suite-design
 ```
 
-来源证据：`pytest-dev/pytest`，检查时 stars 为 `14324`，时间 `2026-07-10T17:32:35+08:00`。
+来源证据：`pytest-dev/pytest`，检查时 stars 为 `14325`，时间 `2026-07-11T17:34:55+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/testing-qa/pytest-test-suite-design ~/.codex/skills/pytest-test-suite-design
 ```
 
-Source evidence: `pytest-dev/pytest`, `14324` stars at `2026-07-10T17:32:35+08:00`.
+Source evidence: `pytest-dev/pytest`, `14325` stars at `2026-07-11T17:34:55+08:00`.

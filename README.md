@@ -51,8 +51,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `n8n-workflow-automation` | `productivity-automation` | 195628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21397 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 | `fastapi-service-contract-review` | `domain-specific` | 100284 | [中文/English](docs/skills/fastapi-service-contract-review.md) |
+| `eslint-javascript-quality` | `software-engineering-development` | 27508 | [中文/English](docs/skills/eslint-javascript-quality.md) |
+| `pytest-python-testing` | `testing-qa` | 14339 | [中文/English](docs/skills/pytest-python-testing.md) |
+| `semgrep-security-scanning` | `security` | 15845 | [中文/English](docs/skills/semgrep-security-scanning.md) |
+| `docker-compose-environment-review` | `devops-cloud-sre` | 37788 | [中文/English](docs/skills/docker-compose-environment-review.md) |
+| `pandas-data-analysis` | `data-ai-ml` | 49169 | [中文/English](docs/skills/pandas-data-analysis.md) |
+| `tailwindcss-ui-styling` | `product-design` | 95954 | [中文/English](docs/skills/tailwindcss-ui-styling.md) |
 
-Latest star snapshot time: `2026-07-09T17:31:53+08:00`.
+Latest star snapshot time: `2026-07-12T17:33:58+08:00`.
 
 ## 安装 / Install
 

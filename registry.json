@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-09T17:31:53+08:00",
+  "generated_at": "2026-07-12T17:33:58+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -329,6 +329,114 @@
       },
       "skill_path": "skills/domain-specific/fastapi-service-contract-review",
       "usage_doc": "docs/skills/fastapi-service-contract-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "eslint-javascript-quality",
+      "name": "eslint-javascript-quality",
+      "category": "software-engineering-development",
+      "tags": ["javascript", "typescript", "eslint", "lint", "flat-config", "ci"],
+      "source_url": "https://github.com/eslint/eslint",
+      "evidence_url": "https://api.github.com/repos/eslint/eslint",
+      "stars": 27508,
+      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/eslint-javascript-quality",
+        "claude-code": "~/.claude/skills/eslint-javascript-quality"
+      },
+      "skill_path": "skills/software-engineering-development/eslint-javascript-quality",
+      "usage_doc": "docs/skills/eslint-javascript-quality.md",
+      "status": "official"
+    },
+    {
+      "slug": "pytest-python-testing",
+      "name": "pytest-python-testing",
+      "category": "testing-qa",
+      "tags": ["python", "pytest", "unit-testing", "fixtures", "coverage"],
+      "source_url": "https://github.com/pytest-dev/pytest",
+      "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
+      "stars": 14339,
+      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pytest-python-testing",
+        "claude-code": "~/.claude/skills/pytest-python-testing"
+      },
+      "skill_path": "skills/testing-qa/pytest-python-testing",
+      "usage_doc": "docs/skills/pytest-python-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "semgrep-security-scanning",
+      "name": "semgrep-security-scanning",
+      "category": "security",
+      "tags": ["security", "semgrep", "static-analysis", "sast", "ci"],
+      "source_url": "https://github.com/semgrep/semgrep",
+      "evidence_url": "https://api.github.com/repos/semgrep/semgrep",
+      "stars": 15845,
+      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/semgrep-security-scanning",
+        "claude-code": "~/.claude/skills/semgrep-security-scanning"
+      },
+      "skill_path": "skills/security/semgrep-security-scanning",
+      "usage_doc": "docs/skills/semgrep-security-scanning.md",
+      "status": "official"
+    },
+    {
+      "slug": "docker-compose-environment-review",
+      "name": "docker-compose-environment-review",
+      "category": "devops-cloud-sre",
+      "tags": ["docker", "compose", "containers", "development-environment", "sre"],
+      "source_url": "https://github.com/docker/compose",
+      "evidence_url": "https://api.github.com/repos/docker/compose",
+      "stars": 37788,
+      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docker-compose-environment-review",
+        "claude-code": "~/.claude/skills/docker-compose-environment-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/docker-compose-environment-review",
+      "usage_doc": "docs/skills/docker-compose-environment-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "pandas-data-analysis",
+      "name": "pandas-data-analysis",
+      "category": "data-ai-ml",
+      "tags": ["python", "pandas", "data-analysis", "tabular-data", "reporting"],
+      "source_url": "https://github.com/pandas-dev/pandas",
+      "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
+      "stars": 49169,
+      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pandas-data-analysis",
+        "claude-code": "~/.claude/skills/pandas-data-analysis"
+      },
+      "skill_path": "skills/data-ai-ml/pandas-data-analysis",
+      "usage_doc": "docs/skills/pandas-data-analysis.md",
+      "status": "official"
+    },
+    {
+      "slug": "tailwindcss-ui-styling",
+      "name": "tailwindcss-ui-styling",
+      "category": "product-design",
+      "tags": ["tailwindcss", "css", "frontend", "responsive-design", "design-system"],
+      "source_url": "https://github.com/tailwindlabs/tailwindcss",
+      "evidence_url": "https://api.github.com/repos/tailwindlabs/tailwindcss",
+      "stars": 95954,
+      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tailwindcss-ui-styling",
+        "claude-code": "~/.claude/skills/tailwindcss-ui-styling"
+      },
+      "skill_path": "skills/product-design/tailwindcss-ui-styling",
+      "usage_doc": "docs/skills/tailwindcss-ui-styling.md",
       "status": "official"
     }
   ]

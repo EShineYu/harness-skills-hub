@@ -57,8 +57,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-compose-environment-review` | `devops-cloud-sre` | 37788 | [中文/English](docs/skills/docker-compose-environment-review.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49169 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `tailwindcss-ui-styling` | `product-design` | 95954 | [中文/English](docs/skills/tailwindcss-ui-styling.md) |
+| `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
+| `tanstack-query-state-review` | `software-engineering-development` | 49980 | [中文/English](docs/skills/tanstack-query-state-review.md) |
+| `trivy-vulnerability-scanning` | `security` | 36892 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
+| `mermaid-diagram-documentation` | `docs-knowledge` | 89201 | [中文/English](docs/skills/mermaid-diagram-documentation.md) |
+| `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
+| `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 
-Latest star snapshot time: `2026-07-12T17:33:58+08:00`.
+Latest star snapshot time: `2026-07-13T17:33:37+08:00`.
 
 ## 安装 / Install
 

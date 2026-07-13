@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-12T17:33:58+08:00",
+  "generated_at": "2026-07-13T17:33:37+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -437,6 +437,115 @@
       },
       "skill_path": "skills/product-design/tailwindcss-ui-styling",
       "usage_doc": "docs/skills/tailwindcss-ui-styling.md",
+      "status": "official"
+    },
+    {
+      "slug": "zod-schema-validation",
+      "name": "zod-schema-validation",
+      "category": "software-engineering-development",
+      "tags": ["typescript", "zod", "schema", "validation", "api-contract"],
+      "source_url": "https://github.com/colinhacks/zod",
+      "evidence_url": "https://api.github.com/repos/colinhacks/zod",
+      "stars": 43249,
+      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/zod-schema-validation",
+        "claude-code": "~/.claude/skills/zod-schema-validation"
+      },
+      "skill_path": "skills/software-engineering-development/zod-schema-validation",
+      "usage_doc": "docs/skills/zod-schema-validation.md",
+      "status": "official"
+    },
+    {
+      "slug": "tanstack-query-state-review",
+      "name": "tanstack-query-state-review",
+      "category": "software-engineering-development",
+      "tags": ["typescript", "tanstack-query", "react-query", "server-state", "frontend"],
+      "source_url": "https://github.com/TanStack/query",
+      "evidence_url": "https://api.github.com/repos/TanStack/query",
+      "stars": 49980,
+      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tanstack-query-state-review",
+        "claude-code": "~/.claude/skills/tanstack-query-state-review"
+      },
+      "skill_path": "skills/software-engineering-development/tanstack-query-state-review",
+      "usage_doc": "docs/skills/tanstack-query-state-review.md",
+      "status": "official",
+      "aliases": ["react-query-state-review"]
+    },
+    {
+      "slug": "trivy-vulnerability-scanning",
+      "name": "trivy-vulnerability-scanning",
+      "category": "security",
+      "tags": ["security", "trivy", "vulnerability-scanning", "containers", "sbom", "ci"],
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "evidence_url": "https://api.github.com/repos/aquasecurity/trivy",
+      "stars": 36892,
+      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/trivy-vulnerability-scanning",
+        "claude-code": "~/.claude/skills/trivy-vulnerability-scanning"
+      },
+      "skill_path": "skills/security/trivy-vulnerability-scanning",
+      "usage_doc": "docs/skills/trivy-vulnerability-scanning.md",
+      "status": "official"
+    },
+    {
+      "slug": "mermaid-diagram-documentation",
+      "name": "mermaid-diagram-documentation",
+      "category": "docs-knowledge",
+      "tags": ["documentation", "mermaid", "diagrams", "architecture", "markdown"],
+      "source_url": "https://github.com/mermaid-js/mermaid",
+      "evidence_url": "https://api.github.com/repos/mermaid-js/mermaid",
+      "stars": 89201,
+      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mermaid-diagram-documentation",
+        "claude-code": "~/.claude/skills/mermaid-diagram-documentation"
+      },
+      "skill_path": "skills/docs-knowledge/mermaid-diagram-documentation",
+      "usage_doc": "docs/skills/mermaid-diagram-documentation.md",
+      "status": "official"
+    },
+    {
+      "slug": "ansible-automation-review",
+      "name": "ansible-automation-review",
+      "category": "productivity-automation",
+      "tags": ["ansible", "automation", "playbooks", "deployment", "idempotency"],
+      "source_url": "https://github.com/ansible/ansible",
+      "evidence_url": "https://api.github.com/repos/ansible/ansible",
+      "stars": 69656,
+      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ansible-automation-review",
+        "claude-code": "~/.claude/skills/ansible-automation-review"
+      },
+      "skill_path": "skills/productivity-automation/ansible-automation-review",
+      "usage_doc": "docs/skills/ansible-automation-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "jupyter-notebook-reproducibility",
+      "name": "jupyter-notebook-reproducibility",
+      "category": "data-ai-ml",
+      "tags": ["jupyter", "notebooks", "reproducibility", "data-analysis", "ml"],
+      "source_url": "https://github.com/jupyter/notebook",
+      "evidence_url": "https://api.github.com/repos/jupyter/notebook",
+      "stars": 13241,
+      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/jupyter-notebook-reproducibility",
+        "claude-code": "~/.claude/skills/jupyter-notebook-reproducibility"
+      },
+      "skill_path": "skills/data-ai-ml/jupyter-notebook-reproducibility",
+      "usage_doc": "docs/skills/jupyter-notebook-reproducibility.md",
       "status": "official"
     }
   ]

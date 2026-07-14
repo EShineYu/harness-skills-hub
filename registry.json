@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-13T17:33:37+08:00",
+  "generated_at": "2026-07-14T17:34:52+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -546,6 +546,114 @@
       },
       "skill_path": "skills/data-ai-ml/jupyter-notebook-reproducibility",
       "usage_doc": "docs/skills/jupyter-notebook-reproducibility.md",
+      "status": "official"
+    },
+    {
+      "slug": "cypress-e2e-testing",
+      "name": "cypress-e2e-testing",
+      "category": "testing-qa",
+      "tags": ["cypress", "e2e", "component-testing", "browser", "ci"],
+      "source_url": "https://github.com/cypress-io/cypress",
+      "evidence_url": "https://api.github.com/repos/cypress-io/cypress",
+      "stars": 50680,
+      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/cypress-e2e-testing",
+        "claude-code": "~/.claude/skills/cypress-e2e-testing"
+      },
+      "skill_path": "skills/testing-qa/cypress-e2e-testing",
+      "usage_doc": "docs/skills/cypress-e2e-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "react-hook-form-review",
+      "name": "react-hook-form-review",
+      "category": "software-engineering-development",
+      "tags": ["react", "forms", "validation", "frontend", "state"],
+      "source_url": "https://github.com/react-hook-form/react-hook-form",
+      "evidence_url": "https://api.github.com/repos/react-hook-form/react-hook-form",
+      "stars": 44792,
+      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/react-hook-form-review",
+        "claude-code": "~/.claude/skills/react-hook-form-review"
+      },
+      "skill_path": "skills/software-engineering-development/react-hook-form-review",
+      "usage_doc": "docs/skills/react-hook-form-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "prometheus-alerting-review",
+      "name": "prometheus-alerting-review",
+      "category": "devops-cloud-sre",
+      "tags": ["prometheus", "promql", "alerting", "slo", "observability"],
+      "source_url": "https://github.com/prometheus/prometheus",
+      "evidence_url": "https://api.github.com/repos/prometheus/prometheus",
+      "stars": 65197,
+      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prometheus-alerting-review",
+        "claude-code": "~/.claude/skills/prometheus-alerting-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/prometheus-alerting-review",
+      "usage_doc": "docs/skills/prometheus-alerting-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "transformers-model-integration",
+      "name": "transformers-model-integration",
+      "category": "data-ai-ml",
+      "tags": ["transformers", "huggingface", "llm", "inference", "fine-tuning"],
+      "source_url": "https://github.com/huggingface/transformers",
+      "evidence_url": "https://api.github.com/repos/huggingface/transformers",
+      "stars": 162589,
+      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/transformers-model-integration",
+        "claude-code": "~/.claude/skills/transformers-model-integration"
+      },
+      "skill_path": "skills/data-ai-ml/transformers-model-integration",
+      "usage_doc": "docs/skills/transformers-model-integration.md",
+      "status": "official"
+    },
+    {
+      "slug": "gitleaks-secret-scanning",
+      "name": "gitleaks-secret-scanning",
+      "category": "security",
+      "tags": ["gitleaks", "secrets", "credentials", "security", "ci"],
+      "source_url": "https://github.com/gitleaks/gitleaks",
+      "evidence_url": "https://api.github.com/repos/gitleaks/gitleaks",
+      "stars": 28130,
+      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/gitleaks-secret-scanning",
+        "claude-code": "~/.claude/skills/gitleaks-secret-scanning"
+      },
+      "skill_path": "skills/security/gitleaks-secret-scanning",
+      "usage_doc": "docs/skills/gitleaks-secret-scanning.md",
+      "status": "official"
+    },
+    {
+      "slug": "mkdocs-documentation-site",
+      "name": "mkdocs-documentation-site",
+      "category": "docs-knowledge",
+      "tags": ["mkdocs", "documentation", "markdown", "docs-site", "deployment"],
+      "source_url": "https://github.com/mkdocs/mkdocs",
+      "evidence_url": "https://api.github.com/repos/mkdocs/mkdocs",
+      "stars": 22255,
+      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mkdocs-documentation-site",
+        "claude-code": "~/.claude/skills/mkdocs-documentation-site"
+      },
+      "skill_path": "skills/docs-knowledge/mkdocs-documentation-site",
+      "usage_doc": "docs/skills/mkdocs-documentation-site.md",
       "status": "official"
     }
   ]

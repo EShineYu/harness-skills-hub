@@ -63,8 +63,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `mermaid-diagram-documentation` | `docs-knowledge` | 89201 | [中文/English](docs/skills/mermaid-diagram-documentation.md) |
 | `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
+| `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
+| `react-hook-form-review` | `software-engineering-development` | 44792 | [中文/English](docs/skills/react-hook-form-review.md) |
+| `prometheus-alerting-review` | `devops-cloud-sre` | 65197 | [中文/English](docs/skills/prometheus-alerting-review.md) |
+| `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
+| `gitleaks-secret-scanning` | `security` | 28130 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
+| `mkdocs-documentation-site` | `docs-knowledge` | 22255 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 
-Latest star snapshot time: `2026-07-13T17:33:37+08:00`.
+Latest star snapshot time: `2026-07-14T17:34:52+08:00`.
 
 ## 安装 / Install
 

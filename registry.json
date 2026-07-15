@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-09T17:31:53+08:00",
+  "generated_at": "2026-07-15T17:32:10+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -95,6 +95,24 @@
       "status": "official"
     },
     {
+      "slug": "eslint-static-analysis",
+      "name": "eslint-static-analysis",
+      "category": "software-engineering-development",
+      "tags": ["javascript", "typescript", "eslint", "lint", "static-analysis", "ci"],
+      "source_url": "https://github.com/eslint/eslint",
+      "evidence_url": "https://api.github.com/repos/eslint/eslint",
+      "stars": 27505,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/eslint-static-analysis",
+        "claude-code": "~/.claude/skills/eslint-static-analysis"
+      },
+      "skill_path": "skills/software-engineering-development/eslint-static-analysis",
+      "usage_doc": "docs/skills/eslint-static-analysis.md",
+      "status": "official"
+    },
+    {
       "slug": "playwright-e2e-verification",
       "name": "playwright-e2e-verification",
       "category": "testing-qa",
@@ -169,6 +187,24 @@
       "aliases": ["security-threat-model"]
     },
     {
+      "slug": "trivy-security-scan",
+      "name": "trivy-security-scan",
+      "category": "security",
+      "tags": ["trivy", "security", "containers", "vulnerability-scan", "iac", "sbom"],
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "evidence_url": "https://api.github.com/repos/aquasecurity/trivy",
+      "stars": 36921,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/trivy-security-scan",
+        "claude-code": "~/.claude/skills/trivy-security-scan"
+      },
+      "skill_path": "skills/security/trivy-security-scan",
+      "usage_doc": "docs/skills/trivy-security-scan.md",
+      "status": "official"
+    },
+    {
       "slug": "codex-skill-creator",
       "name": "codex-skill-creator",
       "category": "docs-knowledge",
@@ -186,6 +222,42 @@
       "usage_doc": "docs/skills/codex-skill-creator.md",
       "status": "official",
       "aliases": ["skill-creator"]
+    },
+    {
+      "slug": "openapi-contract-review",
+      "name": "openapi-contract-review",
+      "category": "docs-knowledge",
+      "tags": ["openapi", "api-contract", "schema", "documentation", "compatibility"],
+      "source_url": "https://github.com/OAI/OpenAPI-Specification",
+      "evidence_url": "https://api.github.com/repos/OAI/OpenAPI-Specification",
+      "stars": 31092,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openapi-contract-review",
+        "claude-code": "~/.claude/skills/openapi-contract-review"
+      },
+      "skill_path": "skills/docs-knowledge/openapi-contract-review",
+      "usage_doc": "docs/skills/openapi-contract-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "docker-compose-stack-review",
+      "name": "docker-compose-stack-review",
+      "category": "devops-cloud-sre",
+      "tags": ["docker", "compose", "containers", "local-development", "devops"],
+      "source_url": "https://github.com/docker/compose",
+      "evidence_url": "https://api.github.com/repos/docker/compose",
+      "stars": 37836,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docker-compose-stack-review",
+        "claude-code": "~/.claude/skills/docker-compose-stack-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/docker-compose-stack-review",
+      "usage_doc": "docs/skills/docker-compose-stack-review.md",
+      "status": "official"
     },
     {
       "slug": "mcp-builder",
@@ -278,6 +350,24 @@
       "status": "official"
     },
     {
+      "slug": "tailwind-responsive-ui",
+      "name": "tailwind-responsive-ui",
+      "category": "product-design",
+      "tags": ["tailwindcss", "frontend", "responsive-design", "accessibility", "ui"],
+      "source_url": "https://github.com/tailwindlabs/tailwindcss",
+      "evidence_url": "https://api.github.com/repos/tailwindlabs/tailwindcss",
+      "stars": 95999,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tailwind-responsive-ui",
+        "claude-code": "~/.claude/skills/tailwind-responsive-ui"
+      },
+      "skill_path": "skills/product-design/tailwind-responsive-ui",
+      "usage_doc": "docs/skills/tailwind-responsive-ui.md",
+      "status": "official"
+    },
+    {
       "slug": "n8n-workflow-automation",
       "name": "n8n-workflow-automation",
       "category": "productivity-automation",
@@ -329,6 +419,24 @@
       },
       "skill_path": "skills/domain-specific/fastapi-service-contract-review",
       "usage_doc": "docs/skills/fastapi-service-contract-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "prisma-data-model-workflow",
+      "name": "prisma-data-model-workflow",
+      "category": "domain-specific",
+      "tags": ["prisma", "database", "schema", "migration", "orm", "typescript"],
+      "source_url": "https://github.com/prisma/prisma",
+      "evidence_url": "https://api.github.com/repos/prisma/prisma",
+      "stars": 47360,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prisma-data-model-workflow",
+        "claude-code": "~/.claude/skills/prisma-data-model-workflow"
+      },
+      "skill_path": "skills/domain-specific/prisma-data-model-workflow",
+      "usage_doc": "docs/skills/prisma-data-model-workflow.md",
       "status": "official"
     }
   ]

@@ -12,7 +12,7 @@
 cp -R skills/testing-qa/webapp-testing ~/.codex/skills/webapp-testing
 ```
 
-来源证据：`anthropics/skills` 中的 `webapp-testing`，检查时 stars 为 `159338`，时间 `2026-07-08T17:38:23+08:00`。
+来源证据：`anthropics/skills` 中的 `webapp-testing`，检查时 stars 为 `161564`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/testing-qa/webapp-testing ~/.codex/skills/webapp-testing
 ```
 
-Source evidence: `anthropics/skills` `webapp-testing`, `159338` stars at `2026-07-08T17:38:23+08:00`.
+Source evidence: `anthropics/skills` `webapp-testing`, `161564` stars at `2026-07-16T17:36:22+08:00`.

@@ -12,7 +12,7 @@
 cp -R skills/product-design/storybook-component-workflow ~/.codex/skills/storybook-component-workflow
 ```
 
-来源证据：`storybookjs/storybook`，检查时 stars 为 `90514`，时间 `2026-07-08T17:35:16+08:00`。
+来源证据：`storybookjs/storybook`，检查时 stars 为 `90712`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/product-design/storybook-component-workflow ~/.codex/skills/storybook-component-workflow
 ```
 
-Source evidence: `storybookjs/storybook`, `90514` stars at `2026-07-08T17:35:16+08:00`.
+Source evidence: `storybookjs/storybook`, `90712` stars at `2026-07-16T17:36:22+08:00`.

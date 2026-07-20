@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-09T17:31:53+08:00",
+  "generated_at": "2026-07-20T17:34:00+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -169,6 +169,24 @@
       "aliases": ["security-threat-model"]
     },
     {
+      "slug": "supabase-rls-security-review",
+      "name": "supabase-rls-security-review",
+      "category": "security",
+      "tags": ["supabase", "postgresql", "rls", "auth", "security"],
+      "source_url": "https://github.com/supabase/supabase",
+      "evidence_url": "https://api.github.com/repos/supabase/supabase",
+      "stars": 106632,
+      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/supabase-rls-security-review",
+        "claude-code": "~/.claude/skills/supabase-rls-security-review"
+      },
+      "skill_path": "skills/security/supabase-rls-security-review",
+      "usage_doc": "docs/skills/supabase-rls-security-review.md",
+      "status": "official"
+    },
+    {
       "slug": "codex-skill-creator",
       "name": "codex-skill-creator",
       "category": "docs-knowledge",
@@ -186,6 +204,24 @@
       "usage_doc": "docs/skills/codex-skill-creator.md",
       "status": "official",
       "aliases": ["skill-creator"]
+    },
+    {
+      "slug": "openapi-contract-review",
+      "name": "openapi-contract-review",
+      "category": "docs-knowledge",
+      "tags": ["openapi", "api-contract", "schema", "documentation", "compatibility"],
+      "source_url": "https://github.com/OAI/OpenAPI-Specification",
+      "evidence_url": "https://api.github.com/repos/OAI/OpenAPI-Specification",
+      "stars": 31098,
+      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openapi-contract-review",
+        "claude-code": "~/.claude/skills/openapi-contract-review"
+      },
+      "skill_path": "skills/docs-knowledge/openapi-contract-review",
+      "usage_doc": "docs/skills/openapi-contract-review.md",
+      "status": "official"
     },
     {
       "slug": "mcp-builder",
@@ -242,6 +278,24 @@
       "status": "official"
     },
     {
+      "slug": "docker-container-troubleshooting",
+      "name": "docker-container-troubleshooting",
+      "category": "devops-cloud-sre",
+      "tags": ["docker", "containers", "compose", "networking", "troubleshooting"],
+      "source_url": "https://github.com/moby/moby",
+      "evidence_url": "https://api.github.com/repos/moby/moby",
+      "stars": 71881,
+      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docker-container-troubleshooting",
+        "claude-code": "~/.claude/skills/docker-container-troubleshooting"
+      },
+      "skill_path": "skills/devops-cloud-sre/docker-container-troubleshooting",
+      "usage_doc": "docs/skills/docker-container-troubleshooting.md",
+      "status": "official"
+    },
+    {
       "slug": "rag-pipeline-evaluation",
       "name": "rag-pipeline-evaluation",
       "category": "data-ai-ml",
@@ -260,6 +314,24 @@
       "status": "official"
     },
     {
+      "slug": "pandas-data-analysis",
+      "name": "pandas-data-analysis",
+      "category": "data-ai-ml",
+      "tags": ["pandas", "data-analysis", "tabular-data", "etl", "validation"],
+      "source_url": "https://github.com/pandas-dev/pandas",
+      "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
+      "stars": 49231,
+      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pandas-data-analysis",
+        "claude-code": "~/.claude/skills/pandas-data-analysis"
+      },
+      "skill_path": "skills/data-ai-ml/pandas-data-analysis",
+      "usage_doc": "docs/skills/pandas-data-analysis.md",
+      "status": "official"
+    },
+    {
       "slug": "storybook-component-workflow",
       "name": "storybook-component-workflow",
       "category": "product-design",
@@ -275,6 +347,24 @@
       },
       "skill_path": "skills/product-design/storybook-component-workflow",
       "usage_doc": "docs/skills/storybook-component-workflow.md",
+      "status": "official"
+    },
+    {
+      "slug": "tailwind-ui-implementation",
+      "name": "tailwind-ui-implementation",
+      "category": "product-design",
+      "tags": ["tailwindcss", "frontend", "responsive-design", "design-system", "css"],
+      "source_url": "https://github.com/tailwindlabs/tailwindcss",
+      "evidence_url": "https://api.github.com/repos/tailwindlabs/tailwindcss",
+      "stars": 95994,
+      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tailwind-ui-implementation",
+        "claude-code": "~/.claude/skills/tailwind-ui-implementation"
+      },
+      "skill_path": "skills/product-design/tailwind-ui-implementation",
+      "usage_doc": "docs/skills/tailwind-ui-implementation.md",
       "status": "official"
     },
     {

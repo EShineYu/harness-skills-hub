@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-14T17:34:52+08:00",
+  "generated_at": "2026-07-15T17:32:10+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -180,69 +180,21 @@
       "status": "official"
     },
     {
-      "slug": "systematic-debugging",
-      "name": "systematic-debugging",
+      "slug": "eslint-static-analysis",
+      "name": "eslint-static-analysis",
       "category": "software-engineering-development",
-      "tags": [
-        "debugging",
-        "root-cause",
-        "bugs",
-        "engineering"
-      ],
-      "source_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
-      "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 252063,
-      "stars_checked_at": "2026-07-11T17:34:55+08:00",
-      "clients": [
-        "codex",
-        "claude-code",
-        "cursor",
-        "gemini-cli",
-        "windsurf",
-        "continue",
-        "cline",
-        "roo-code",
-        "aider"
-      ],
+      "tags": ["javascript", "typescript", "eslint", "lint", "static-analysis", "ci"],
+      "source_url": "https://github.com/eslint/eslint",
+      "evidence_url": "https://api.github.com/repos/eslint/eslint",
+      "stars": 27505,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
-        "codex": "~/.codex/skills/systematic-debugging",
-        "claude-code": "~/.claude/skills/systematic-debugging"
+        "codex": "~/.codex/skills/eslint-static-analysis",
+        "claude-code": "~/.claude/skills/eslint-static-analysis"
       },
-      "skill_path": "skills/software-engineering-development/systematic-debugging",
-      "usage_doc": "docs/skills/systematic-debugging.md",
-      "status": "official"
-    },
-    {
-      "slug": "test-driven-development",
-      "name": "test-driven-development",
-      "category": "software-engineering-development",
-      "tags": [
-        "tdd",
-        "testing",
-        "design",
-        "implementation"
-      ],
-      "source_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
-      "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 252063,
-      "stars_checked_at": "2026-07-11T17:34:55+08:00",
-      "clients": [
-        "codex",
-        "claude-code",
-        "cursor",
-        "gemini-cli",
-        "windsurf",
-        "continue",
-        "cline",
-        "roo-code",
-        "aider"
-      ],
-      "install_paths": {
-        "codex": "~/.codex/skills/test-driven-development",
-        "claude-code": "~/.claude/skills/test-driven-development"
-      },
-      "skill_path": "skills/software-engineering-development/test-driven-development",
-      "usage_doc": "docs/skills/test-driven-development.md",
+      "skill_path": "skills/software-engineering-development/eslint-static-analysis",
+      "usage_doc": "docs/skills/eslint-static-analysis.md",
       "status": "official"
     },
     {
@@ -350,16 +302,103 @@
       "status": "official"
     },
     {
-      "slug": "webapp-testing",
-      "name": "webapp-testing",
-      "category": "testing-qa",
-      "tags": [
-        "webapp",
-        "browser-testing",
-        "ux",
-        "qa"
-      ],
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "slug": "security-threat-modeling",
+      "name": "security-threat-modeling",
+      "category": "security",
+      "tags": ["security", "threat-model", "risk", "architecture"],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23377,
+      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/security-threat-modeling",
+        "claude-code": "~/.claude/skills/security-threat-modeling"
+      },
+      "skill_path": "skills/security/security-threat-modeling",
+      "usage_doc": "docs/skills/security-threat-modeling.md",
+      "status": "official",
+      "aliases": ["security-threat-model"]
+    },
+    {
+      "slug": "trivy-security-scan",
+      "name": "trivy-security-scan",
+      "category": "security",
+      "tags": ["trivy", "security", "containers", "vulnerability-scan", "iac", "sbom"],
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "evidence_url": "https://api.github.com/repos/aquasecurity/trivy",
+      "stars": 36921,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/trivy-security-scan",
+        "claude-code": "~/.claude/skills/trivy-security-scan"
+      },
+      "skill_path": "skills/security/trivy-security-scan",
+      "usage_doc": "docs/skills/trivy-security-scan.md",
+      "status": "official"
+    },
+    {
+      "slug": "codex-skill-creator",
+      "name": "codex-skill-creator",
+      "category": "docs-knowledge",
+      "tags": ["codex", "skills", "authoring", "documentation"],
+      "source_url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
+      "evidence_url": "https://api.github.com/repos/openai/skills",
+      "stars": 23377,
+      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/codex-skill-creator",
+        "claude-code": "~/.claude/skills/codex-skill-creator"
+      },
+      "skill_path": "skills/docs-knowledge/codex-skill-creator",
+      "usage_doc": "docs/skills/codex-skill-creator.md",
+      "status": "official",
+      "aliases": ["skill-creator"]
+    },
+    {
+      "slug": "openapi-contract-review",
+      "name": "openapi-contract-review",
+      "category": "docs-knowledge",
+      "tags": ["openapi", "api-contract", "schema", "documentation", "compatibility"],
+      "source_url": "https://github.com/OAI/OpenAPI-Specification",
+      "evidence_url": "https://api.github.com/repos/OAI/OpenAPI-Specification",
+      "stars": 31092,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openapi-contract-review",
+        "claude-code": "~/.claude/skills/openapi-contract-review"
+      },
+      "skill_path": "skills/docs-knowledge/openapi-contract-review",
+      "usage_doc": "docs/skills/openapi-contract-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "docker-compose-stack-review",
+      "name": "docker-compose-stack-review",
+      "category": "devops-cloud-sre",
+      "tags": ["docker", "compose", "containers", "local-development", "devops"],
+      "source_url": "https://github.com/docker/compose",
+      "evidence_url": "https://api.github.com/repos/docker/compose",
+      "stars": 37836,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docker-compose-stack-review",
+        "claude-code": "~/.claude/skills/docker-compose-stack-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/docker-compose-stack-review",
+      "usage_doc": "docs/skills/docker-compose-stack-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "mcp-builder",
+      "name": "mcp-builder",
+      "category": "devops-cloud-sre",
+      "tags": ["mcp", "tooling", "integration", "automation"],
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
       "evidence_url": "https://api.github.com/repos/anthropics/skills",
       "stars": 160211,
       "stars_checked_at": "2026-07-11T17:34:55+08:00",
@@ -763,37 +802,21 @@
       "status": "official"
     },
     {
-      "slug": "tailwind-design-system-review",
-      "name": "tailwind-design-system-review",
+      "slug": "tailwind-responsive-ui",
+      "name": "tailwind-responsive-ui",
       "category": "product-design",
-      "tags": [
-        "tailwindcss",
-        "design-system",
-        "frontend",
-        "responsive",
-        "ui"
-      ],
+      "tags": ["tailwindcss", "frontend", "responsive-design", "accessibility", "ui"],
       "source_url": "https://github.com/tailwindlabs/tailwindcss",
       "evidence_url": "https://api.github.com/repos/tailwindlabs/tailwindcss",
-      "stars": 95910,
-      "stars_checked_at": "2026-07-11T17:34:55+08:00",
-      "clients": [
-        "codex",
-        "claude-code",
-        "cursor",
-        "gemini-cli",
-        "windsurf",
-        "continue",
-        "cline",
-        "roo-code",
-        "aider"
-      ],
+      "stars": 95999,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
-        "codex": "~/.codex/skills/tailwind-design-system-review",
-        "claude-code": "~/.claude/skills/tailwind-design-system-review"
+        "codex": "~/.codex/skills/tailwind-responsive-ui",
+        "claude-code": "~/.claude/skills/tailwind-responsive-ui"
       },
-      "skill_path": "skills/product-design/tailwind-design-system-review",
-      "usage_doc": "docs/skills/tailwind-design-system-review.md",
+      "skill_path": "skills/product-design/tailwind-responsive-ui",
+      "usage_doc": "docs/skills/tailwind-responsive-ui.md",
       "status": "official"
     },
     {
@@ -1221,6 +1244,24 @@
       },
       "skill_path": "skills/docs-knowledge/mkdocs-documentation-site",
       "usage_doc": "docs/skills/mkdocs-documentation-site.md",
+      "status": "official"
+    },
+    {
+      "slug": "prisma-data-model-workflow",
+      "name": "prisma-data-model-workflow",
+      "category": "domain-specific",
+      "tags": ["prisma", "database", "schema", "migration", "orm", "typescript"],
+      "source_url": "https://github.com/prisma/prisma",
+      "evidence_url": "https://api.github.com/repos/prisma/prisma",
+      "stars": 47360,
+      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prisma-data-model-workflow",
+        "claude-code": "~/.claude/skills/prisma-data-model-workflow"
+      },
+      "skill_path": "skills/domain-specific/prisma-data-model-workflow",
+      "usage_doc": "docs/skills/prisma-data-model-workflow.md",
       "status": "official"
     }
   ]

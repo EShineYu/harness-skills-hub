@@ -12,7 +12,7 @@
 cp -R skills/software-engineering-development/ruff-python-quality ~/.codex/skills/ruff-python-quality
 ```
 
-来源证据：`astral-sh/ruff`，检查时 stars 为 `48483`，时间 `2026-07-09T17:31:53+08:00`。
+来源证据：`astral-sh/ruff`，检查时 stars 为 `48509`，时间 `2026-07-11T17:34:55+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/software-engineering-development/ruff-python-quality ~/.codex/skills/ruff-python-quality
 ```
 
-Source evidence: `astral-sh/ruff`, `48483` stars at `2026-07-09T17:31:53+08:00`.
+Source evidence: `astral-sh/ruff`, `48509` stars at `2026-07-11T17:34:55+08:00`.

@@ -12,7 +12,7 @@
 cp -R skills/docs-knowledge/docusaurus-docs-site-maintenance ~/.codex/skills/docusaurus-docs-site-maintenance
 ```
 
-来源证据：`facebook/docusaurus`，检查时 stars 为 `65555`，时间 `2026-07-10T17:32:35+08:00`。
+来源证据：`facebook/docusaurus`，检查时 stars 为 `65567`，时间 `2026-07-11T17:34:55+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/docs-knowledge/docusaurus-docs-site-maintenance ~/.codex/skills/docusaurus-docs-site-maintenance
 ```
 
-Source evidence: `facebook/docusaurus`, `65555` stars at `2026-07-10T17:32:35+08:00`.
+Source evidence: `facebook/docusaurus`, `65567` stars at `2026-07-11T17:34:55+08:00`.

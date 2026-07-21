@@ -1,8 +1,42 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-10T17:32:35+08:00",
+  "generated_at": "2026-07-11T17:34:55+08:00",
   "minimum_source_stars": 10000,
   "skills": [
+    {
+      "slug": "eslint-javascript-quality",
+      "name": "eslint-javascript-quality",
+      "category": "software-engineering-development",
+      "tags": [
+        "eslint",
+        "javascript",
+        "typescript",
+        "lint",
+        "quality"
+      ],
+      "source_url": "https://github.com/eslint/eslint",
+      "evidence_url": "https://api.github.com/repos/eslint/eslint",
+      "stars": 27499,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/eslint-javascript-quality",
+        "claude-code": "~/.claude/skills/eslint-javascript-quality"
+      },
+      "skill_path": "skills/software-engineering-development/eslint-javascript-quality",
+      "usage_doc": "docs/skills/eslint-javascript-quality.md",
+      "status": "official"
+    },
     {
       "slug": "fastapi-service-development",
       "name": "fastapi-service-development",
@@ -12,12 +46,13 @@
         "api",
         "python",
         "pydantic",
-        "openapi"
+        "openapi",
+        "contract"
       ],
       "source_url": "https://github.com/fastapi/fastapi",
       "evidence_url": "https://api.github.com/repos/fastapi/fastapi",
-      "stars": 100308,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 100351,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -35,7 +70,10 @@
       },
       "skill_path": "skills/software-engineering-development/fastapi-service-development",
       "usage_doc": "docs/skills/fastapi-service-development.md",
-      "status": "official"
+      "status": "official",
+      "aliases": [
+        "fastapi-service-contract-review"
+      ]
     },
     {
       "slug": "github-ci-repair",
@@ -49,8 +87,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23475,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 23522,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -74,6 +112,74 @@
       ]
     },
     {
+      "slug": "nextjs-app-router-review",
+      "name": "nextjs-app-router-review",
+      "category": "software-engineering-development",
+      "tags": [
+        "nextjs",
+        "react",
+        "app-router",
+        "server-components",
+        "frontend"
+      ],
+      "source_url": "https://github.com/vercel/next.js",
+      "evidence_url": "https://api.github.com/repos/vercel/next.js",
+      "stars": 140820,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/nextjs-app-router-review",
+        "claude-code": "~/.claude/skills/nextjs-app-router-review"
+      },
+      "skill_path": "skills/software-engineering-development/nextjs-app-router-review",
+      "usage_doc": "docs/skills/nextjs-app-router-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "ruff-python-quality",
+      "name": "ruff-python-quality",
+      "category": "software-engineering-development",
+      "tags": [
+        "python",
+        "ruff",
+        "lint",
+        "format",
+        "ci"
+      ],
+      "source_url": "https://github.com/astral-sh/ruff",
+      "evidence_url": "https://api.github.com/repos/astral-sh/ruff",
+      "stars": 48509,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/ruff-python-quality",
+        "claude-code": "~/.claude/skills/ruff-python-quality"
+      },
+      "skill_path": "skills/software-engineering-development/ruff-python-quality",
+      "usage_doc": "docs/skills/ruff-python-quality.md",
+      "status": "official"
+    },
+    {
       "slug": "systematic-debugging",
       "name": "systematic-debugging",
       "category": "software-engineering-development",
@@ -85,8 +191,8 @@
       ],
       "source_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
       "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 251334,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 252063,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -118,8 +224,8 @@
       ],
       "source_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
       "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 251334,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 252063,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -151,8 +257,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/playwright",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23475,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 23522,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -188,8 +294,8 @@
       ],
       "source_url": "https://github.com/pytest-dev/pytest",
       "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
-      "stars": 14324,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 14325,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -210,6 +316,40 @@
       "status": "official"
     },
     {
+      "slug": "vitest-unit-testing",
+      "name": "vitest-unit-testing",
+      "category": "testing-qa",
+      "tags": [
+        "vitest",
+        "unit-testing",
+        "mocks",
+        "coverage",
+        "vite"
+      ],
+      "source_url": "https://github.com/vitest-dev/vitest",
+      "evidence_url": "https://api.github.com/repos/vitest-dev/vitest",
+      "stars": 16829,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/vitest-unit-testing",
+        "claude-code": "~/.claude/skills/vitest-unit-testing"
+      },
+      "skill_path": "skills/testing-qa/vitest-unit-testing",
+      "usage_doc": "docs/skills/vitest-unit-testing.md",
+      "status": "official"
+    },
+    {
       "slug": "webapp-testing",
       "name": "webapp-testing",
       "category": "testing-qa",
@@ -221,8 +361,8 @@
       ],
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
       "evidence_url": "https://api.github.com/repos/anthropics/skills",
-      "stars": 159973,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 160211,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -243,6 +383,40 @@
       "status": "official"
     },
     {
+      "slug": "docker-container-build-review",
+      "name": "docker-container-build-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "docker",
+        "containers",
+        "compose",
+        "build",
+        "sre"
+      ],
+      "source_url": "https://github.com/moby/moby",
+      "evidence_url": "https://api.github.com/repos/moby/moby",
+      "stars": 71895,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/docker-container-build-review",
+        "claude-code": "~/.claude/skills/docker-container-build-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/docker-container-build-review",
+      "usage_doc": "docs/skills/docker-container-build-review.md",
+      "status": "official"
+    },
+    {
       "slug": "kubernetes-deployment-review",
       "name": "kubernetes-deployment-review",
       "category": "devops-cloud-sre",
@@ -255,8 +429,8 @@
       ],
       "source_url": "https://github.com/kubernetes/kubernetes",
       "evidence_url": "https://api.github.com/repos/kubernetes/kubernetes",
-      "stars": 123670,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 123685,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -288,8 +462,8 @@
       ],
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
       "evidence_url": "https://api.github.com/repos/anthropics/skills",
-      "stars": 159973,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 160211,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -310,20 +484,20 @@
       "status": "official"
     },
     {
-      "slug": "terraform-infrastructure-review",
-      "name": "terraform-infrastructure-review",
+      "slug": "terraform-plan-review",
+      "name": "terraform-plan-review",
       "category": "devops-cloud-sre",
       "tags": [
         "terraform",
         "iac",
-        "infrastructure",
+        "cloud",
         "plan",
-        "cloud"
+        "state"
       ],
       "source_url": "https://github.com/hashicorp/terraform",
       "evidence_url": "https://api.github.com/repos/hashicorp/terraform",
-      "stars": 49042,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 49254,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -336,11 +510,48 @@
         "aider"
       ],
       "install_paths": {
-        "codex": "~/.codex/skills/terraform-infrastructure-review",
-        "claude-code": "~/.claude/skills/terraform-infrastructure-review"
+        "codex": "~/.codex/skills/terraform-plan-review",
+        "claude-code": "~/.claude/skills/terraform-plan-review"
       },
-      "skill_path": "skills/devops-cloud-sre/terraform-infrastructure-review",
-      "usage_doc": "docs/skills/terraform-infrastructure-review.md",
+      "skill_path": "skills/devops-cloud-sre/terraform-plan-review",
+      "usage_doc": "docs/skills/terraform-plan-review.md",
+      "status": "official",
+      "aliases": [
+        "terraform-infrastructure-review"
+      ]
+    },
+    {
+      "slug": "pandas-dataframe-analysis",
+      "name": "pandas-dataframe-analysis",
+      "category": "data-ai-ml",
+      "tags": [
+        "pandas",
+        "dataframe",
+        "data-quality",
+        "notebooks",
+        "analytics"
+      ],
+      "source_url": "https://github.com/pandas-dev/pandas",
+      "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
+      "stars": 49168,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pandas-dataframe-analysis",
+        "claude-code": "~/.claude/skills/pandas-dataframe-analysis"
+      },
+      "skill_path": "skills/data-ai-ml/pandas-dataframe-analysis",
+      "usage_doc": "docs/skills/pandas-dataframe-analysis.md",
       "status": "official"
     },
     {
@@ -356,8 +567,8 @@
       ],
       "source_url": "https://github.com/langchain-ai/langchain",
       "evidence_url": "https://api.github.com/repos/langchain-ai/langchain",
-      "stars": 141453,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 141503,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -389,8 +600,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23475,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 23522,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -426,8 +637,8 @@
       ],
       "source_url": "https://github.com/supabase/supabase",
       "evidence_url": "https://api.github.com/repos/supabase/supabase",
-      "stars": 106086,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 106144,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -459,8 +670,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23475,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 23522,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -496,8 +707,8 @@
       ],
       "source_url": "https://github.com/facebook/docusaurus",
       "evidence_url": "https://api.github.com/repos/facebook/docusaurus",
-      "stars": 65555,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 65567,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -530,8 +741,8 @@
       ],
       "source_url": "https://github.com/storybookjs/storybook",
       "evidence_url": "https://api.github.com/repos/storybookjs/storybook",
-      "stars": 90645,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 90659,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -552,6 +763,40 @@
       "status": "official"
     },
     {
+      "slug": "tailwind-design-system-review",
+      "name": "tailwind-design-system-review",
+      "category": "product-design",
+      "tags": [
+        "tailwindcss",
+        "design-system",
+        "frontend",
+        "responsive",
+        "ui"
+      ],
+      "source_url": "https://github.com/tailwindlabs/tailwindcss",
+      "evidence_url": "https://api.github.com/repos/tailwindlabs/tailwindcss",
+      "stars": 95910,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/tailwind-design-system-review",
+        "claude-code": "~/.claude/skills/tailwind-design-system-review"
+      },
+      "skill_path": "skills/product-design/tailwind-design-system-review",
+      "usage_doc": "docs/skills/tailwind-design-system-review.md",
+      "status": "official"
+    },
+    {
       "slug": "n8n-workflow-automation",
       "name": "n8n-workflow-automation",
       "category": "productivity-automation",
@@ -564,8 +809,8 @@
       ],
       "source_url": "https://github.com/n8n-io/n8n",
       "evidence_url": "https://api.github.com/repos/n8n-io/n8n",
-      "stars": 195914,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 196020,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -598,8 +843,8 @@
       ],
       "source_url": "https://github.com/postgres/postgres",
       "evidence_url": "https://api.github.com/repos/postgres/postgres",
-      "stars": 21422,
-      "stars_checked_at": "2026-07-10T17:32:35+08:00",
+      "stars": 21433,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -620,21 +865,37 @@
       "status": "official"
     },
     {
-      "slug": "fastapi-service-contract-review",
-      "name": "fastapi-service-contract-review",
+      "slug": "prisma-schema-workflow",
+      "name": "prisma-schema-workflow",
       "category": "domain-specific",
-      "tags": ["fastapi", "python", "openapi", "api-contract", "backend"],
-      "source_url": "https://github.com/fastapi/fastapi",
-      "evidence_url": "https://api.github.com/repos/fastapi/fastapi",
-      "stars": 100284,
-      "stars_checked_at": "2026-07-09T17:31:53+08:00",
-      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "tags": [
+        "prisma",
+        "database",
+        "schema",
+        "migrations",
+        "orm"
+      ],
+      "source_url": "https://github.com/prisma/prisma",
+      "evidence_url": "https://api.github.com/repos/prisma/prisma",
+      "stars": 47107,
+      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
       "install_paths": {
-        "codex": "~/.codex/skills/fastapi-service-contract-review",
-        "claude-code": "~/.claude/skills/fastapi-service-contract-review"
+        "codex": "~/.codex/skills/prisma-schema-workflow",
+        "claude-code": "~/.claude/skills/prisma-schema-workflow"
       },
-      "skill_path": "skills/domain-specific/fastapi-service-contract-review",
-      "usage_doc": "docs/skills/fastapi-service-contract-review.md",
+      "skill_path": "skills/domain-specific/prisma-schema-workflow",
+      "usage_doc": "docs/skills/prisma-schema-workflow.md",
       "status": "official"
     }
   ]

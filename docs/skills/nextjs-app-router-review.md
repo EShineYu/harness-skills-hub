@@ -12,7 +12,7 @@
 cp -R skills/software-engineering-development/nextjs-app-router-review ~/.codex/skills/nextjs-app-router-review
 ```
 
-来源证据：`vercel/next.js`，检查时 stars 为 `140424`，时间 `2026-07-09T17:31:53+08:00`。
+来源证据：`vercel/next.js`，检查时 stars 为 `140820`，时间 `2026-07-11T17:34:55+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/software-engineering-development/nextjs-app-router-review ~/.codex/skills/nextjs-app-router-review
 ```
 
-Source evidence: `vercel/next.js`, `140424` stars at `2026-07-09T17:31:53+08:00`.
+Source evidence: `vercel/next.js`, `140820` stars at `2026-07-11T17:34:55+08:00`.

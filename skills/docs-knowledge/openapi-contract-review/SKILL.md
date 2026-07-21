@@ -1,17 +1,17 @@
 ---
 name: openapi-contract-review
-description: Use when creating or reviewing OpenAPI contracts, API documentation, client/server compatibility, request schemas, response schemas, and versioning changes.
+description: Use when creating, reviewing, or debugging OpenAPI specifications, API contracts, schema compatibility, generated clients, or documentation drift.
 ---
 
 # OpenAPI Contract Review
 
-Use this workflow for API contract work:
+Review OpenAPI work as an executable contract between producers, consumers, docs, and generated code:
 
-1. Locate the source of truth for routes, handlers, schemas, generated clients, and published docs.
-2. Compare the OpenAPI document with actual request and response behavior.
-3. Check required fields, nullable fields, enums, status codes, error shapes, auth requirements, pagination, idempotency, and backward compatibility.
-4. Validate with the project's OpenAPI tooling when available.
-5. Keep examples realistic and synchronized with schemas.
-6. When changing contracts, state the client impact and migration path.
+1. Identify the target OpenAPI version, changed paths, operations, schemas, parameters, responses, auth schemes, and servers.
+2. Check backward compatibility for required fields, enum changes, response shapes, status codes, pagination, nullability, and error contracts.
+3. Verify examples against schemas and ensure generated clients or SDKs can represent the documented request and response types.
+4. Look for documentation drift between route handlers, validation code, tests, and the OpenAPI document.
+5. Validate with the project OpenAPI linter, schema validator, generated-client build, or focused HTTP smoke checks when available.
+6. Report compatibility risk separately from documentation polish.
 
-Do not treat generated documentation as correct until it is checked against the implementation or tests.
+Do not approve an API contract change based only on Markdown readability.

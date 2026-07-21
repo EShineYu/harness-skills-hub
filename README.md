@@ -33,44 +33,31 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
-| `systematic-debugging` | `software-engineering-development` | 255706 | [中文/English](docs/skills/systematic-debugging.md) |
-| `test-driven-development` | `software-engineering-development` | 255706 | [中文/English](docs/skills/test-driven-development.md) |
-| `github-ci-repair` | `software-engineering-development` | 23799 | [中文/English](docs/skills/github-ci-repair.md) |
-| `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
-| `webapp-testing` | `testing-qa` | 161564 | [中文/English](docs/skills/webapp-testing.md) |
-| `security-threat-modeling` | `security` | 23799 | [中文/English](docs/skills/security-threat-modeling.md) |
-| `semgrep-code-security-review` | `security` | 15900 | [中文/English](docs/skills/semgrep-code-security-review.md) |
-| `codex-skill-creator` | `docs-knowledge` | 23799 | [中文/English](docs/skills/codex-skill-creator.md) |
-| `openapi-contract-review` | `docs-knowledge` | 31094 | [中文/English](docs/skills/openapi-contract-review.md) |
-| `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
-| `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
-| `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
-| `rag-pipeline-evaluation` | `data-ai-ml` | 141902 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
-| `storybook-component-workflow` | `product-design` | 90712 | [中文/English](docs/skills/storybook-component-workflow.md) |
-| `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
-| `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
-| `postgres-schema-migration-review` | `domain-specific` | 21478 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
-| `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
-| `vitest-unit-testing` | `testing-qa` | 16851 | [中文/English](docs/skills/vitest-unit-testing.md) |
-| `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
-| `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
-| `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
-| `docusaurus-docs-site-maintenance` | `docs-knowledge` | 65653 | [中文/English](docs/skills/docusaurus-docs-site-maintenance.md) |
-| `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
-| `typescript-strict-migration` | `software-engineering-development` | 109856 | [中文/English](docs/skills/typescript-strict-migration.md) |
-| `eslint-code-quality-review` | `software-engineering-development` | 27372 | [中文/English](docs/skills/eslint-code-quality-review.md) |
-| `pytest-test-suite-maintenance` | `testing-qa` | 14345 | [中文/English](docs/skills/pytest-test-suite-maintenance.md) |
-| `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
-| `trivy-vulnerability-scanning` | `security` | 36965 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
-| `tailwind-responsive-ui-review` | `product-design` | 95962 | [中文/English](docs/skills/tailwind-responsive-ui-review.md) |
-| `polars-dataframe-performance-review` | `data-ai-ml` | 39037 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
-| `nextjs-app-router-review` | `software-engineering-development` | 141016 | [中文/English](docs/skills/nextjs-app-router-review.md) |
-| `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
-| `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
-| `graphql-api-schema-review` | `docs-knowledge` | 14581 | [中文/English](docs/skills/graphql-api-schema-review.md) |
-| `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
+| `systematic-debugging` | `software-engineering-development` | 249287 | [中文/English](docs/skills/systematic-debugging.md) |
+| `test-driven-development` | `software-engineering-development` | 249287 | [中文/English](docs/skills/test-driven-development.md) |
+| `github-ci-repair` | `software-engineering-development` | 23377 | [中文/English](docs/skills/github-ci-repair.md) |
+| `nextjs-app-router-review` | `software-engineering-development` | 140424 | [中文/English](docs/skills/nextjs-app-router-review.md) |
+| `ruff-python-quality` | `software-engineering-development` | 48483 | [中文/English](docs/skills/ruff-python-quality.md) |
+| `playwright-e2e-verification` | `testing-qa` | 23377 | [中文/English](docs/skills/playwright-e2e-verification.md) |
+| `webapp-testing` | `testing-qa` | 159338 | [中文/English](docs/skills/webapp-testing.md) |
+| `vitest-unit-testing` | `testing-qa` | 16819 | [中文/English](docs/skills/vitest-unit-testing.md) |
+| `security-threat-modeling` | `security` | 23377 | [中文/English](docs/skills/security-threat-modeling.md) |
+| `supabase-rls-security-review` | `security` | 106632 | [中文/English](docs/skills/supabase-rls-security-review.md) |
+| `codex-skill-creator` | `docs-knowledge` | 23377 | [中文/English](docs/skills/codex-skill-creator.md) |
+| `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
+| `mcp-builder` | `devops-cloud-sre` | 159338 | [中文/English](docs/skills/mcp-builder.md) |
+| `kubernetes-deployment-review` | `devops-cloud-sre` | 123475 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
+| `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
+| `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
+| `rag-pipeline-evaluation` | `data-ai-ml` | 141288 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
+| `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
+| `storybook-component-workflow` | `product-design` | 90514 | [中文/English](docs/skills/storybook-component-workflow.md) |
+| `tailwind-ui-implementation` | `product-design` | 95994 | [中文/English](docs/skills/tailwind-ui-implementation.md) |
+| `n8n-workflow-automation` | `productivity-automation` | 195628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
+| `postgres-schema-migration-review` | `domain-specific` | 21397 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
+| `fastapi-service-contract-review` | `domain-specific` | 100284 | [中文/English](docs/skills/fastapi-service-contract-review.md) |
 
-Latest star snapshot time: `2026-07-19T17:32:34+08:00`.
+Latest star snapshot time: `2026-07-20T17:34:00+08:00`.
 
 ## 安装 / Install
 

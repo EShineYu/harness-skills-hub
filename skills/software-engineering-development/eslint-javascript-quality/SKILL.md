@@ -1,17 +1,17 @@
 ---
 name: eslint-javascript-quality
-description: Use when configuring, reviewing, or repairing ESLint rules, flat config migrations, JavaScript/TypeScript lint failures, formatter boundaries, or CI quality gates.
+description: Use when improving JavaScript or TypeScript quality with ESLint rules, flat config, plugin setup, autofix review, lint failures, CI enforcement, or migration from legacy ESLint configuration.
 ---
 
 # ESLint JavaScript Quality
 
-Keep linting changes narrow and behavior-aware:
+Use ESLint to enforce JavaScript and TypeScript quality without hiding behavior changes:
 
-1. Identify the active ESLint version, config format, parser, plugins, ignores, and package-manager workspace boundary.
-2. Reproduce the exact lint failure before changing rules or source code.
-3. Prefer fixing real code issues over suppressing rules; document intentional exceptions.
-4. Keep formatter ownership clear between ESLint, Prettier, Biome, or framework tooling.
-5. Verify with the project lint command and any affected typecheck or test command.
-6. Report changed rules, changed code behavior, and remaining warnings separately.
+1. Identify the package, runtime, framework, parser, plugins, and existing ESLint config style.
+2. Read `eslint.config.*`, `.eslintrc*`, package scripts, TypeScript config, and formatter setup before changing rules.
+3. Separate mechanical autofixes from fixes that can alter runtime behavior or public API shape.
+4. Check parser options, globals, environments, ignores, overrides, plugin versions, monorepo boundaries, and generated files.
+5. Validate with the narrowest lint command first, then the relevant test/build command when fixes touch executable code.
+6. Report which rule failures were fixed, which remain intentionally ignored, and which require product or team policy decisions.
 
-Do not silence a rule globally just to make one file pass.
+Do not run broad autofix and call the result safe without reviewing semantic changes.

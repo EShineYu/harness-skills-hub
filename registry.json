@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-17T17:36:54+08:00",
+  "generated_at": "2026-07-18T17:33:04+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -911,6 +911,139 @@
       },
       "skill_path": "skills/domain-specific/prisma-schema-evolution",
       "usage_doc": "docs/skills/prisma-schema-evolution.md",
+      "status": "official"
+    },
+    {
+      "slug": "typescript-strict-migration",
+      "name": "typescript-strict-migration",
+      "category": "software-engineering-development",
+      "tags": ["typescript", "typecheck", "strict-mode", "migration", "tsconfig"],
+      "source_url": "https://github.com/microsoft/TypeScript",
+      "evidence_url": "https://api.github.com/repos/microsoft/TypeScript",
+      "stars": 109856,
+      "aliases": ["typescript-migration", "typescript-typecheck-repair"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/typescript-strict-migration",
+        "claude-code": "~/.claude/skills/typescript-strict-migration"
+      },
+      "skill_path": "skills/software-engineering-development/typescript-strict-migration",
+      "usage_doc": "docs/skills/typescript-strict-migration.md",
+      "status": "official"
+    },
+    {
+      "slug": "eslint-code-quality-review",
+      "name": "eslint-code-quality-review",
+      "category": "software-engineering-development",
+      "tags": ["eslint", "linting", "javascript", "typescript", "code-quality"],
+      "source_url": "https://github.com/eslint/eslint",
+      "evidence_url": "https://api.github.com/repos/eslint/eslint",
+      "stars": 27372,
+      "aliases": ["eslint-review", "lint-rule-review"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/eslint-code-quality-review",
+        "claude-code": "~/.claude/skills/eslint-code-quality-review"
+      },
+      "skill_path": "skills/software-engineering-development/eslint-code-quality-review",
+      "usage_doc": "docs/skills/eslint-code-quality-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "pytest-test-suite-maintenance",
+      "name": "pytest-test-suite-maintenance",
+      "category": "testing-qa",
+      "tags": ["pytest", "python", "unit-testing", "fixtures", "flaky-tests"],
+      "source_url": "https://github.com/pytest-dev/pytest",
+      "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
+      "stars": 14345,
+      "aliases": ["pytest-testing", "pytest-maintenance"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pytest-test-suite-maintenance",
+        "claude-code": "~/.claude/skills/pytest-test-suite-maintenance"
+      },
+      "skill_path": "skills/testing-qa/pytest-test-suite-maintenance",
+      "usage_doc": "docs/skills/pytest-test-suite-maintenance.md",
+      "status": "official"
+    },
+    {
+      "slug": "ansible-playbook-review",
+      "name": "ansible-playbook-review",
+      "category": "devops-cloud-sre",
+      "tags": ["ansible", "playbook", "deployment", "automation", "idempotency"],
+      "source_url": "https://github.com/ansible/ansible",
+      "evidence_url": "https://api.github.com/repos/ansible/ansible",
+      "stars": 69626,
+      "aliases": ["ansible-review", "playbook-review"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ansible-playbook-review",
+        "claude-code": "~/.claude/skills/ansible-playbook-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/ansible-playbook-review",
+      "usage_doc": "docs/skills/ansible-playbook-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "trivy-vulnerability-scanning",
+      "name": "trivy-vulnerability-scanning",
+      "category": "security",
+      "tags": ["trivy", "vulnerability-scanning", "container-security", "iac", "sbom"],
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "evidence_url": "https://api.github.com/repos/aquasecurity/trivy",
+      "stars": 36965,
+      "aliases": ["trivy-security-scan", "container-vulnerability-scanning"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/trivy-vulnerability-scanning",
+        "claude-code": "~/.claude/skills/trivy-vulnerability-scanning"
+      },
+      "skill_path": "skills/security/trivy-vulnerability-scanning",
+      "usage_doc": "docs/skills/trivy-vulnerability-scanning.md",
+      "status": "official"
+    },
+    {
+      "slug": "tailwind-responsive-ui-review",
+      "name": "tailwind-responsive-ui-review",
+      "category": "product-design",
+      "tags": ["tailwindcss", "responsive-design", "ui", "accessibility", "design-system"],
+      "source_url": "https://github.com/tailwindlabs/tailwindcss",
+      "evidence_url": "https://api.github.com/repos/tailwindlabs/tailwindcss",
+      "stars": 95962,
+      "aliases": ["tailwind-ui-review", "tailwind-responsive-review"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tailwind-responsive-ui-review",
+        "claude-code": "~/.claude/skills/tailwind-responsive-ui-review"
+      },
+      "skill_path": "skills/product-design/tailwind-responsive-ui-review",
+      "usage_doc": "docs/skills/tailwind-responsive-ui-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "polars-dataframe-performance-review",
+      "name": "polars-dataframe-performance-review",
+      "category": "data-ai-ml",
+      "tags": ["polars", "dataframe", "performance", "python", "rust"],
+      "source_url": "https://github.com/pola-rs/polars",
+      "evidence_url": "https://api.github.com/repos/pola-rs/polars",
+      "stars": 39037,
+      "aliases": ["polars-review", "polars-performance-review"],
+      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/polars-dataframe-performance-review",
+        "claude-code": "~/.claude/skills/polars-dataframe-performance-review"
+      },
+      "skill_path": "skills/data-ai-ml/polars-dataframe-performance-review",
+      "usage_doc": "docs/skills/polars-dataframe-performance-review.md",
       "status": "official"
     }
   ]

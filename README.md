@@ -57,8 +57,15 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `docusaurus-docs-site-maintenance` | `docs-knowledge` | 65653 | [中文/English](docs/skills/docusaurus-docs-site-maintenance.md) |
 | `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
+| `typescript-strict-migration` | `software-engineering-development` | 109856 | [中文/English](docs/skills/typescript-strict-migration.md) |
+| `eslint-code-quality-review` | `software-engineering-development` | 27372 | [中文/English](docs/skills/eslint-code-quality-review.md) |
+| `pytest-test-suite-maintenance` | `testing-qa` | 14345 | [中文/English](docs/skills/pytest-test-suite-maintenance.md) |
+| `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
+| `trivy-vulnerability-scanning` | `security` | 36965 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
+| `tailwind-responsive-ui-review` | `product-design` | 95962 | [中文/English](docs/skills/tailwind-responsive-ui-review.md) |
+| `polars-dataframe-performance-review` | `data-ai-ml` | 39037 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
 
-Latest star snapshot time: `2026-07-17T17:36:54+08:00`.
+Latest star snapshot time: `2026-07-18T17:33:04+08:00`.
 
 ## 安装 / Install
 

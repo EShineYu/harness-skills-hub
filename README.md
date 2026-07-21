@@ -69,8 +69,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `graphql-api-schema-review` | `docs-knowledge` | 14581 | [中文/English](docs/skills/graphql-api-schema-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
+| `ruff-python-quality-review` | `software-engineering-development` | 48750 | [中文/English](docs/skills/ruff-python-quality-review.md) |
+| `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
+| `scikit-learn-model-evaluation` | `data-ai-ml` | 66742 | [中文/English](docs/skills/scikit-learn-model-evaluation.md) |
+| `shadcn-ui-component-review` | `product-design` | 119444 | [中文/English](docs/skills/shadcn-ui-component-review.md) |
+| `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 
-Latest star snapshot time: `2026-07-19T17:32:34+08:00`.
+Latest star snapshot time: `2026-07-21T17:35:00+08:00`.
 
 ## 安装 / Install
 

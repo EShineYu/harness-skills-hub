@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-19T17:32:34+08:00",
+  "generated_at": "2026-07-21T17:35:00+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -677,6 +677,101 @@
       "skill_path": "skills/devops-cloud-sre/helm-chart-release-review",
       "usage_doc": "docs/skills/helm-chart-release-review.md",
       "status": "official"
+    },
+    {
+      "slug": "ruff-python-quality-review",
+      "name": "ruff-python-quality-review",
+      "category": "software-engineering-development",
+      "tags": ["python", "ruff", "linting", "formatting", "code-quality"],
+      "source_url": "https://github.com/astral-sh/ruff",
+      "evidence_url": "https://api.github.com/repos/astral-sh/ruff",
+      "stars": 48750,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ruff-python-quality-review",
+        "claude-code": "~/.claude/skills/ruff-python-quality-review"
+      },
+      "skill_path": "skills/software-engineering-development/ruff-python-quality-review",
+      "usage_doc": "docs/skills/ruff-python-quality-review.md",
+      "status": "official",
+      "aliases": ["ruff-lint-review", "python-lint-format-review"]
+    },
+    {
+      "slug": "uv-python-workspace-management",
+      "name": "uv-python-workspace-management",
+      "category": "productivity-automation",
+      "tags": ["python", "uv", "dependencies", "lockfile", "workspace", "packaging"],
+      "source_url": "https://github.com/astral-sh/uv",
+      "evidence_url": "https://api.github.com/repos/astral-sh/uv",
+      "stars": 87696,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/uv-python-workspace-management",
+        "claude-code": "~/.claude/skills/uv-python-workspace-management"
+      },
+      "skill_path": "skills/productivity-automation/uv-python-workspace-management",
+      "usage_doc": "docs/skills/uv-python-workspace-management.md",
+      "status": "official",
+      "aliases": ["uv-workspace-review", "python-uv-dependency-management"]
+    },
+    {
+      "slug": "scikit-learn-model-evaluation",
+      "name": "scikit-learn-model-evaluation",
+      "category": "data-ai-ml",
+      "tags": ["scikit-learn", "machine-learning", "model-evaluation", "cross-validation", "data-leakage"],
+      "source_url": "https://github.com/scikit-learn/scikit-learn",
+      "evidence_url": "https://api.github.com/repos/scikit-learn/scikit-learn",
+      "stars": 66742,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/scikit-learn-model-evaluation",
+        "claude-code": "~/.claude/skills/scikit-learn-model-evaluation"
+      },
+      "skill_path": "skills/data-ai-ml/scikit-learn-model-evaluation",
+      "usage_doc": "docs/skills/scikit-learn-model-evaluation.md",
+      "status": "official",
+      "aliases": ["sklearn-model-review", "ml-model-evaluation"]
+    },
+    {
+      "slug": "shadcn-ui-component-review",
+      "name": "shadcn-ui-component-review",
+      "category": "product-design",
+      "tags": ["shadcn-ui", "components", "tailwind", "accessibility", "design-system"],
+      "source_url": "https://github.com/shadcn-ui/ui",
+      "evidence_url": "https://api.github.com/repos/shadcn-ui/ui",
+      "stars": 119444,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/shadcn-ui-component-review",
+        "claude-code": "~/.claude/skills/shadcn-ui-component-review"
+      },
+      "skill_path": "skills/product-design/shadcn-ui-component-review",
+      "usage_doc": "docs/skills/shadcn-ui-component-review.md",
+      "status": "official",
+      "aliases": ["shadcn-component-review", "ui-component-composition-review"]
+    },
+    {
+      "slug": "supabase-app-integration-review",
+      "name": "supabase-app-integration-review",
+      "category": "domain-specific",
+      "tags": ["supabase", "postgres", "rls", "auth", "realtime", "edge-functions"],
+      "source_url": "https://github.com/supabase/supabase",
+      "evidence_url": "https://api.github.com/repos/supabase/supabase",
+      "stars": 106704,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/supabase-app-integration-review",
+        "claude-code": "~/.claude/skills/supabase-app-integration-review"
+      },
+      "skill_path": "skills/domain-specific/supabase-app-integration-review",
+      "usage_doc": "docs/skills/supabase-app-integration-review.md",
+      "status": "official",
+      "aliases": ["supabase-review", "supabase-rls-review"]
     }
   ]
 }

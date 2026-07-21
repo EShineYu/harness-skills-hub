@@ -64,8 +64,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `trivy-vulnerability-scanning` | `security` | 36965 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
 | `tailwind-responsive-ui-review` | `product-design` | 95962 | [中文/English](docs/skills/tailwind-responsive-ui-review.md) |
 | `polars-dataframe-performance-review` | `data-ai-ml` | 39037 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
+| `nextjs-app-router-review` | `software-engineering-development` | 141016 | [中文/English](docs/skills/nextjs-app-router-review.md) |
+| `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
+| `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
+| `graphql-api-schema-review` | `docs-knowledge` | 14581 | [中文/English](docs/skills/graphql-api-schema-review.md) |
+| `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 
-Latest star snapshot time: `2026-07-18T17:33:04+08:00`.
+Latest star snapshot time: `2026-07-19T17:32:34+08:00`.
 
 ## 安装 / Install
 

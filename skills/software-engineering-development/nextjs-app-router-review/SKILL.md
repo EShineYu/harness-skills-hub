@@ -1,17 +1,17 @@
 ---
 name: nextjs-app-router-review
-description: Use when building, reviewing, or debugging Next.js App Router routes, layouts, server components, client boundaries, caching, data fetching, metadata, middleware, or deployment behavior.
+description: Use when reviewing, migrating, or debugging Next.js App Router projects, route handlers, server components, caching, metadata, or deployment behavior.
 ---
 
 # Next.js App Router Review
 
-Review Next.js changes from route intent to runtime behavior:
+Use this workflow for Next.js App Router work:
 
-1. Identify the affected route segment, layout hierarchy, rendering mode, and deployment target.
-2. Check server/client component boundaries, data fetching, cache settings, revalidation, dynamic params, metadata, and middleware.
-3. Verify route handlers, server actions, redirects, cookies, headers, and error/loading boundaries.
-4. Look for hydration hazards, accidental client bundles, stale cache behavior, secret exposure, and runtime mismatch between Node.js and Edge.
-5. Validate with the project test/build command, route-level smoke checks, or browser verification when available.
-6. Report the exact behavior verified and any runtime assumptions that still need production confirmation.
+1. Identify the Next.js version, router mode, runtime target, deployment platform, and affected route segment before changing code.
+2. Separate server components, client components, route handlers, server actions, middleware, and shared modules.
+3. Check data fetching, caching, revalidation, dynamic rendering, metadata, redirects, and error boundaries as one routing system.
+4. Keep client boundaries narrow; do not move logic into client components unless browser APIs or interactivity require it.
+5. Verify behavior with the project's lint, typecheck, build, and the smallest realistic browser or HTTP flow.
+6. Report any unverified deployment assumptions, cache invalidation risks, and route-level behavior changes.
 
-Do not treat a passing TypeScript check as proof that routing, caching, and hydration behavior are correct.
+Do not treat local rendering success as proof of production cache or runtime behavior.

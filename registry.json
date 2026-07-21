@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-18T17:33:04+08:00",
+  "generated_at": "2026-07-19T17:32:34+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -1044,6 +1044,101 @@
       },
       "skill_path": "skills/data-ai-ml/polars-dataframe-performance-review",
       "usage_doc": "docs/skills/polars-dataframe-performance-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "nextjs-app-router-review",
+      "name": "nextjs-app-router-review",
+      "category": "software-engineering-development",
+      "tags": ["nextjs", "app-router", "react", "server-components", "frontend"],
+      "source_url": "https://github.com/vercel/next.js",
+      "evidence_url": "https://api.github.com/repos/vercel/next.js",
+      "stars": 141016,
+      "aliases": ["nextjs-review", "next-app-router-review"],
+      "stars_checked_at": "2026-07-19T17:32:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nextjs-app-router-review",
+        "claude-code": "~/.claude/skills/nextjs-app-router-review"
+      },
+      "skill_path": "skills/software-engineering-development/nextjs-app-router-review",
+      "usage_doc": "docs/skills/nextjs-app-router-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "react-accessibility-performance-review",
+      "name": "react-accessibility-performance-review",
+      "category": "product-design",
+      "tags": ["react", "accessibility", "performance", "ui", "hooks"],
+      "source_url": "https://github.com/react/react",
+      "evidence_url": "https://api.github.com/repos/react/react",
+      "stars": 246569,
+      "aliases": ["react-a11y-review", "react-ui-review"],
+      "stars_checked_at": "2026-07-19T17:32:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/react-accessibility-performance-review",
+        "claude-code": "~/.claude/skills/react-accessibility-performance-review"
+      },
+      "skill_path": "skills/product-design/react-accessibility-performance-review",
+      "usage_doc": "docs/skills/react-accessibility-performance-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "zod-schema-validation-review",
+      "name": "zod-schema-validation-review",
+      "category": "domain-specific",
+      "tags": ["zod", "validation", "schema", "typescript", "api"],
+      "source_url": "https://github.com/colinhacks/zod",
+      "evidence_url": "https://api.github.com/repos/colinhacks/zod",
+      "stars": 43287,
+      "aliases": ["zod-validation-review", "schema-validation-review"],
+      "stars_checked_at": "2026-07-19T17:32:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/zod-schema-validation-review",
+        "claude-code": "~/.claude/skills/zod-schema-validation-review"
+      },
+      "skill_path": "skills/domain-specific/zod-schema-validation-review",
+      "usage_doc": "docs/skills/zod-schema-validation-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "graphql-api-schema-review",
+      "name": "graphql-api-schema-review",
+      "category": "docs-knowledge",
+      "tags": ["graphql", "api", "schema", "contract", "resolvers"],
+      "source_url": "https://github.com/graphql/graphql-spec",
+      "evidence_url": "https://api.github.com/repos/graphql/graphql-spec",
+      "stars": 14581,
+      "aliases": ["graphql-schema-review", "graphql-contract-review"],
+      "stars_checked_at": "2026-07-19T17:32:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/graphql-api-schema-review",
+        "claude-code": "~/.claude/skills/graphql-api-schema-review"
+      },
+      "skill_path": "skills/docs-knowledge/graphql-api-schema-review",
+      "usage_doc": "docs/skills/graphql-api-schema-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "helm-chart-release-review",
+      "name": "helm-chart-release-review",
+      "category": "devops-cloud-sre",
+      "tags": ["helm", "kubernetes", "charts", "release", "sre"],
+      "source_url": "https://github.com/helm/helm",
+      "evidence_url": "https://api.github.com/repos/helm/helm",
+      "stars": 30017,
+      "aliases": ["helm-chart-review", "helm-release-review"],
+      "stars_checked_at": "2026-07-19T17:32:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/helm-chart-release-review",
+        "claude-code": "~/.claude/skills/helm-chart-release-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/helm-chart-release-review",
+      "usage_doc": "docs/skills/helm-chart-release-review.md",
       "status": "official"
     }
   ]

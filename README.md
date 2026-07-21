@@ -43,16 +43,22 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `codex-skill-creator` | `docs-knowledge` | 23799 | [中文/English](docs/skills/codex-skill-creator.md) |
 | `openapi-contract-review` | `docs-knowledge` | 31094 | [中文/English](docs/skills/openapi-contract-review.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
-| `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
+| `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `rag-pipeline-evaluation` | `data-ai-ml` | 141902 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
 | `storybook-component-workflow` | `product-design` | 90712 | [中文/English](docs/skills/storybook-component-workflow.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21478 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
+| `vitest-unit-testing` | `testing-qa` | 16851 | [中文/English](docs/skills/vitest-unit-testing.md) |
+| `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
+| `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
+| `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
+| `docusaurus-docs-site-maintenance` | `docs-knowledge` | 65653 | [中文/English](docs/skills/docusaurus-docs-site-maintenance.md) |
+| `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
 
-Latest star snapshot time: `2026-07-16T17:36:22+08:00`.
+Latest star snapshot time: `2026-07-17T17:36:54+08:00`.
 
 ## 安装 / Install
 

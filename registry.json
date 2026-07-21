@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-16T17:36:22+08:00",
+  "generated_at": "2026-07-17T17:36:54+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -798,6 +798,120 @@
       "usage_doc": "docs/skills/fastapi-service-design.md",
       "status": "official",
       "aliases": ["fastapi-review", "fastapi-service-review"]
+    },
+    {
+      "slug": "vitest-unit-testing",
+      "name": "vitest-unit-testing",
+      "category": "testing-qa",
+      "tags": ["vitest", "unit-testing", "javascript", "typescript", "test-runner"],
+      "source_url": "https://github.com/vitest-dev/vitest",
+      "evidence_url": "https://api.github.com/repos/vitest-dev/vitest",
+      "stars": 16851,
+      "aliases": ["vitest-testing", "typescript-unit-testing"],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vitest-unit-testing",
+        "claude-code": "~/.claude/skills/vitest-unit-testing"
+      },
+      "skill_path": "skills/testing-qa/vitest-unit-testing",
+      "usage_doc": "docs/skills/vitest-unit-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "pandas-data-analysis-review",
+      "name": "pandas-data-analysis-review",
+      "category": "data-ai-ml",
+      "tags": ["pandas", "data-analysis", "python", "notebook", "etl"],
+      "source_url": "https://github.com/pandas-dev/pandas",
+      "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
+      "stars": 49211,
+      "aliases": ["pandas-review", "dataframe-analysis-review"],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pandas-data-analysis-review",
+        "claude-code": "~/.claude/skills/pandas-data-analysis-review"
+      },
+      "skill_path": "skills/data-ai-ml/pandas-data-analysis-review",
+      "usage_doc": "docs/skills/pandas-data-analysis-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "prometheus-alerting-slo-review",
+      "name": "prometheus-alerting-slo-review",
+      "category": "devops-cloud-sre",
+      "tags": ["prometheus", "promql", "alerting", "slo", "observability"],
+      "source_url": "https://github.com/prometheus/prometheus",
+      "evidence_url": "https://api.github.com/repos/prometheus/prometheus",
+      "stars": 65186,
+      "aliases": ["prometheus-alert-review", "slo-alerting-review"],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prometheus-alerting-slo-review",
+        "claude-code": "~/.claude/skills/prometheus-alerting-slo-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/prometheus-alerting-slo-review",
+      "usage_doc": "docs/skills/prometheus-alerting-slo-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "dockerfile-container-hardening",
+      "name": "dockerfile-container-hardening",
+      "category": "security",
+      "tags": ["dockerfile", "container", "hadolint", "security", "supply-chain"],
+      "source_url": "https://github.com/hadolint/hadolint",
+      "evidence_url": "https://api.github.com/repos/hadolint/hadolint",
+      "stars": 12296,
+      "aliases": ["dockerfile-hardening", "container-security-review"],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dockerfile-container-hardening",
+        "claude-code": "~/.claude/skills/dockerfile-container-hardening"
+      },
+      "skill_path": "skills/security/dockerfile-container-hardening",
+      "usage_doc": "docs/skills/dockerfile-container-hardening.md",
+      "status": "official"
+    },
+    {
+      "slug": "docusaurus-docs-site-maintenance",
+      "name": "docusaurus-docs-site-maintenance",
+      "category": "docs-knowledge",
+      "tags": ["docusaurus", "documentation", "docs-site", "mdx", "versioning"],
+      "source_url": "https://github.com/facebook/docusaurus",
+      "evidence_url": "https://api.github.com/repos/facebook/docusaurus",
+      "stars": 65653,
+      "aliases": ["docusaurus-docs-review", "docs-site-maintenance"],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docusaurus-docs-site-maintenance",
+        "claude-code": "~/.claude/skills/docusaurus-docs-site-maintenance"
+      },
+      "skill_path": "skills/docs-knowledge/docusaurus-docs-site-maintenance",
+      "usage_doc": "docs/skills/docusaurus-docs-site-maintenance.md",
+      "status": "official"
+    },
+    {
+      "slug": "prisma-schema-evolution",
+      "name": "prisma-schema-evolution",
+      "category": "domain-specific",
+      "tags": ["prisma", "database", "schema", "migration", "orm"],
+      "source_url": "https://github.com/prisma/prisma",
+      "evidence_url": "https://api.github.com/repos/prisma/prisma",
+      "stars": 47334,
+      "aliases": ["prisma-migration-review", "prisma-schema-review"],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prisma-schema-evolution",
+        "claude-code": "~/.claude/skills/prisma-schema-evolution"
+      },
+      "skill_path": "skills/domain-specific/prisma-schema-evolution",
+      "usage_doc": "docs/skills/prisma-schema-evolution.md",
+      "status": "official"
     }
   ]
 }

@@ -1,17 +1,17 @@
 ---
 name: docusaurus-docs-site-maintenance
-description: Use when building, reviewing, debugging, or maintaining Docusaurus documentation sites, sidebars, versioned docs, MDX pages, plugins, search, navigation, redirects, or documentation release workflows.
+description: Use when authoring, restructuring, or reviewing Docusaurus documentation sites, sidebars, versioning, MDX pages, docs builds, search, links, or content navigation.
 ---
 
 # Docusaurus Docs Site Maintenance
 
-Maintain documentation as a navigable product:
+Use this workflow for Docusaurus documentation changes:
 
-1. Identify the docs version, sidebar, route, MDX features, plugin/theme config, and release target.
-2. Keep navigation, headings, slugs, redirects, and links stable for existing readers.
-3. Validate MDX syntax, imports, admonitions, code blocks, frontmatter, and broken links.
-4. Check generated routes, sidebar ordering, search metadata, i18n, and versioned docs impact.
-5. Run `docusaurus build`, type checks, link checks, or focused local preview when available.
-6. Report changed information architecture, compatibility risks, and the exact verification result.
+1. Identify the docs version, sidebar structure, route, target audience, and build/deploy path.
+2. Keep navigation changes explicit: sidebars, category metadata, slugs, redirects, and versioned docs must stay aligned.
+3. Check MDX syntax, front matter, imports, admonitions, code blocks, links, images, and generated API references.
+4. Review content for task flow, discoverability, stale screenshots, duplicated pages, and broken anchors.
+5. Run the local docs build, link check, type check, or project-specific validation when available.
+6. Report changed routes, validation command, migration notes, and any content that needs owner review.
 
-Do not treat Markdown rendering in an editor as proof that the Docusaurus site builds.
+Do not move pages without preserving route intent or documenting redirects when external links may exist.

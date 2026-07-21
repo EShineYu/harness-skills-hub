@@ -1,17 +1,17 @@
 ---
 name: vitest-unit-testing
-description: Use when writing, reviewing, or debugging Vitest unit and component tests, mocks, fake timers, snapshots, coverage, test isolation, or Vite-powered test configuration.
+description: Use when adding, repairing, or reviewing JavaScript or TypeScript unit tests with Vitest, including mocks, snapshots, coverage, async behavior, and fast feedback loops.
 ---
 
 # Vitest Unit Testing
 
-Use Vitest to prove behavior with focused, maintainable tests:
+Use this workflow for Vitest-based test work:
 
-1. Identify the behavior under test, public entry point, dependency boundaries, and expected observable result.
-2. Prefer small tests that exercise real code paths; mock only external IO, time, randomness, network, or expensive boundaries.
-3. Check `vi.mock`, spies, fake timers, snapshots, setup files, environment selection, and module isolation for leakage.
-4. Keep assertions tied to user-visible behavior, API contracts, or stable domain outcomes instead of implementation trivia.
-5. Validate with the narrowest Vitest command first, then the relevant suite or coverage command when risk justifies it.
-6. Report flaky-test risks, uncovered branches, and any behavior that still needs integration or browser verification.
+1. Identify the behavior under test, public API, framework adapter, and existing test conventions.
+2. Prefer focused tests that exercise observable behavior instead of implementation details.
+3. Use Vitest primitives consistently: `describe`, `it`, `expect`, `vi.fn`, `vi.mock`, fake timers, fixtures, and snapshots only when they add signal.
+4. Check async code, module mocking, environment setup, and cleanup so tests remain deterministic and isolated.
+5. Run the narrowest relevant Vitest command first, then expand to related suites or coverage when risk warrants it.
+6. Report the failing case fixed or behavior covered, command used, and any untested edge cases.
 
-Do not add snapshots or broad mocks unless they make the tested contract clearer.
+Do not add broad snapshots or brittle mocks when a smaller behavioral assertion would prove the same contract.

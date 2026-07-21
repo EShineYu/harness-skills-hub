@@ -12,7 +12,7 @@
 cp -R skills/data-ai-ml/rag-pipeline-evaluation ~/.codex/skills/rag-pipeline-evaluation
 ```
 
-来源证据：`langchain-ai/langchain`，检查时 stars 为 `141503`，时间 `2026-07-11T17:34:55+08:00`。
+来源证据：`langchain-ai/langchain`，检查时 stars 为 `141902`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/data-ai-ml/rag-pipeline-evaluation ~/.codex/skills/rag-pipeline-evaluation
 ```
 
-Source evidence: `langchain-ai/langchain`, `141503` stars at `2026-07-11T17:34:55+08:00`.
+Source evidence: `langchain-ai/langchain`, `141902` stars at `2026-07-16T17:36:22+08:00`.

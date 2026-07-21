@@ -12,7 +12,7 @@
 cp -R skills/productivity-automation/n8n-workflow-automation ~/.codex/skills/n8n-workflow-automation
 ```
 
-来源证据：`n8n-io/n8n`，检查时 stars 为 `196020`，时间 `2026-07-11T17:34:55+08:00`。
+来源证据：`n8n-io/n8n`，检查时 stars 为 `196628`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/productivity-automation/n8n-workflow-automation ~/.codex/skills/n8n-workflow-automation
 ```
 
-Source evidence: `n8n-io/n8n`, `196020` stars at `2026-07-11T17:34:55+08:00`.
+Source evidence: `n8n-io/n8n`, `196628` stars at `2026-07-16T17:36:22+08:00`.

@@ -12,7 +12,7 @@
 cp -R skills/testing-qa/playwright-e2e-verification ~/.codex/skills/playwright-e2e-verification
 ```
 
-来源证据：`openai/skills` 中的 `playwright`，检查时 stars 为 `23377`，时间 `2026-07-08T17:38:23+08:00`。
+来源证据：`openai/skills` 中的 `playwright`，检查时 stars 为 `23799`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/testing-qa/playwright-e2e-verification ~/.codex/skills/playwright-e2e-verification
 ```
 
-Source evidence: `openai/skills` `playwright`, `23377` stars at `2026-07-08T17:38:23+08:00`.
+Source evidence: `openai/skills` `playwright`, `23799` stars at `2026-07-16T17:36:22+08:00`.

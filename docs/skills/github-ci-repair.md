@@ -12,7 +12,7 @@
 cp -R skills/software-engineering-development/github-ci-repair ~/.codex/skills/github-ci-repair
 ```
 
-来源证据：`openai/skills` 中的 `gh-fix-ci`，检查时 stars 为 `23377`，时间 `2026-07-08T17:38:23+08:00`。
+来源证据：`openai/skills` 中的 `gh-fix-ci`，检查时 stars 为 `23799`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/software-engineering-development/github-ci-repair ~/.codex/skills/github-ci-repair
 ```
 
-Source evidence: `openai/skills` `gh-fix-ci`, `23377` stars at `2026-07-08T17:38:23+08:00`.
+Source evidence: `openai/skills` `gh-fix-ci`, `23799` stars at `2026-07-16T17:36:22+08:00`.

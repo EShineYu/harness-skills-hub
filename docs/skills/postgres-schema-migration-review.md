@@ -12,7 +12,7 @@
 cp -R skills/domain-specific/postgres-schema-migration-review ~/.codex/skills/postgres-schema-migration-review
 ```
 
-来源证据：`postgres/postgres`，检查时 stars 为 `21433`，时间 `2026-07-11T17:34:55+08:00`。
+来源证据：`postgres/postgres`，检查时 stars 为 `21478`，时间 `2026-07-16T17:36:22+08:00`。
 
 ## English
 
@@ -26,4 +26,4 @@ Install example:
 cp -R skills/domain-specific/postgres-schema-migration-review ~/.codex/skills/postgres-schema-migration-review
 ```
 
-Source evidence: `postgres/postgres`, `21433` stars at `2026-07-11T17:34:55+08:00`.
+Source evidence: `postgres/postgres`, `21478` stars at `2026-07-16T17:36:22+08:00`.

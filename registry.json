@@ -772,6 +772,158 @@
       "usage_doc": "docs/skills/supabase-app-integration-review.md",
       "status": "official",
       "aliases": ["supabase-review", "supabase-rls-review"]
+    },
+    {
+      "slug": "go-code-quality-review",
+      "name": "go-code-quality-review",
+      "category": "software-engineering-development",
+      "tags": ["go", "golang", "gofmt", "go-vet", "staticcheck", "race-tests", "benchmarks"],
+      "source_url": "https://github.com/golang/go",
+      "evidence_url": "https://api.github.com/repos/golang/go",
+      "stars": 135317,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/go-code-quality-review",
+        "claude-code": "~/.claude/skills/go-code-quality-review"
+      },
+      "skill_path": "skills/software-engineering-development/go-code-quality-review",
+      "usage_doc": "docs/skills/go-code-quality-review.md",
+      "status": "official",
+      "aliases": ["golang-quality-review", "go-static-analysis-review"]
+    },
+    {
+      "slug": "cypress-e2e-test-maintenance",
+      "name": "cypress-e2e-test-maintenance",
+      "category": "testing-qa",
+      "tags": ["cypress", "e2e", "browser-testing", "fixtures", "ci", "flakiness"],
+      "source_url": "https://github.com/cypress-io/cypress",
+      "evidence_url": "https://api.github.com/repos/cypress-io/cypress",
+      "stars": 50621,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/cypress-e2e-test-maintenance",
+        "claude-code": "~/.claude/skills/cypress-e2e-test-maintenance"
+      },
+      "skill_path": "skills/testing-qa/cypress-e2e-test-maintenance",
+      "usage_doc": "docs/skills/cypress-e2e-test-maintenance.md",
+      "status": "official",
+      "aliases": ["cypress-test-review", "cypress-flake-repair"]
+    },
+    {
+      "slug": "grafana-dashboard-observability-review",
+      "name": "grafana-dashboard-observability-review",
+      "category": "devops-cloud-sre",
+      "tags": ["grafana", "observability", "dashboards", "alerts", "slo", "promql", "logql"],
+      "source_url": "https://github.com/grafana/grafana",
+      "evidence_url": "https://api.github.com/repos/grafana/grafana",
+      "stars": 75709,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/grafana-dashboard-observability-review",
+        "claude-code": "~/.claude/skills/grafana-dashboard-observability-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/grafana-dashboard-observability-review",
+      "usage_doc": "docs/skills/grafana-dashboard-observability-review.md",
+      "status": "official",
+      "aliases": ["grafana-dashboard-review", "observability-dashboard-review"]
+    },
+    {
+      "slug": "gitleaks-secret-scanning",
+      "name": "gitleaks-secret-scanning",
+      "category": "security",
+      "tags": ["gitleaks", "secrets", "secret-scanning", "ci", "pre-commit", "security"],
+      "source_url": "https://github.com/gitleaks/gitleaks",
+      "evidence_url": "https://api.github.com/repos/gitleaks/gitleaks",
+      "stars": 28231,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/gitleaks-secret-scanning",
+        "claude-code": "~/.claude/skills/gitleaks-secret-scanning"
+      },
+      "skill_path": "skills/security/gitleaks-secret-scanning",
+      "usage_doc": "docs/skills/gitleaks-secret-scanning.md",
+      "status": "official",
+      "aliases": ["gitleaks-review", "secret-scanning-review"]
+    },
+    {
+      "slug": "mkdocs-documentation-site-maintenance",
+      "name": "mkdocs-documentation-site-maintenance",
+      "category": "docs-knowledge",
+      "tags": ["mkdocs", "documentation", "markdown", "navigation", "links", "docs-build"],
+      "source_url": "https://github.com/mkdocs/mkdocs",
+      "evidence_url": "https://api.github.com/repos/mkdocs/mkdocs",
+      "stars": 22271,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mkdocs-documentation-site-maintenance",
+        "claude-code": "~/.claude/skills/mkdocs-documentation-site-maintenance"
+      },
+      "skill_path": "skills/docs-knowledge/mkdocs-documentation-site-maintenance",
+      "usage_doc": "docs/skills/mkdocs-documentation-site-maintenance.md",
+      "status": "official",
+      "aliases": ["mkdocs-site-review", "mkdocs-docs-maintenance"]
+    },
+    {
+      "slug": "django-app-architecture-review",
+      "name": "django-app-architecture-review",
+      "category": "domain-specific",
+      "tags": ["django", "python", "orm", "migrations", "views", "settings", "web-app"],
+      "source_url": "https://github.com/django/django",
+      "evidence_url": "https://api.github.com/repos/django/django",
+      "stars": 88185,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/django-app-architecture-review",
+        "claude-code": "~/.claude/skills/django-app-architecture-review"
+      },
+      "skill_path": "skills/domain-specific/django-app-architecture-review",
+      "usage_doc": "docs/skills/django-app-architecture-review.md",
+      "status": "official",
+      "aliases": ["django-service-review", "django-orm-migration-review"]
+    },
+    {
+      "slug": "airflow-dag-pipeline-review",
+      "name": "airflow-dag-pipeline-review",
+      "category": "data-ai-ml",
+      "tags": ["airflow", "dag", "data-pipeline", "scheduling", "backfill", "orchestration"],
+      "source_url": "https://github.com/apache/airflow",
+      "evidence_url": "https://api.github.com/repos/apache/airflow",
+      "stars": 46209,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/airflow-dag-pipeline-review",
+        "claude-code": "~/.claude/skills/airflow-dag-pipeline-review"
+      },
+      "skill_path": "skills/data-ai-ml/airflow-dag-pipeline-review",
+      "usage_doc": "docs/skills/airflow-dag-pipeline-review.md",
+      "status": "official",
+      "aliases": ["airflow-dag-review", "airflow-pipeline-review"]
+    },
+    {
+      "slug": "radix-ui-accessible-component-review",
+      "name": "radix-ui-accessible-component-review",
+      "category": "product-design",
+      "tags": ["radix-ui", "accessibility", "components", "keyboard", "focus", "design-system"],
+      "source_url": "https://github.com/radix-ui/primitives",
+      "evidence_url": "https://api.github.com/repos/radix-ui/primitives",
+      "stars": 19084,
+      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/radix-ui-accessible-component-review",
+        "claude-code": "~/.claude/skills/radix-ui-accessible-component-review"
+      },
+      "skill_path": "skills/product-design/radix-ui-accessible-component-review",
+      "usage_doc": "docs/skills/radix-ui-accessible-component-review.md",
+      "status": "official",
+      "aliases": ["radix-component-review", "accessible-component-composition-review"]
     }
   ]
 }

@@ -74,8 +74,16 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `scikit-learn-model-evaluation` | `data-ai-ml` | 66742 | [中文/English](docs/skills/scikit-learn-model-evaluation.md) |
 | `shadcn-ui-component-review` | `product-design` | 119444 | [中文/English](docs/skills/shadcn-ui-component-review.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
+| `go-code-quality-review` | `software-engineering-development` | 135317 | [中文/English](docs/skills/go-code-quality-review.md) |
+| `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
+| `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75709 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
+| `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
+| `mkdocs-documentation-site-maintenance` | `docs-knowledge` | 22271 | [中文/English](docs/skills/mkdocs-documentation-site-maintenance.md) |
+| `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
+| `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
+| `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
 
-Latest star snapshot time: `2026-07-21T17:35:00+08:00`.
+Latest star snapshot time: `2026-07-22T17:33:11+08:00`.
 
 ## 安装 / Install
 

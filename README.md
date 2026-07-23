@@ -82,8 +82,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
+| `biome-web-toolchain-review` | `software-engineering-development` | 25348 | [中文/English](docs/skills/biome-web-toolchain-review.md) |
+| `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
+| `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
+| `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
+| `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
+| `astro-content-site-maintenance` | `docs-knowledge` | 61235 | [中文/English](docs/skills/astro-content-site-maintenance.md) |
 
-Latest star snapshot time: `2026-07-22T17:33:11+08:00`.
+Latest star snapshot time: `2026-07-23T17:33:34+08:00`.
 
 ## 安装 / Install
 

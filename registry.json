@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-23T17:33:34+08:00",
+  "generated_at": "2026-07-24T17:32:24+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -1038,6 +1038,120 @@
       "usage_doc": "docs/skills/astro-content-site-maintenance.md",
       "status": "official",
       "aliases": ["astro-docs-site-maintenance", "astro-content-review"]
+    },
+    {
+      "slug": "vite-frontend-build-review",
+      "name": "vite-frontend-build-review",
+      "category": "software-engineering-development",
+      "tags": ["vite", "frontend", "build", "javascript", "typescript"],
+      "source_url": "https://github.com/vitejs/vite",
+      "evidence_url": "https://api.github.com/repos/vitejs/vite",
+      "stars": 82051,
+      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vite-frontend-build-review",
+        "claude-code": "~/.claude/skills/vite-frontend-build-review"
+      },
+      "skill_path": "skills/software-engineering-development/vite-frontend-build-review",
+      "usage_doc": "docs/skills/vite-frontend-build-review.md",
+      "status": "official",
+      "aliases": ["vite-build-review", "vite-config-review"]
+    },
+    {
+      "slug": "jest-unit-test-maintenance",
+      "name": "jest-unit-test-maintenance",
+      "category": "testing-qa",
+      "tags": ["jest", "unit-testing", "mocks", "snapshots", "javascript"],
+      "source_url": "https://github.com/jestjs/jest",
+      "evidence_url": "https://api.github.com/repos/jestjs/jest",
+      "stars": 45454,
+      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/jest-unit-test-maintenance",
+        "claude-code": "~/.claude/skills/jest-unit-test-maintenance"
+      },
+      "skill_path": "skills/testing-qa/jest-unit-test-maintenance",
+      "usage_doc": "docs/skills/jest-unit-test-maintenance.md",
+      "status": "official",
+      "aliases": ["jest-test-maintenance", "jest-testing-review"]
+    },
+    {
+      "slug": "docker-compose-local-stack-review",
+      "name": "docker-compose-local-stack-review",
+      "category": "devops-cloud-sre",
+      "tags": ["docker-compose", "containers", "local-development", "devops"],
+      "source_url": "https://github.com/docker/compose",
+      "evidence_url": "https://api.github.com/repos/docker/compose",
+      "stars": 37884,
+      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docker-compose-local-stack-review",
+        "claude-code": "~/.claude/skills/docker-compose-local-stack-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/docker-compose-local-stack-review",
+      "usage_doc": "docs/skills/docker-compose-local-stack-review.md",
+      "status": "official",
+      "aliases": ["docker-compose-review", "compose-dev-stack-review"]
+    },
+    {
+      "slug": "sentry-error-monitoring-triage",
+      "name": "sentry-error-monitoring-triage",
+      "category": "devops-cloud-sre",
+      "tags": ["sentry", "observability", "errors", "monitoring", "triage"],
+      "source_url": "https://github.com/getsentry/sentry",
+      "evidence_url": "https://api.github.com/repos/getsentry/sentry",
+      "stars": 44373,
+      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/sentry-error-monitoring-triage",
+        "claude-code": "~/.claude/skills/sentry-error-monitoring-triage"
+      },
+      "skill_path": "skills/devops-cloud-sre/sentry-error-monitoring-triage",
+      "usage_doc": "docs/skills/sentry-error-monitoring-triage.md",
+      "status": "official",
+      "aliases": ["sentry-triage", "sentry-monitoring-review"]
+    },
+    {
+      "slug": "clickhouse-analytics-schema-review",
+      "name": "clickhouse-analytics-schema-review",
+      "category": "data-ai-ml",
+      "tags": ["clickhouse", "analytics", "schema", "sql", "performance"],
+      "source_url": "https://github.com/ClickHouse/ClickHouse",
+      "evidence_url": "https://api.github.com/repos/ClickHouse/ClickHouse",
+      "stars": 48830,
+      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/clickhouse-analytics-schema-review",
+        "claude-code": "~/.claude/skills/clickhouse-analytics-schema-review"
+      },
+      "skill_path": "skills/data-ai-ml/clickhouse-analytics-schema-review",
+      "usage_doc": "docs/skills/clickhouse-analytics-schema-review.md",
+      "status": "official",
+      "aliases": ["clickhouse-schema-review", "clickhouse-query-performance-review"]
+    },
+    {
+      "slug": "authjs-authentication-flow-review",
+      "name": "authjs-authentication-flow-review",
+      "category": "domain-specific",
+      "tags": ["authjs", "nextauth", "authentication", "security", "sessions"],
+      "source_url": "https://github.com/nextauthjs/next-auth",
+      "evidence_url": "https://api.github.com/repos/nextauthjs/next-auth",
+      "stars": 28307,
+      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/authjs-authentication-flow-review",
+        "claude-code": "~/.claude/skills/authjs-authentication-flow-review"
+      },
+      "skill_path": "skills/domain-specific/authjs-authentication-flow-review",
+      "usage_doc": "docs/skills/authjs-authentication-flow-review.md",
+      "status": "official",
+      "aliases": ["nextauth-authentication-review", "authjs-session-review"]
     }
   ]
 }

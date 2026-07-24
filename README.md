@@ -88,8 +88,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
 | `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
 | `astro-content-site-maintenance` | `docs-knowledge` | 61235 | [中文/English](docs/skills/astro-content-site-maintenance.md) |
+| `vite-frontend-build-review` | `software-engineering-development` | 82051 | [中文/English](docs/skills/vite-frontend-build-review.md) |
+| `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
+| `docker-compose-local-stack-review` | `devops-cloud-sre` | 37884 | [中文/English](docs/skills/docker-compose-local-stack-review.md) |
+| `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
+| `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
+| `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 
-Latest star snapshot time: `2026-07-23T17:33:34+08:00`.
+Latest star snapshot time: `2026-07-24T17:32:24+08:00`.
 
 ## 安装 / Install
 

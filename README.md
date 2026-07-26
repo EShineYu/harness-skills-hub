@@ -94,8 +94,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
+| `rust-code-quality-review` | `software-engineering-development` | 114856 | [中文/English](docs/skills/rust-code-quality-review.md) |
+| `argo-cd-gitops-release-review` | `devops-cloud-sre` | 23726 | [中文/English](docs/skills/argo-cd-gitops-release-review.md) |
+| `transformers-llm-integration-review` | `data-ai-ml` | 162992 | [中文/English](docs/skills/transformers-llm-integration-review.md) |
+| `opa-policy-as-code-review` | `security` | 12023 | [中文/English](docs/skills/opa-policy-as-code-review.md) |
+| `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
 
-Latest star snapshot time: `2026-07-24T17:32:24+08:00`.
+Latest star snapshot time: `2026-07-26T17:32:52+08:00`.
 
 ## 安装 / Install
 

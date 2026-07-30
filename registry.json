@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-20T17:34:00+08:00",
+  "generated_at": "2026-07-30T17:34:54+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -497,6 +497,44 @@
       "status": "official"
     },
     {
+      "slug": "k6-performance-testing",
+      "name": "k6-performance-testing",
+      "category": "testing-qa",
+      "tags": [
+        "k6",
+        "performance-testing",
+        "load-testing",
+        "thresholds",
+        "ci"
+      ],
+      "source_url": "https://github.com/grafana/k6",
+      "evidence_url": "https://api.github.com/repos/grafana/k6",
+      "stars": 31143,
+      "aliases": [
+        "k6-load-testing",
+        "k6-performance-review"
+      ],
+      "stars_checked_at": "2026-07-30T17:34:54+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/k6-performance-testing",
+        "claude-code": "~/.claude/skills/k6-performance-testing"
+      },
+      "skill_path": "skills/testing-qa/k6-performance-testing",
+      "usage_doc": "docs/skills/k6-performance-testing.md",
+      "status": "official"
+    },
+    {
       "slug": "playwright-e2e-verification",
       "name": "playwright-e2e-verification",
       "category": "testing-qa",
@@ -952,6 +990,44 @@
       "status": "official"
     },
     {
+      "slug": "loki-log-investigation",
+      "name": "loki-log-investigation",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "loki",
+        "logql",
+        "logs",
+        "incident-response",
+        "observability"
+      ],
+      "source_url": "https://github.com/grafana/loki",
+      "evidence_url": "https://api.github.com/repos/grafana/loki",
+      "stars": 28642,
+      "aliases": [
+        "loki-incident-investigation",
+        "logql-investigation"
+      ],
+      "stars_checked_at": "2026-07-30T17:34:54+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/loki-log-investigation",
+        "claude-code": "~/.claude/skills/loki-log-investigation"
+      },
+      "skill_path": "skills/devops-cloud-sre/loki-log-investigation",
+      "usage_doc": "docs/skills/loki-log-investigation.md",
+      "status": "official"
+    },
+    {
       "slug": "mcp-builder",
       "name": "mcp-builder",
       "category": "devops-cloud-sre",
@@ -1126,6 +1202,44 @@
       },
       "skill_path": "skills/devops-cloud-sre/terraform-plan-review",
       "usage_doc": "docs/skills/terraform-plan-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "dbt-data-transformation-review",
+      "name": "dbt-data-transformation-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "dbt",
+        "data-transformation",
+        "analytics-engineering",
+        "data-tests",
+        "lineage"
+      ],
+      "source_url": "https://github.com/dbt-labs/dbt-core",
+      "evidence_url": "https://api.github.com/repos/dbt-labs/dbt-core",
+      "stars": 13544,
+      "aliases": [
+        "dbt-project-review",
+        "dbt-transformation-review"
+      ],
+      "stars_checked_at": "2026-07-30T17:34:54+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/dbt-data-transformation-review",
+        "claude-code": "~/.claude/skills/dbt-data-transformation-review"
+      },
+      "skill_path": "skills/data-ai-ml/dbt-data-transformation-review",
+      "usage_doc": "docs/skills/dbt-data-transformation-review.md",
       "status": "official"
     },
     {

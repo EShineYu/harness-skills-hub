@@ -58,6 +58,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-compose-stack-review` | `devops-cloud-sre` | 37836 | [中文/English](docs/skills/docker-compose-stack-review.md) |
 | `docker-container-build-review` | `devops-cloud-sre` | 71895 | [中文/English](docs/skills/docker-container-build-review.md) |
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
+| `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123475 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `mcp-builder` | `devops-cloud-sre` | 159338 | [中文/English](docs/skills/mcp-builder.md) |
@@ -66,6 +67,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
+| `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
 | `pandas-dataframe-analysis` | `data-ai-ml` | 49168 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |
@@ -88,6 +90,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `mkdocs-documentation-site` | `docs-knowledge` | 22255 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 | `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
 | `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
+| `shadcn-ui-component-workflow` | `product-design` | 120206 | [中文/English](docs/skills/shadcn-ui-component-workflow.md) |
 | `storybook-component-workflow` | `product-design` | 90514 | [中文/English](docs/skills/storybook-component-workflow.md) |
 | `tailwind-design-system-review` | `product-design` | 95910 | [中文/English](docs/skills/tailwind-design-system-review.md) |
 | `tailwind-responsive-ui` | `product-design` | 95999 | [中文/English](docs/skills/tailwind-responsive-ui.md) |
@@ -97,14 +100,16 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 195628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
+| `pnpm-workspace-maintenance` | `productivity-automation` | 35926 | [中文/English](docs/skills/pnpm-workspace-maintenance.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21397 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 | `prisma-data-model-workflow` | `domain-specific` | 47360 | [中文/English](docs/skills/prisma-data-model-workflow.md) |
 | `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
 | `prisma-schema-workflow` | `domain-specific` | 47107 | [中文/English](docs/skills/prisma-schema-workflow.md) |
+| `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-07-20T17:34:00+08:00`.
+Latest star snapshot time: `2026-07-31T19:49:55+08:00`.
 
 ## 安装 / Install
 

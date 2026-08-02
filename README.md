@@ -54,6 +54,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
 | `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
+| `k6-performance-testing` | `testing-qa` | 31143 | [中文/English](docs/skills/k6-performance-testing.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
 | `pytest-python-testing` | `testing-qa` | 14339 | [中文/English](docs/skills/pytest-python-testing.md) |
 | `pytest-test-suite-design` | `testing-qa` | 14325 | [中文/English](docs/skills/pytest-test-suite-design.md) |
@@ -70,6 +71,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75709 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
+| `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
 | `prometheus-alerting-review` | `devops-cloud-sre` | 65197 | [中文/English](docs/skills/prometheus-alerting-review.md) |
 | `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
@@ -79,6 +81,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
+| `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
@@ -133,7 +136,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-07-26T17:32:52+08:00`.
+Latest star snapshot time: `2026-07-30T17:34:54+08:00`.
 
 ## 安装 / Install
 

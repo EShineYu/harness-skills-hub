@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-31T19:49:55+08:00",
+  "generated_at": "2026-08-01T17:37:00+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -591,13 +591,18 @@
         "vite",
         "frontend",
         "build",
-        "javascript",
-        "typescript"
+        "dev-server",
+        "plugins",
+        "ssr"
       ],
       "source_url": "https://github.com/vitejs/vite",
       "evidence_url": "https://api.github.com/repos/vitejs/vite",
-      "stars": 82051,
-      "stars_checked_at": "2026-07-24T17:32:24+08:00",
+      "stars": 82162,
+      "aliases": [
+        "vite-build-review",
+        "vite-config-review"
+      ],
+      "stars_checked_at": "2026-08-01T17:37:00+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -615,11 +620,7 @@
       },
       "skill_path": "skills/software-engineering-development/vite-frontend-build-review",
       "usage_doc": "docs/skills/vite-frontend-build-review.md",
-      "status": "official",
-      "aliases": [
-        "vite-build-review",
-        "vite-config-review"
-      ]
+      "status": "official"
     },
     {
       "slug": "zod-schema-validation",
@@ -2502,15 +2503,19 @@
       "tags": [
         "astro",
         "documentation",
-        "content",
+        "content-collections",
         "mdx",
         "static-site",
-        "performance"
+        "frontend"
       ],
       "source_url": "https://github.com/withastro/astro",
       "evidence_url": "https://api.github.com/repos/withastro/astro",
-      "stars": 61235,
-      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "stars": 61436,
+      "aliases": [
+        "astro-docs-site-review",
+        "astro-content-review"
+      ],
+      "stars_checked_at": "2026-08-01T17:31:00+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2528,11 +2533,7 @@
       },
       "skill_path": "skills/docs-knowledge/astro-content-site-maintenance",
       "usage_doc": "docs/skills/astro-content-site-maintenance.md",
-      "status": "official",
-      "aliases": [
-        "astro-docs-site-maintenance",
-        "astro-content-review"
-      ]
+      "status": "official"
     },
     {
       "slug": "codex-skill-creator",
@@ -3183,6 +3184,45 @@
       "status": "official"
     },
     {
+      "slug": "bun-runtime-tooling-review",
+      "name": "bun-runtime-tooling-review",
+      "category": "productivity-automation",
+      "tags": [
+        "bun",
+        "runtime",
+        "package-management",
+        "testing",
+        "bundling",
+        "node-compatibility"
+      ],
+      "source_url": "https://github.com/oven-sh/bun",
+      "evidence_url": "https://api.github.com/repos/oven-sh/bun",
+      "stars": 95128,
+      "aliases": [
+        "bun-tooling-review",
+        "bun-runtime-review"
+      ],
+      "stars_checked_at": "2026-08-01T17:37:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/bun-runtime-tooling-review",
+        "claude-code": "~/.claude/skills/bun-runtime-tooling-review"
+      },
+      "skill_path": "skills/productivity-automation/bun-runtime-tooling-review",
+      "usage_doc": "docs/skills/bun-runtime-tooling-review.md",
+      "status": "official"
+    },
+    {
       "slug": "dependency-renovation-review",
       "name": "dependency-renovation-review",
       "category": "productivity-automation",
@@ -3252,6 +3292,45 @@
       },
       "skill_path": "skills/productivity-automation/n8n-workflow-automation",
       "usage_doc": "docs/skills/n8n-workflow-automation.md",
+      "status": "official"
+    },
+    {
+      "slug": "nx-monorepo-task-graph",
+      "name": "nx-monorepo-task-graph",
+      "category": "productivity-automation",
+      "tags": [
+        "nx",
+        "monorepo",
+        "task-graph",
+        "affected",
+        "cache",
+        "ci"
+      ],
+      "source_url": "https://github.com/nrwl/nx",
+      "evidence_url": "https://api.github.com/repos/nrwl/nx",
+      "stars": 29164,
+      "aliases": [
+        "nx-affected-review",
+        "nx-monorepo-review"
+      ],
+      "stars_checked_at": "2026-08-01T17:31:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/nx-monorepo-task-graph",
+        "claude-code": "~/.claude/skills/nx-monorepo-task-graph"
+      },
+      "skill_path": "skills/productivity-automation/nx-monorepo-task-graph",
+      "usage_doc": "docs/skills/nx-monorepo-task-graph.md",
       "status": "official"
     },
     {
@@ -3330,6 +3409,45 @@
         "pnpm-monorepo-maintenance",
         "pnpm-lockfile-review"
       ]
+    },
+    {
+      "slug": "uv-python-environment-management",
+      "name": "uv-python-environment-management",
+      "category": "productivity-automation",
+      "tags": [
+        "uv",
+        "python",
+        "dependencies",
+        "virtualenv",
+        "lockfile",
+        "packaging"
+      ],
+      "source_url": "https://github.com/astral-sh/uv",
+      "evidence_url": "https://api.github.com/repos/astral-sh/uv",
+      "stars": 88190,
+      "aliases": [
+        "uv-python-workflow",
+        "uv-dependency-management"
+      ],
+      "stars_checked_at": "2026-08-01T17:31:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/uv-python-environment-management",
+        "claude-code": "~/.claude/skills/uv-python-environment-management"
+      },
+      "skill_path": "skills/productivity-automation/uv-python-environment-management",
+      "usage_doc": "docs/skills/uv-python-environment-management.md",
+      "status": "official"
     },
     {
       "slug": "uv-python-workspace-management",
@@ -3447,6 +3565,45 @@
         "django-service-review",
         "django-orm-migration-review"
       ]
+    },
+    {
+      "slug": "drizzle-orm-schema-workflow",
+      "name": "drizzle-orm-schema-workflow",
+      "category": "domain-specific",
+      "tags": [
+        "drizzle",
+        "orm",
+        "database",
+        "schema",
+        "migration",
+        "typescript"
+      ],
+      "source_url": "https://github.com/drizzle-team/drizzle-orm",
+      "evidence_url": "https://api.github.com/repos/drizzle-team/drizzle-orm",
+      "stars": 35327,
+      "aliases": [
+        "drizzle-schema-review",
+        "drizzle-migration-workflow"
+      ],
+      "stars_checked_at": "2026-08-01T17:31:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/drizzle-orm-schema-workflow",
+        "claude-code": "~/.claude/skills/drizzle-orm-schema-workflow"
+      },
+      "skill_path": "skills/domain-specific/drizzle-orm-schema-workflow",
+      "usage_doc": "docs/skills/drizzle-orm-schema-workflow.md",
+      "status": "official"
     },
     {
       "slug": "express-api-middleware-review",

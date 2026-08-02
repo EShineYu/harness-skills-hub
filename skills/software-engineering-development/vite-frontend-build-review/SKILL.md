@@ -1,18 +1,17 @@
 ---
 name: vite-frontend-build-review
-description: Use when configuring, migrating, or debugging Vite projects, including dev server behavior, production builds, plugin order, dependency pre-bundling, environment variables, library mode, or framework integrations.
+description: Use when configuring, debugging, or reviewing Vite frontend builds, dev server behavior, plugins, dependency optimization, SSR, or library mode.
 ---
 
 # Vite Frontend Build Review
 
-Use this workflow for Vite work:
+Use this workflow for Vite projects:
 
-1. Identify the Vite version, framework plugin, package manager, entry points, config files, env files, and build commands.
-2. Separate dev-server behavior, dependency optimization, production bundling, SSR, preview, and test tooling before changing config.
-3. Inspect plugin order, aliases, asset handling, CSS pipeline, dynamic imports, and server proxy rules for the reported symptom.
-4. Keep environment variables explicit and verify only intended `VITE_` variables reach client code.
-5. Prefer narrow config changes over replacing the build stack or adding broad compatibility plugins.
-6. Validate with the smallest relevant command first, then run the project build or affected framework check.
-7. Report bundle, runtime, env, and plugin behavior changes, including any remaining framework-specific caveats.
+1. Identify the Vite version, framework plugin, package manager, entrypoints, build target, SSR mode, and deployment environment.
+2. Keep dev server behavior, production build output, preview behavior, and test setup separate; do not assume one proves the others.
+3. Review plugins, aliases, environment variables, asset handling, dependency optimization, CSS processing, and chunk output together.
+4. Preserve existing framework conventions and avoid broad config rewrites when a scoped plugin or option fixes the problem.
+5. Verify with the repository's lint/typecheck plus `vite build` or the package script that wraps it; use `vite preview` or a browser pass for route/runtime issues.
+6. Report any unverified browser target, SSR adapter, CDN path, or environment variable assumption.
 
-Do not migrate a project to Vite unless the repository already has that goal.
+Do not introduce a second bundler or package manager unless the task is an explicit migration.

@@ -48,9 +48,11 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `tanstack-query-state-review` | `software-engineering-development` | 49980 | [中文/English](docs/skills/tanstack-query-state-review.md) |
 | `test-driven-development` | `software-engineering-development` | 255706 | [中文/English](docs/skills/test-driven-development.md) |
 | `typescript-strict-migration` | `software-engineering-development` | 109856 | [中文/English](docs/skills/typescript-strict-migration.md) |
+| `vite-frontend-build-review` | `software-engineering-development` | 82051 | [中文/English](docs/skills/vite-frontend-build-review.md) |
 | `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
+| `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
 | `pytest-python-testing` | `testing-qa` | 14339 | [中文/English](docs/skills/pytest-python-testing.md) |
 | `pytest-test-suite-design` | `testing-qa` | 14325 | [中文/English](docs/skills/pytest-test-suite-design.md) |
@@ -59,6 +61,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `webapp-testing` | `testing-qa` | 161564 | [中文/English](docs/skills/webapp-testing.md) |
 | `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
 | `docker-compose-environment-review` | `devops-cloud-sre` | 37788 | [中文/English](docs/skills/docker-compose-environment-review.md) |
+| `docker-compose-local-stack-review` | `devops-cloud-sre` | 37884 | [中文/English](docs/skills/docker-compose-local-stack-review.md) |
 | `docker-compose-stack-review` | `devops-cloud-sre` | 37836 | [中文/English](docs/skills/docker-compose-stack-review.md) |
 | `docker-container-build-review` | `devops-cloud-sre` | 71895 | [中文/English](docs/skills/docker-container-build-review.md) |
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
@@ -68,10 +71,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
 | `prometheus-alerting-review` | `devops-cloud-sre` | 65197 | [中文/English](docs/skills/prometheus-alerting-review.md) |
 | `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
+| `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
+| `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
@@ -111,6 +116,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
+| `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
 | `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
@@ -122,7 +128,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-07-23T17:33:34+08:00`.
+Latest star snapshot time: `2026-07-24T17:32:24+08:00`.
 
 ## 安装 / Install
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-24T17:32:24+08:00",
+  "generated_at": "2026-07-26T17:32:52+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -407,6 +407,40 @@
         "ruff-lint-review",
         "python-lint-format-review"
       ]
+    },
+    {
+      "slug": "rust-code-quality-review",
+      "name": "rust-code-quality-review",
+      "category": "software-engineering-development",
+      "tags": [
+        "rust",
+        "cargo",
+        "clippy",
+        "quality",
+        "unsafe"
+      ],
+      "source_url": "https://github.com/rust-lang/rust",
+      "evidence_url": "https://api.github.com/repos/rust-lang/rust",
+      "stars": 114856,
+      "stars_checked_at": "2026-07-26T17:32:52+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/rust-code-quality-review",
+        "claude-code": "~/.claude/skills/rust-code-quality-review"
+      },
+      "skill_path": "skills/software-engineering-development/rust-code-quality-review",
+      "usage_doc": "docs/skills/rust-code-quality-review.md",
+      "status": "official"
     },
     {
       "slug": "systematic-debugging",
@@ -981,6 +1015,40 @@
       },
       "skill_path": "skills/devops-cloud-sre/ansible-playbook-review",
       "usage_doc": "docs/skills/ansible-playbook-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "argo-cd-gitops-release-review",
+      "name": "argo-cd-gitops-release-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "argo-cd",
+        "gitops",
+        "kubernetes",
+        "continuous-delivery",
+        "release"
+      ],
+      "source_url": "https://github.com/argoproj/argo-cd",
+      "evidence_url": "https://api.github.com/repos/argoproj/argo-cd",
+      "stars": 23726,
+      "stars_checked_at": "2026-07-26T17:32:52+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/argo-cd-gitops-release-review",
+        "claude-code": "~/.claude/skills/argo-cd-gitops-release-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/argo-cd-gitops-release-review",
+      "usage_doc": "docs/skills/argo-cd-gitops-release-review.md",
       "status": "official"
     },
     {
@@ -1850,6 +1918,40 @@
       ]
     },
     {
+      "slug": "transformers-llm-integration-review",
+      "name": "transformers-llm-integration-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "transformers",
+        "llm",
+        "hugging-face",
+        "inference",
+        "fine-tuning"
+      ],
+      "source_url": "https://github.com/huggingface/transformers",
+      "evidence_url": "https://api.github.com/repos/huggingface/transformers",
+      "stars": 162992,
+      "stars_checked_at": "2026-07-26T17:32:52+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/transformers-llm-integration-review",
+        "claude-code": "~/.claude/skills/transformers-llm-integration-review"
+      },
+      "skill_path": "skills/data-ai-ml/transformers-llm-integration-review",
+      "usage_doc": "docs/skills/transformers-llm-integration-review.md",
+      "status": "official"
+    },
+    {
       "slug": "transformers-model-integration",
       "name": "transformers-model-integration",
       "category": "data-ai-ml",
@@ -1959,6 +2061,40 @@
         "gitleaks-review",
         "secret-scanning-review"
       ]
+    },
+    {
+      "slug": "opa-policy-as-code-review",
+      "name": "opa-policy-as-code-review",
+      "category": "security",
+      "tags": [
+        "opa",
+        "rego",
+        "policy-as-code",
+        "authorization",
+        "compliance"
+      ],
+      "source_url": "https://github.com/open-policy-agent/opa",
+      "evidence_url": "https://api.github.com/repos/open-policy-agent/opa",
+      "stars": 12023,
+      "stars_checked_at": "2026-07-26T17:32:52+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/opa-policy-as-code-review",
+        "claude-code": "~/.claude/skills/opa-policy-as-code-review"
+      },
+      "skill_path": "skills/security/opa-policy-as-code-review",
+      "usage_doc": "docs/skills/opa-policy-as-code-review.md",
+      "status": "official"
     },
     {
       "slug": "security-threat-modeling",
@@ -3085,6 +3221,40 @@
         "django-service-review",
         "django-orm-migration-review"
       ]
+    },
+    {
+      "slug": "express-api-middleware-review",
+      "name": "express-api-middleware-review",
+      "category": "domain-specific",
+      "tags": [
+        "express",
+        "nodejs",
+        "api",
+        "middleware",
+        "error-handling"
+      ],
+      "source_url": "https://github.com/expressjs/express",
+      "evidence_url": "https://api.github.com/repos/expressjs/express",
+      "stars": 69253,
+      "stars_checked_at": "2026-07-26T17:32:52+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/express-api-middleware-review",
+        "claude-code": "~/.claude/skills/express-api-middleware-review"
+      },
+      "skill_path": "skills/domain-specific/express-api-middleware-review",
+      "usage_doc": "docs/skills/express-api-middleware-review.md",
+      "status": "official"
     },
     {
       "slug": "fastapi-service-design",

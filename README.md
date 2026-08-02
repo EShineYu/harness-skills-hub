@@ -70,11 +70,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
+| `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
 | `prometheus-alerting-review` | `devops-cloud-sre` | 65197 | [中文/English](docs/skills/prometheus-alerting-review.md) |
 | `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
+| `pulumi-infrastructure-review` | `devops-cloud-sre` | 25509 | [中文/English](docs/skills/pulumi-infrastructure-review.md) |
 | `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
@@ -82,6 +84,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
+| `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
@@ -134,17 +137,19 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `drizzle-orm-schema-workflow` | `domain-specific` | 35327 | [中文/English](docs/skills/drizzle-orm-schema-workflow.md) |
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
+| `laravel-app-maintenance` | `domain-specific` | 34835 | [中文/English](docs/skills/laravel-app-maintenance.md) |
 | `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21478 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 | `prisma-data-model-workflow` | `domain-specific` | 47360 | [中文/English](docs/skills/prisma-data-model-workflow.md) |
 | `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
 | `prisma-schema-workflow` | `domain-specific` | 47107 | [中文/English](docs/skills/prisma-schema-workflow.md) |
 | `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
+| `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-01T17:37:00+08:00`.
+Latest star snapshot time: `2026-08-02T17:36:01+08:00`.
 
 ## 安装 / Install
 

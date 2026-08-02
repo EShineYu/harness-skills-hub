@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-01T17:37:00+08:00",
+  "generated_at": "2026-08-02T17:36:01+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -1340,6 +1340,41 @@
       "status": "official"
     },
     {
+      "slug": "jenkins-pipeline-ci-review",
+      "name": "jenkins-pipeline-ci-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "jenkins",
+        "ci",
+        "pipeline",
+        "jenkinsfile",
+        "groovy",
+        "agents"
+      ],
+      "source_url": "https://github.com/jenkinsci/jenkins",
+      "evidence_url": "https://api.github.com/repos/jenkinsci/jenkins",
+      "stars": 26387,
+      "stars_checked_at": "2026-08-02T17:36:01+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/jenkins-pipeline-ci-review",
+        "claude-code": "~/.claude/skills/jenkins-pipeline-ci-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/jenkins-pipeline-ci-review",
+      "usage_doc": "docs/skills/jenkins-pipeline-ci-review.md",
+      "status": "official"
+    },
+    {
       "slug": "kubernetes-deployment-review",
       "name": "kubernetes-deployment-review",
       "category": "devops-cloud-sre",
@@ -1514,6 +1549,41 @@
       },
       "skill_path": "skills/devops-cloud-sre/prometheus-alerting-slo-review",
       "usage_doc": "docs/skills/prometheus-alerting-slo-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "pulumi-infrastructure-review",
+      "name": "pulumi-infrastructure-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "pulumi",
+        "infrastructure-as-code",
+        "cloud",
+        "preview",
+        "stacks",
+        "secrets"
+      ],
+      "source_url": "https://github.com/pulumi/pulumi",
+      "evidence_url": "https://api.github.com/repos/pulumi/pulumi",
+      "stars": 25509,
+      "stars_checked_at": "2026-08-02T17:36:01+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pulumi-infrastructure-review",
+        "claude-code": "~/.claude/skills/pulumi-infrastructure-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/pulumi-infrastructure-review",
+      "usage_doc": "docs/skills/pulumi-infrastructure-review.md",
       "status": "official"
     },
     {
@@ -1778,6 +1848,41 @@
       },
       "skill_path": "skills/data-ai-ml/dbt-data-transformation-review",
       "usage_doc": "docs/skills/dbt-data-transformation-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "elasticsearch-query-index-review",
+      "name": "elasticsearch-query-index-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "elasticsearch",
+        "search",
+        "indexing",
+        "query-dsl",
+        "mappings",
+        "performance"
+      ],
+      "source_url": "https://github.com/elastic/elasticsearch",
+      "evidence_url": "https://api.github.com/repos/elastic/elasticsearch",
+      "stars": 77638,
+      "stars_checked_at": "2026-08-02T17:36:01+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/elasticsearch-query-index-review",
+        "claude-code": "~/.claude/skills/elasticsearch-query-index-review"
+      },
+      "skill_path": "skills/data-ai-ml/elasticsearch-query-index-review",
+      "usage_doc": "docs/skills/elasticsearch-query-index-review.md",
       "status": "official"
     },
     {
@@ -3678,6 +3783,41 @@
       ]
     },
     {
+      "slug": "laravel-app-maintenance",
+      "name": "laravel-app-maintenance",
+      "category": "domain-specific",
+      "tags": [
+        "laravel",
+        "php",
+        "eloquent",
+        "queues",
+        "validation",
+        "authorization"
+      ],
+      "source_url": "https://github.com/laravel/framework",
+      "evidence_url": "https://api.github.com/repos/laravel/framework",
+      "stars": 34835,
+      "stars_checked_at": "2026-08-02T17:36:01+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/laravel-app-maintenance",
+        "claude-code": "~/.claude/skills/laravel-app-maintenance"
+      },
+      "skill_path": "skills/domain-specific/laravel-app-maintenance",
+      "usage_doc": "docs/skills/laravel-app-maintenance.md",
+      "status": "official"
+    },
+    {
       "slug": "nestjs-service-architecture-review",
       "name": "nestjs-service-architecture-review",
       "category": "domain-specific",
@@ -3895,6 +4035,41 @@
         "redis-cache-review",
         "redis-key-design-review"
       ]
+    },
+    {
+      "slug": "spring-boot-service-maintenance",
+      "name": "spring-boot-service-maintenance",
+      "category": "domain-specific",
+      "tags": [
+        "spring-boot",
+        "java",
+        "kotlin",
+        "api",
+        "configuration",
+        "transactions"
+      ],
+      "source_url": "https://github.com/spring-projects/spring-boot",
+      "evidence_url": "https://api.github.com/repos/spring-projects/spring-boot",
+      "stars": 81213,
+      "stars_checked_at": "2026-08-02T17:36:01+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/spring-boot-service-maintenance",
+        "claude-code": "~/.claude/skills/spring-boot-service-maintenance"
+      },
+      "skill_path": "skills/domain-specific/spring-boot-service-maintenance",
+      "usage_doc": "docs/skills/spring-boot-service-maintenance.md",
+      "status": "official"
     },
     {
       "slug": "supabase-app-integration-review",

@@ -1,8 +1,47 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-21T17:35:00+08:00",
+  "generated_at": "2026-07-23T17:33:34+08:00",
   "minimum_source_stars": 10000,
   "skills": [
+    {
+      "slug": "biome-web-toolchain-review",
+      "name": "biome-web-toolchain-review",
+      "category": "software-engineering-development",
+      "tags": [
+        "biome",
+        "formatter",
+        "lint",
+        "javascript",
+        "typescript",
+        "toolchain"
+      ],
+      "source_url": "https://github.com/biomejs/biome",
+      "evidence_url": "https://api.github.com/repos/biomejs/biome",
+      "stars": 25348,
+      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/biome-web-toolchain-review",
+        "claude-code": "~/.claude/skills/biome-web-toolchain-review"
+      },
+      "skill_path": "skills/software-engineering-development/biome-web-toolchain-review",
+      "usage_doc": "docs/skills/biome-web-toolchain-review.md",
+      "status": "official",
+      "aliases": [
+        "biome-toolchain-review",
+        "biome-lint-format-review"
+      ]
+    },
     {
       "slug": "eslint-code-quality-review",
       "name": "eslint-code-quality-review",
@@ -1294,6 +1333,45 @@
       "status": "official"
     },
     {
+      "slug": "turborepo-monorepo-build-review",
+      "name": "turborepo-monorepo-build-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "turborepo",
+        "monorepo",
+        "build",
+        "cache",
+        "ci",
+        "javascript"
+      ],
+      "source_url": "https://github.com/vercel/turborepo",
+      "evidence_url": "https://api.github.com/repos/vercel/turborepo",
+      "stars": 30768,
+      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/turborepo-monorepo-build-review",
+        "claude-code": "~/.claude/skills/turborepo-monorepo-build-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/turborepo-monorepo-build-review",
+      "usage_doc": "docs/skills/turborepo-monorepo-build-review.md",
+      "status": "official",
+      "aliases": [
+        "turborepo-build-review",
+        "turbo-monorepo-review"
+      ]
+    },
+    {
       "slug": "airflow-dag-pipeline-review",
       "name": "airflow-dag-pipeline-review",
       "category": "data-ai-ml",
@@ -1941,6 +2019,45 @@
       "skill_path": "skills/security/trivy-vulnerability-scanning",
       "usage_doc": "docs/skills/trivy-vulnerability-scanning.md",
       "status": "official"
+    },
+    {
+      "slug": "astro-content-site-maintenance",
+      "name": "astro-content-site-maintenance",
+      "category": "docs-knowledge",
+      "tags": [
+        "astro",
+        "documentation",
+        "content",
+        "mdx",
+        "static-site",
+        "performance"
+      ],
+      "source_url": "https://github.com/withastro/astro",
+      "evidence_url": "https://api.github.com/repos/withastro/astro",
+      "stars": 61235,
+      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/astro-content-site-maintenance",
+        "claude-code": "~/.claude/skills/astro-content-site-maintenance"
+      },
+      "skill_path": "skills/docs-knowledge/astro-content-site-maintenance",
+      "usage_doc": "docs/skills/astro-content-site-maintenance.md",
+      "status": "official",
+      "aliases": [
+        "astro-docs-site-maintenance",
+        "astro-content-review"
+      ]
     },
     {
       "slug": "codex-skill-creator",
@@ -2625,6 +2742,45 @@
       "status": "official"
     },
     {
+      "slug": "pnpm-workspace-dependency-management",
+      "name": "pnpm-workspace-dependency-management",
+      "category": "productivity-automation",
+      "tags": [
+        "pnpm",
+        "workspace",
+        "dependencies",
+        "lockfile",
+        "monorepo",
+        "package-manager"
+      ],
+      "source_url": "https://github.com/pnpm/pnpm",
+      "evidence_url": "https://api.github.com/repos/pnpm/pnpm",
+      "stars": 35858,
+      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pnpm-workspace-dependency-management",
+        "claude-code": "~/.claude/skills/pnpm-workspace-dependency-management"
+      },
+      "skill_path": "skills/productivity-automation/pnpm-workspace-dependency-management",
+      "usage_doc": "docs/skills/pnpm-workspace-dependency-management.md",
+      "status": "official",
+      "aliases": [
+        "pnpm-workspace-review",
+        "pnpm-lockfile-review"
+      ]
+    },
+    {
       "slug": "uv-python-workspace-management",
       "name": "uv-python-workspace-management",
       "category": "productivity-automation",
@@ -2739,6 +2895,45 @@
       "aliases": [
         "fastapi-review",
         "fastapi-service-review"
+      ]
+    },
+    {
+      "slug": "nestjs-service-architecture-review",
+      "name": "nestjs-service-architecture-review",
+      "category": "domain-specific",
+      "tags": [
+        "nestjs",
+        "node",
+        "typescript",
+        "backend",
+        "dependency-injection",
+        "architecture"
+      ],
+      "source_url": "https://github.com/nestjs/nest",
+      "evidence_url": "https://api.github.com/repos/nestjs/nest",
+      "stars": 76174,
+      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/nestjs-service-architecture-review",
+        "claude-code": "~/.claude/skills/nestjs-service-architecture-review"
+      },
+      "skill_path": "skills/domain-specific/nestjs-service-architecture-review",
+      "usage_doc": "docs/skills/nestjs-service-architecture-review.md",
+      "status": "official",
+      "aliases": [
+        "nestjs-architecture-review",
+        "nestjs-backend-review"
       ]
     },
     {
@@ -2881,6 +3076,45 @@
       "skill_path": "skills/domain-specific/prisma-schema-workflow",
       "usage_doc": "docs/skills/prisma-schema-workflow.md",
       "status": "official"
+    },
+    {
+      "slug": "redis-cache-data-model-review",
+      "name": "redis-cache-data-model-review",
+      "category": "domain-specific",
+      "tags": [
+        "redis",
+        "cache",
+        "ttl",
+        "data-model",
+        "queues",
+        "rate-limit"
+      ],
+      "source_url": "https://github.com/redis/redis",
+      "evidence_url": "https://api.github.com/repos/redis/redis",
+      "stars": 75625,
+      "stars_checked_at": "2026-07-23T17:33:34+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/redis-cache-data-model-review",
+        "claude-code": "~/.claude/skills/redis-cache-data-model-review"
+      },
+      "skill_path": "skills/domain-specific/redis-cache-data-model-review",
+      "usage_doc": "docs/skills/redis-cache-data-model-review.md",
+      "status": "official",
+      "aliases": [
+        "redis-cache-review",
+        "redis-key-design-review"
+      ]
     },
     {
       "slug": "supabase-app-integration-review",

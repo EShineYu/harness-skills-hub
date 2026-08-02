@@ -33,6 +33,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
+| `biome-web-toolchain-review` | `software-engineering-development` | 25348 | [中文/English](docs/skills/biome-web-toolchain-review.md) |
 | `eslint-code-quality-review` | `software-engineering-development` | 27372 | [中文/English](docs/skills/eslint-code-quality-review.md) |
 | `eslint-javascript-quality` | `software-engineering-development` | 27508 | [中文/English](docs/skills/eslint-javascript-quality.md) |
 | `eslint-static-analysis` | `software-engineering-development` | 27505 | [中文/English](docs/skills/eslint-static-analysis.md) |
@@ -69,6 +70,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
+| `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
@@ -87,6 +89,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `supabase-rls-security-review` | `security` | 106632 | [中文/English](docs/skills/supabase-rls-security-review.md) |
 | `trivy-security-scan` | `security` | 36921 | [中文/English](docs/skills/trivy-security-scan.md) |
 | `trivy-vulnerability-scanning` | `security` | 36965 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
+| `astro-content-site-maintenance` | `docs-knowledge` | 61235 | [中文/English](docs/skills/astro-content-site-maintenance.md) |
 | `codex-skill-creator` | `docs-knowledge` | 23799 | [中文/English](docs/skills/codex-skill-creator.md) |
 | `docusaurus-docs-site-maintenance` | `docs-knowledge` | 65653 | [中文/English](docs/skills/docusaurus-docs-site-maintenance.md) |
 | `graphql-api-schema-review` | `docs-knowledge` | 14581 | [中文/English](docs/skills/graphql-api-schema-review.md) |
@@ -106,17 +109,20 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
+| `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
+| `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21478 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 | `prisma-data-model-workflow` | `domain-specific` | 47360 | [中文/English](docs/skills/prisma-data-model-workflow.md) |
 | `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
 | `prisma-schema-workflow` | `domain-specific` | 47107 | [中文/English](docs/skills/prisma-schema-workflow.md) |
+| `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-07-21T17:35:00+08:00`.
+Latest star snapshot time: `2026-07-23T17:33:34+08:00`.
 
 ## 安装 / Install
 

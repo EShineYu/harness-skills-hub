@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-20T17:34:00+08:00",
+  "generated_at": "2026-07-21T17:35:00+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -161,8 +161,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 23799,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -191,15 +191,19 @@
       "category": "software-engineering-development",
       "tags": [
         "nextjs",
-        "react",
         "app-router",
+        "react",
         "server-components",
         "frontend"
       ],
       "source_url": "https://github.com/vercel/next.js",
       "evidence_url": "https://api.github.com/repos/vercel/next.js",
-      "stars": 140424,
-      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "stars": 141016,
+      "aliases": [
+        "nextjs-review",
+        "next-app-router-review"
+      ],
+      "stars_checked_at": "2026-07-19T17:32:34+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -288,6 +292,44 @@
       "status": "official"
     },
     {
+      "slug": "ruff-python-quality-review",
+      "name": "ruff-python-quality-review",
+      "category": "software-engineering-development",
+      "tags": [
+        "python",
+        "ruff",
+        "linting",
+        "formatting",
+        "code-quality"
+      ],
+      "source_url": "https://github.com/astral-sh/ruff",
+      "evidence_url": "https://api.github.com/repos/astral-sh/ruff",
+      "stars": 48750,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/ruff-python-quality-review",
+        "claude-code": "~/.claude/skills/ruff-python-quality-review"
+      },
+      "skill_path": "skills/software-engineering-development/ruff-python-quality-review",
+      "usage_doc": "docs/skills/ruff-python-quality-review.md",
+      "status": "official",
+      "aliases": [
+        "ruff-lint-review",
+        "python-lint-format-review"
+      ]
+    },
+    {
       "slug": "systematic-debugging",
       "name": "systematic-debugging",
       "category": "software-engineering-development",
@@ -299,8 +341,8 @@
       ],
       "source_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
       "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 249287,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 255706,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -369,8 +411,8 @@
       ],
       "source_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
       "evidence_url": "https://api.github.com/repos/obra/superpowers",
-      "stars": 249287,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 255706,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -508,8 +550,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/playwright",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 23799,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -645,14 +687,18 @@
       "tags": [
         "vitest",
         "unit-testing",
-        "mocks",
-        "coverage",
-        "vite"
+        "javascript",
+        "typescript",
+        "test-runner"
       ],
       "source_url": "https://github.com/vitest-dev/vitest",
       "evidence_url": "https://api.github.com/repos/vitest-dev/vitest",
-      "stars": 16819,
-      "stars_checked_at": "2026-07-09T17:31:53+08:00",
+      "stars": 16851,
+      "aliases": [
+        "vitest-testing",
+        "typescript-unit-testing"
+      ],
+      "stars_checked_at": "2026-07-17T17:36:54+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -684,8 +730,8 @@
       ],
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
       "evidence_url": "https://api.github.com/repos/anthropics/skills",
-      "stars": 159338,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 161564,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -930,8 +976,8 @@
       ],
       "source_url": "https://github.com/kubernetes/kubernetes",
       "evidence_url": "https://api.github.com/repos/kubernetes/kubernetes",
-      "stars": 123475,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
+      "stars": 123825,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -963,8 +1009,8 @@
       ],
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
       "evidence_url": "https://api.github.com/repos/anthropics/skills",
-      "stars": 159338,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 161564,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1319,8 +1365,8 @@
       ],
       "source_url": "https://github.com/langchain-ai/langchain",
       "evidence_url": "https://api.github.com/repos/langchain-ai/langchain",
-      "stars": 141288,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
+      "stars": 141902,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1339,6 +1385,44 @@
       "skill_path": "skills/data-ai-ml/rag-pipeline-evaluation",
       "usage_doc": "docs/skills/rag-pipeline-evaluation.md",
       "status": "official"
+    },
+    {
+      "slug": "scikit-learn-model-evaluation",
+      "name": "scikit-learn-model-evaluation",
+      "category": "data-ai-ml",
+      "tags": [
+        "scikit-learn",
+        "machine-learning",
+        "model-evaluation",
+        "cross-validation",
+        "data-leakage"
+      ],
+      "source_url": "https://github.com/scikit-learn/scikit-learn",
+      "evidence_url": "https://api.github.com/repos/scikit-learn/scikit-learn",
+      "stars": 66742,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/scikit-learn-model-evaluation",
+        "claude-code": "~/.claude/skills/scikit-learn-model-evaluation"
+      },
+      "skill_path": "skills/data-ai-ml/scikit-learn-model-evaluation",
+      "usage_doc": "docs/skills/scikit-learn-model-evaluation.md",
+      "status": "official",
+      "aliases": [
+        "sklearn-model-review",
+        "ml-model-evaluation"
+      ]
     },
     {
       "slug": "transformers-model-integration",
@@ -1458,8 +1542,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 23799,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1707,8 +1791,8 @@
       ],
       "source_url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
       "evidence_url": "https://api.github.com/repos/openai/skills",
-      "stars": 23377,
-      "stars_checked_at": "2026-07-08T17:38:23+08:00",
+      "stars": 23799,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1948,6 +2032,44 @@
       "status": "official"
     },
     {
+      "slug": "shadcn-ui-component-review",
+      "name": "shadcn-ui-component-review",
+      "category": "product-design",
+      "tags": [
+        "shadcn-ui",
+        "components",
+        "tailwind",
+        "accessibility",
+        "design-system"
+      ],
+      "source_url": "https://github.com/shadcn-ui/ui",
+      "evidence_url": "https://api.github.com/repos/shadcn-ui/ui",
+      "stars": 119444,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/shadcn-ui-component-review",
+        "claude-code": "~/.claude/skills/shadcn-ui-component-review"
+      },
+      "skill_path": "skills/product-design/shadcn-ui-component-review",
+      "usage_doc": "docs/skills/shadcn-ui-component-review.md",
+      "status": "official",
+      "aliases": [
+        "shadcn-component-review",
+        "ui-component-composition-review"
+      ]
+    },
+    {
       "slug": "storybook-component-workflow",
       "name": "storybook-component-workflow",
       "category": "product-design",
@@ -1960,8 +2082,8 @@
       ],
       "source_url": "https://github.com/storybookjs/storybook",
       "evidence_url": "https://api.github.com/repos/storybookjs/storybook",
-      "stars": 90514,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
+      "stars": 90712,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2240,8 +2362,8 @@
       ],
       "source_url": "https://github.com/n8n-io/n8n",
       "evidence_url": "https://api.github.com/repos/n8n-io/n8n",
-      "stars": 195628,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
+      "stars": 196628,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2260,6 +2382,45 @@
       "skill_path": "skills/productivity-automation/n8n-workflow-automation",
       "usage_doc": "docs/skills/n8n-workflow-automation.md",
       "status": "official"
+    },
+    {
+      "slug": "uv-python-workspace-management",
+      "name": "uv-python-workspace-management",
+      "category": "productivity-automation",
+      "tags": [
+        "python",
+        "uv",
+        "dependencies",
+        "lockfile",
+        "workspace",
+        "packaging"
+      ],
+      "source_url": "https://github.com/astral-sh/uv",
+      "evidence_url": "https://api.github.com/repos/astral-sh/uv",
+      "stars": 87696,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/uv-python-workspace-management",
+        "claude-code": "~/.claude/skills/uv-python-workspace-management"
+      },
+      "skill_path": "skills/productivity-automation/uv-python-workspace-management",
+      "usage_doc": "docs/skills/uv-python-workspace-management.md",
+      "status": "official",
+      "aliases": [
+        "uv-workspace-review",
+        "python-uv-dependency-management"
+      ]
     },
     {
       "slug": "fastapi-service-design",
@@ -2312,8 +2473,8 @@
       ],
       "source_url": "https://github.com/postgres/postgres",
       "evidence_url": "https://api.github.com/repos/postgres/postgres",
-      "stars": 21397,
-      "stars_checked_at": "2026-07-08T17:35:16+08:00",
+      "stars": 21478,
+      "stars_checked_at": "2026-07-16T17:36:22+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2439,6 +2600,45 @@
       "skill_path": "skills/domain-specific/prisma-schema-workflow",
       "usage_doc": "docs/skills/prisma-schema-workflow.md",
       "status": "official"
+    },
+    {
+      "slug": "supabase-app-integration-review",
+      "name": "supabase-app-integration-review",
+      "category": "domain-specific",
+      "tags": [
+        "supabase",
+        "postgres",
+        "rls",
+        "auth",
+        "realtime",
+        "edge-functions"
+      ],
+      "source_url": "https://github.com/supabase/supabase",
+      "evidence_url": "https://api.github.com/repos/supabase/supabase",
+      "stars": 106704,
+      "stars_checked_at": "2026-07-21T17:35:00+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/supabase-app-integration-review",
+        "claude-code": "~/.claude/skills/supabase-app-integration-review"
+      },
+      "skill_path": "skills/domain-specific/supabase-app-integration-review",
+      "usage_doc": "docs/skills/supabase-app-integration-review.md",
+      "status": "official",
+      "aliases": [
+        "supabase-review",
+        "supabase-rls-review"
+      ]
     },
     {
       "slug": "zod-schema-validation-review",

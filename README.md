@@ -99,8 +99,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `transformers-llm-integration-review` | `data-ai-ml` | 162992 | [中文/English](docs/skills/transformers-llm-integration-review.md) |
 | `opa-policy-as-code-review` | `security` | 12023 | [中文/English](docs/skills/opa-policy-as-code-review.md) |
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
+| `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
+| `pulumi-infrastructure-review` | `devops-cloud-sre` | 25509 | [中文/English](docs/skills/pulumi-infrastructure-review.md) |
+| `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
+| `laravel-app-maintenance` | `domain-specific` | 34835 | [中文/English](docs/skills/laravel-app-maintenance.md) |
+| `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 
-Latest star snapshot time: `2026-07-26T17:32:52+08:00`.
+Latest star snapshot time: `2026-08-02T17:36:01+08:00`.
 
 ## 安装 / Install
 

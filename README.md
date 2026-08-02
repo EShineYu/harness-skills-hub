@@ -68,7 +68,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-compose-stack-review` | `devops-cloud-sre` | 37836 | [中文/English](docs/skills/docker-compose-stack-review.md) |
 | `docker-container-build-review` | `devops-cloud-sre` | 71895 | [中文/English](docs/skills/docker-container-build-review.md) |
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
-| `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75709 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
+| `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
@@ -83,6 +83,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
+| `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
 | `pandas-dataframe-analysis` | `data-ai-ml` | 49168 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |
@@ -112,6 +113,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
 | `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
 | `shadcn-ui-component-review` | `product-design` | 119444 | [中文/English](docs/skills/shadcn-ui-component-review.md) |
+| `shadcn-ui-component-workflow` | `product-design` | 120206 | [中文/English](docs/skills/shadcn-ui-component-workflow.md) |
 | `storybook-component-workflow` | `product-design` | 90712 | [中文/English](docs/skills/storybook-component-workflow.md) |
 | `tailwind-design-system-review` | `product-design` | 95910 | [中文/English](docs/skills/tailwind-design-system-review.md) |
 | `tailwind-responsive-ui` | `product-design` | 95999 | [中文/English](docs/skills/tailwind-responsive-ui.md) |
@@ -122,6 +124,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
+| `pnpm-workspace-maintenance` | `productivity-automation` | 35926 | [中文/English](docs/skills/pnpm-workspace-maintenance.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
@@ -134,9 +137,10 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `prisma-schema-workflow` | `domain-specific` | 47107 | [中文/English](docs/skills/prisma-schema-workflow.md) |
 | `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
+| `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-07-30T17:34:54+08:00`.
+Latest star snapshot time: `2026-07-31T19:49:55+08:00`.
 
 ## 安装 / Install
 

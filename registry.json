@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-07-30T17:34:54+08:00",
+  "generated_at": "2026-07-31T19:49:55+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -1268,17 +1268,15 @@
       "category": "devops-cloud-sre",
       "tags": [
         "grafana",
+        "dashboard",
         "observability",
-        "dashboards",
-        "alerts",
         "slo",
-        "promql",
-        "logql"
+        "incident-response"
       ],
       "source_url": "https://github.com/grafana/grafana",
       "evidence_url": "https://api.github.com/repos/grafana/grafana",
-      "stars": 75709,
-      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "stars": 75882,
+      "stars_checked_at": "2026-07-31T19:49:55+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1298,8 +1296,8 @@
       "usage_doc": "docs/skills/grafana-dashboard-observability-review.md",
       "status": "official",
       "aliases": [
-        "grafana-dashboard-review",
-        "observability-dashboard-review"
+        "dashboard-observability-review",
+        "grafana-panel-review"
       ]
     },
     {
@@ -1814,6 +1812,44 @@
       "skill_path": "skills/data-ai-ml/jupyter-notebook-reproducibility",
       "usage_doc": "docs/skills/jupyter-notebook-reproducibility.md",
       "status": "official"
+    },
+    {
+      "slug": "langgraph-agent-workflow-review",
+      "name": "langgraph-agent-workflow-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "langgraph",
+        "agents",
+        "workflow",
+        "state-graph",
+        "evaluation"
+      ],
+      "source_url": "https://github.com/langchain-ai/langgraph",
+      "evidence_url": "https://api.github.com/repos/langchain-ai/langgraph",
+      "stars": 38565,
+      "stars_checked_at": "2026-07-31T19:49:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/langgraph-agent-workflow-review",
+        "claude-code": "~/.claude/skills/langgraph-agent-workflow-review"
+      },
+      "skill_path": "skills/data-ai-ml/langgraph-agent-workflow-review",
+      "usage_doc": "docs/skills/langgraph-agent-workflow-review.md",
+      "status": "official",
+      "aliases": [
+        "agent-graph-review",
+        "langgraph-workflow-review"
+      ]
     },
     {
       "slug": "pandas-data-analysis",
@@ -2867,6 +2903,44 @@
       ]
     },
     {
+      "slug": "shadcn-ui-component-workflow",
+      "name": "shadcn-ui-component-workflow",
+      "category": "product-design",
+      "tags": [
+        "shadcn-ui",
+        "radix-ui",
+        "tailwindcss",
+        "components",
+        "accessibility"
+      ],
+      "source_url": "https://github.com/shadcn-ui/ui",
+      "evidence_url": "https://api.github.com/repos/shadcn-ui/ui",
+      "stars": 120206,
+      "stars_checked_at": "2026-07-31T19:49:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/shadcn-ui-component-workflow",
+        "claude-code": "~/.claude/skills/shadcn-ui-component-workflow"
+      },
+      "skill_path": "skills/product-design/shadcn-ui-component-workflow",
+      "usage_doc": "docs/skills/shadcn-ui-component-workflow.md",
+      "status": "official",
+      "aliases": [
+        "shadcn-component-review",
+        "shadcn-ui-review"
+      ]
+    },
+    {
       "slug": "storybook-component-workflow",
       "name": "storybook-component-workflow",
       "category": "product-design",
@@ -3216,6 +3290,44 @@
       "status": "official",
       "aliases": [
         "pnpm-workspace-review",
+        "pnpm-lockfile-review"
+      ]
+    },
+    {
+      "slug": "pnpm-workspace-maintenance",
+      "name": "pnpm-workspace-maintenance",
+      "category": "productivity-automation",
+      "tags": [
+        "pnpm",
+        "workspace",
+        "monorepo",
+        "dependencies",
+        "lockfile"
+      ],
+      "source_url": "https://github.com/pnpm/pnpm",
+      "evidence_url": "https://api.github.com/repos/pnpm/pnpm",
+      "stars": 35926,
+      "stars_checked_at": "2026-07-31T19:49:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pnpm-workspace-maintenance",
+        "claude-code": "~/.claude/skills/pnpm-workspace-maintenance"
+      },
+      "skill_path": "skills/productivity-automation/pnpm-workspace-maintenance",
+      "usage_doc": "docs/skills/pnpm-workspace-maintenance.md",
+      "status": "official",
+      "aliases": [
+        "pnpm-monorepo-maintenance",
         "pnpm-lockfile-review"
       ]
     },
@@ -3664,6 +3776,44 @@
       "aliases": [
         "supabase-review",
         "supabase-rls-review"
+      ]
+    },
+    {
+      "slug": "temporal-workflow-durability-review",
+      "name": "temporal-workflow-durability-review",
+      "category": "domain-specific",
+      "tags": [
+        "temporal",
+        "workflow",
+        "durable-execution",
+        "replay",
+        "distributed-systems"
+      ],
+      "source_url": "https://github.com/temporalio/temporal",
+      "evidence_url": "https://api.github.com/repos/temporalio/temporal",
+      "stars": 21997,
+      "stars_checked_at": "2026-07-31T19:49:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/temporal-workflow-durability-review",
+        "claude-code": "~/.claude/skills/temporal-workflow-durability-review"
+      },
+      "skill_path": "skills/domain-specific/temporal-workflow-durability-review",
+      "usage_doc": "docs/skills/temporal-workflow-durability-review.md",
+      "status": "official",
+      "aliases": [
+        "temporal-durable-workflow-review",
+        "workflow-replay-review"
       ]
     },
     {

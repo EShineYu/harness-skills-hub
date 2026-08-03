@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-02T17:36:01+08:00",
+  "generated_at": "2026-08-03T17:35:44+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -621,6 +621,45 @@
       "skill_path": "skills/software-engineering-development/vite-frontend-build-review",
       "usage_doc": "docs/skills/vite-frontend-build-review.md",
       "status": "official"
+    },
+    {
+      "slug": "vue-frontend-development",
+      "name": "vue-frontend-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "vue",
+        "vue3",
+        "composition-api",
+        "reactivity",
+        "frontend",
+        "typescript"
+      ],
+      "source_url": "https://github.com/vuejs/core",
+      "evidence_url": "https://api.github.com/repos/vuejs/core",
+      "stars": 54096,
+      "stars_checked_at": "2026-08-03T17:35:44+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/vue-frontend-development",
+        "claude-code": "~/.claude/skills/vue-frontend-development"
+      },
+      "skill_path": "skills/software-engineering-development/vue-frontend-development",
+      "usage_doc": "docs/skills/vue-frontend-development.md",
+      "status": "official",
+      "aliases": [
+        "vue-frontend-workflow",
+        "vue3-application-development"
+      ]
     },
     {
       "slug": "zod-schema-validation",
@@ -1375,6 +1414,45 @@
       "status": "official"
     },
     {
+      "slug": "kafka-event-streaming-review",
+      "name": "kafka-event-streaming-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "kafka",
+        "event-streaming",
+        "producers",
+        "consumers",
+        "partitions",
+        "reliability"
+      ],
+      "source_url": "https://github.com/apache/kafka",
+      "evidence_url": "https://api.github.com/repos/apache/kafka",
+      "stars": 33435,
+      "stars_checked_at": "2026-08-03T17:35:44+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/kafka-event-streaming-review",
+        "claude-code": "~/.claude/skills/kafka-event-streaming-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/kafka-event-streaming-review",
+      "usage_doc": "docs/skills/kafka-event-streaming-review.md",
+      "status": "official",
+      "aliases": [
+        "kafka-streaming-review",
+        "kafka-producer-consumer-review"
+      ]
+    },
+    {
       "slug": "kubernetes-deployment-review",
       "name": "kubernetes-deployment-review",
       "category": "devops-cloud-sre",
@@ -1772,6 +1850,46 @@
       "aliases": [
         "airflow-dag-review",
         "airflow-pipeline-review"
+      ]
+    },
+    {
+      "slug": "ai-sdk-application-development",
+      "name": "ai-sdk-application-development",
+      "category": "data-ai-ml",
+      "tags": [
+        "ai-sdk",
+        "vercel",
+        "typescript",
+        "generative-ai",
+        "agents",
+        "streaming",
+        "tool-calling"
+      ],
+      "source_url": "https://github.com/vercel/ai",
+      "evidence_url": "https://api.github.com/repos/vercel/ai",
+      "stars": 25978,
+      "stars_checked_at": "2026-08-03T17:35:44+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/ai-sdk-application-development",
+        "claude-code": "~/.claude/skills/ai-sdk-application-development"
+      },
+      "skill_path": "skills/data-ai-ml/ai-sdk-application-development",
+      "usage_doc": "docs/skills/ai-sdk-application-development.md",
+      "status": "official",
+      "aliases": [
+        "vercel-ai-sdk-development",
+        "typescript-ai-application-development"
       ]
     },
     {
@@ -3783,6 +3901,45 @@
       ]
     },
     {
+      "slug": "flask-service-maintenance",
+      "name": "flask-service-maintenance",
+      "category": "domain-specific",
+      "tags": [
+        "flask",
+        "python",
+        "web",
+        "wsgi",
+        "api",
+        "testing"
+      ],
+      "source_url": "https://github.com/pallets/flask",
+      "evidence_url": "https://api.github.com/repos/pallets/flask",
+      "stars": 72096,
+      "stars_checked_at": "2026-08-03T17:35:44+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/flask-service-maintenance",
+        "claude-code": "~/.claude/skills/flask-service-maintenance"
+      },
+      "skill_path": "skills/domain-specific/flask-service-maintenance",
+      "usage_doc": "docs/skills/flask-service-maintenance.md",
+      "status": "official",
+      "aliases": [
+        "flask-web-service-review",
+        "flask-application-maintenance"
+      ]
+    },
+    {
       "slug": "laravel-app-maintenance",
       "name": "laravel-app-maintenance",
       "category": "domain-specific",
@@ -3996,6 +4153,45 @@
       "skill_path": "skills/domain-specific/prisma-schema-workflow",
       "usage_doc": "docs/skills/prisma-schema-workflow.md",
       "status": "official"
+    },
+    {
+      "slug": "rails-app-maintenance",
+      "name": "rails-app-maintenance",
+      "category": "domain-specific",
+      "tags": [
+        "rails",
+        "ruby",
+        "activerecord",
+        "migrations",
+        "jobs",
+        "web"
+      ],
+      "source_url": "https://github.com/rails/rails",
+      "evidence_url": "https://api.github.com/repos/rails/rails",
+      "stars": 58668,
+      "stars_checked_at": "2026-08-03T17:35:44+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/rails-app-maintenance",
+        "claude-code": "~/.claude/skills/rails-app-maintenance"
+      },
+      "skill_path": "skills/domain-specific/rails-app-maintenance",
+      "usage_doc": "docs/skills/rails-app-maintenance.md",
+      "status": "official",
+      "aliases": [
+        "ruby-on-rails-maintenance",
+        "rails-application-review"
+      ]
     },
     {
       "slug": "redis-cache-data-model-review",

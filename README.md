@@ -50,6 +50,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `test-driven-development` | `software-engineering-development` | 255706 | [中文/English](docs/skills/test-driven-development.md) |
 | `typescript-strict-migration` | `software-engineering-development` | 109856 | [中文/English](docs/skills/typescript-strict-migration.md) |
 | `vite-frontend-build-review` | `software-engineering-development` | 82162 | [中文/English](docs/skills/vite-frontend-build-review.md) |
+| `vue-frontend-development` | `software-engineering-development` | 54096 | [中文/English](docs/skills/vue-frontend-development.md) |
 | `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
@@ -71,6 +72,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
+| `kafka-event-streaming-review` | `devops-cloud-sre` | 33435 | [中文/English](docs/skills/kafka-event-streaming-review.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
@@ -82,6 +84,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
+| `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
@@ -137,19 +140,21 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `drizzle-orm-schema-workflow` | `domain-specific` | 35327 | [中文/English](docs/skills/drizzle-orm-schema-workflow.md) |
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
+| `flask-service-maintenance` | `domain-specific` | 72096 | [中文/English](docs/skills/flask-service-maintenance.md) |
 | `laravel-app-maintenance` | `domain-specific` | 34835 | [中文/English](docs/skills/laravel-app-maintenance.md) |
 | `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21478 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
 | `prisma-data-model-workflow` | `domain-specific` | 47360 | [中文/English](docs/skills/prisma-data-model-workflow.md) |
 | `prisma-schema-evolution` | `domain-specific` | 47334 | [中文/English](docs/skills/prisma-schema-evolution.md) |
 | `prisma-schema-workflow` | `domain-specific` | 47107 | [中文/English](docs/skills/prisma-schema-workflow.md) |
+| `rails-app-maintenance` | `domain-specific` | 58668 | [中文/English](docs/skills/rails-app-maintenance.md) |
 | `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
 | `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-02T17:36:01+08:00`.
+Latest star snapshot time: `2026-08-03T17:35:44+08:00`.
 
 ## 安装 / Install
 

@@ -33,6 +33,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
+| `angular-frontend-development` | `software-engineering-development` | 100704 | [中文/English](docs/skills/angular-frontend-development.md) |
 | `biome-web-toolchain-review` | `software-engineering-development` | 25348 | [中文/English](docs/skills/biome-web-toolchain-review.md) |
 | `eslint-code-quality-review` | `software-engineering-development` | 27372 | [中文/English](docs/skills/eslint-code-quality-review.md) |
 | `eslint-javascript-quality` | `software-engineering-development` | 27508 | [中文/English](docs/skills/eslint-javascript-quality.md) |
@@ -45,6 +46,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ruff-python-quality` | `software-engineering-development` | 48483 | [中文/English](docs/skills/ruff-python-quality.md) |
 | `ruff-python-quality-review` | `software-engineering-development` | 48750 | [中文/English](docs/skills/ruff-python-quality-review.md) |
 | `rust-code-quality-review` | `software-engineering-development` | 114856 | [中文/English](docs/skills/rust-code-quality-review.md) |
+| `svelte-frontend-development` | `software-engineering-development` | 87829 | [中文/English](docs/skills/svelte-frontend-development.md) |
 | `systematic-debugging` | `software-engineering-development` | 255706 | [中文/English](docs/skills/systematic-debugging.md) |
 | `tanstack-query-state-review` | `software-engineering-development` | 49980 | [中文/English](docs/skills/tanstack-query-state-review.md) |
 | `test-driven-development` | `software-engineering-development` | 255706 | [中文/English](docs/skills/test-driven-development.md) |
@@ -56,6 +58,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
 | `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
 | `k6-performance-testing` | `testing-qa` | 31143 | [中文/English](docs/skills/k6-performance-testing.md) |
+| `locust-load-testing` | `testing-qa` | 28041 | [中文/English](docs/skills/locust-load-testing.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
 | `pytest-python-testing` | `testing-qa` | 14339 | [中文/English](docs/skills/pytest-python-testing.md) |
 | `pytest-test-suite-design` | `testing-qa` | 14325 | [中文/English](docs/skills/pytest-test-suite-design.md) |
@@ -74,6 +77,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
 | `kafka-event-streaming-review` | `devops-cloud-sre` | 33435 | [中文/English](docs/skills/kafka-event-streaming-review.md) |
 | `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
+| `kustomize-manifest-review` | `devops-cloud-sre` | 12130 | [中文/English](docs/skills/kustomize-manifest-review.md) |
 | `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
 | `prometheus-alerting-review` | `devops-cloud-sre` | 65197 | [中文/English](docs/skills/prometheus-alerting-review.md) |
@@ -87,6 +91,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
+| `duckdb-analytics-review` | `data-ai-ml` | 39961 | [中文/English](docs/skills/duckdb-analytics-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
@@ -133,6 +138,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `nx-monorepo-task-graph` | `productivity-automation` | 29164 | [中文/English](docs/skills/nx-monorepo-task-graph.md) |
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
 | `pnpm-workspace-maintenance` | `productivity-automation` | 35926 | [中文/English](docs/skills/pnpm-workspace-maintenance.md) |
+| `pre-commit-hook-maintenance` | `productivity-automation` | 15483 | [中文/English](docs/skills/pre-commit-hook-maintenance.md) |
 | `uv-python-environment-management` | `productivity-automation` | 88190 | [中文/English](docs/skills/uv-python-environment-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
@@ -154,7 +160,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-03T17:35:44+08:00`.
+Latest star snapshot time: `2026-08-04T17:41:18+08:00`.
 
 ## 安装 / Install
 

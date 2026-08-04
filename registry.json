@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-03T17:35:44+08:00",
+  "generated_at": "2026-08-04T17:41:18+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -4380,6 +4380,216 @@
       },
       "skill_path": "skills/domain-specific/zod-schema-validation-review",
       "usage_doc": "docs/skills/zod-schema-validation-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "angular-frontend-development",
+      "name": "angular-frontend-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "angular",
+        "typescript",
+        "standalone-components",
+        "signals",
+        "rxjs",
+        "ssr"
+      ],
+      "source_url": "https://github.com/angular/angular",
+      "evidence_url": "https://api.github.com/repos/angular/angular",
+      "stars": 100704,
+      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/angular-frontend-development",
+        "claude-code": "~/.claude/skills/angular-frontend-development"
+      },
+      "skill_path": "skills/software-engineering-development/angular-frontend-development",
+      "usage_doc": "docs/skills/angular-frontend-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "svelte-frontend-development",
+      "name": "svelte-frontend-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "svelte",
+        "sveltekit",
+        "frontend",
+        "typescript",
+        "ssr",
+        "accessibility"
+      ],
+      "source_url": "https://github.com/sveltejs/svelte",
+      "evidence_url": "https://api.github.com/repos/sveltejs/svelte",
+      "stars": 87829,
+      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/svelte-frontend-development",
+        "claude-code": "~/.claude/skills/svelte-frontend-development"
+      },
+      "skill_path": "skills/software-engineering-development/svelte-frontend-development",
+      "usage_doc": "docs/skills/svelte-frontend-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "locust-load-testing",
+      "name": "locust-load-testing",
+      "category": "testing-qa",
+      "tags": [
+        "locust",
+        "load-testing",
+        "performance",
+        "python",
+        "http",
+        "distributed-testing"
+      ],
+      "source_url": "https://github.com/locustio/locust",
+      "evidence_url": "https://api.github.com/repos/locustio/locust",
+      "stars": 28041,
+      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/locust-load-testing",
+        "claude-code": "~/.claude/skills/locust-load-testing"
+      },
+      "skill_path": "skills/testing-qa/locust-load-testing",
+      "usage_doc": "docs/skills/locust-load-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "kustomize-manifest-review",
+      "name": "kustomize-manifest-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "kubernetes",
+        "kustomize",
+        "yaml",
+        "overlays",
+        "deployment",
+        "gitops"
+      ],
+      "source_url": "https://github.com/kubernetes-sigs/kustomize",
+      "evidence_url": "https://api.github.com/repos/kubernetes-sigs/kustomize",
+      "stars": 12130,
+      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/kustomize-manifest-review",
+        "claude-code": "~/.claude/skills/kustomize-manifest-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/kustomize-manifest-review",
+      "usage_doc": "docs/skills/kustomize-manifest-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "duckdb-analytics-review",
+      "name": "duckdb-analytics-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "duckdb",
+        "sql",
+        "analytics",
+        "parquet",
+        "csv",
+        "python"
+      ],
+      "source_url": "https://github.com/duckdb/duckdb",
+      "evidence_url": "https://api.github.com/repos/duckdb/duckdb",
+      "stars": 39961,
+      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/duckdb-analytics-review",
+        "claude-code": "~/.claude/skills/duckdb-analytics-review"
+      },
+      "skill_path": "skills/data-ai-ml/duckdb-analytics-review",
+      "usage_doc": "docs/skills/duckdb-analytics-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "pre-commit-hook-maintenance",
+      "name": "pre-commit-hook-maintenance",
+      "category": "productivity-automation",
+      "tags": [
+        "pre-commit",
+        "git-hooks",
+        "lint",
+        "formatting",
+        "ci",
+        "developer-experience"
+      ],
+      "source_url": "https://github.com/pre-commit/pre-commit",
+      "evidence_url": "https://api.github.com/repos/pre-commit/pre-commit",
+      "stars": 15483,
+      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pre-commit-hook-maintenance",
+        "claude-code": "~/.claude/skills/pre-commit-hook-maintenance"
+      },
+      "skill_path": "skills/productivity-automation/pre-commit-hook-maintenance",
+      "usage_doc": "docs/skills/pre-commit-hook-maintenance.md",
       "status": "official"
     }
   ]

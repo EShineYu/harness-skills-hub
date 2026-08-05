@@ -42,6 +42,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `github-ci-repair` | `software-engineering-development` | 23799 | [中文/English](docs/skills/github-ci-repair.md) |
 | `go-code-quality-review` | `software-engineering-development` | 135317 | [中文/English](docs/skills/go-code-quality-review.md) |
 | `nextjs-app-router-review` | `software-engineering-development` | 141016 | [中文/English](docs/skills/nextjs-app-router-review.md) |
+| `pydantic-model-validation` | `software-engineering-development` | 28473 | [中文/English](docs/skills/pydantic-model-validation.md) |
 | `react-hook-form-review` | `software-engineering-development` | 44792 | [中文/English](docs/skills/react-hook-form-review.md) |
 | `ruff-python-quality` | `software-engineering-development` | 48483 | [中文/English](docs/skills/ruff-python-quality.md) |
 | `ruff-python-quality-review` | `software-engineering-development` | 48750 | [中文/English](docs/skills/ruff-python-quality-review.md) |
@@ -59,10 +60,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
 | `k6-performance-testing` | `testing-qa` | 31143 | [中文/English](docs/skills/k6-performance-testing.md) |
 | `locust-load-testing` | `testing-qa` | 28041 | [中文/English](docs/skills/locust-load-testing.md) |
+| `msw-api-mocking` | `testing-qa` | 18111 | [中文/English](docs/skills/msw-api-mocking.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
 | `pytest-python-testing` | `testing-qa` | 14339 | [中文/English](docs/skills/pytest-python-testing.md) |
 | `pytest-test-suite-design` | `testing-qa` | 14325 | [中文/English](docs/skills/pytest-test-suite-design.md) |
 | `pytest-test-suite-maintenance` | `testing-qa` | 14345 | [中文/English](docs/skills/pytest-test-suite-maintenance.md) |
+| `react-component-testing` | `testing-qa` | 19633 | [中文/English](docs/skills/react-component-testing.md) |
 | `vitest-unit-testing` | `testing-qa` | 16851 | [中文/English](docs/skills/vitest-unit-testing.md) |
 | `webapp-testing` | `testing-qa` | 161564 | [中文/English](docs/skills/webapp-testing.md) |
 | `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
@@ -72,6 +75,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-compose-stack-review` | `devops-cloud-sre` | 37836 | [中文/English](docs/skills/docker-compose-stack-review.md) |
 | `docker-container-build-review` | `devops-cloud-sre` | 71895 | [中文/English](docs/skills/docker-container-build-review.md) |
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
+| `github-actions-workflow-review` | `devops-cloud-sre` | 71334 | [中文/English](docs/skills/github-actions-workflow-review.md) |
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
@@ -101,10 +105,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `polars-dataframe-performance-review` | `data-ai-ml` | 39037 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
 | `rag-pipeline-evaluation` | `data-ai-ml` | 141902 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
 | `scikit-learn-model-evaluation` | `data-ai-ml` | 66742 | [中文/English](docs/skills/scikit-learn-model-evaluation.md) |
+| `spark-data-pipeline-review` | `data-ai-ml` | 43787 | [中文/English](docs/skills/spark-data-pipeline-review.md) |
 | `transformers-llm-integration-review` | `data-ai-ml` | 162992 | [中文/English](docs/skills/transformers-llm-integration-review.md) |
 | `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
 | `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
+| `owasp-secure-code-review` | `security` | 32811 | [中文/English](docs/skills/owasp-secure-code-review.md) |
 | `opa-policy-as-code-review` | `security` | 12023 | [中文/English](docs/skills/opa-policy-as-code-review.md) |
 | `security-threat-modeling` | `security` | 23799 | [中文/English](docs/skills/security-threat-modeling.md) |
 | `semgrep-code-security-review` | `security` | 15900 | [中文/English](docs/skills/semgrep-code-security-review.md) |
@@ -142,11 +148,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `uv-python-environment-management` | `productivity-automation` | 88190 | [中文/English](docs/skills/uv-python-environment-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
+| `celery-task-reliability-review` | `domain-specific` | 28763 | [中文/English](docs/skills/celery-task-reliability-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
 | `drizzle-orm-schema-workflow` | `domain-specific` | 35327 | [中文/English](docs/skills/drizzle-orm-schema-workflow.md) |
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
 | `flask-service-maintenance` | `domain-specific` | 72096 | [中文/English](docs/skills/flask-service-maintenance.md) |
+| `grpc-api-service-design` | `domain-specific` | 45249 | [中文/English](docs/skills/grpc-api-service-design.md) |
 | `laravel-app-maintenance` | `domain-specific` | 34835 | [中文/English](docs/skills/laravel-app-maintenance.md) |
 | `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
 | `postgres-schema-migration-review` | `domain-specific` | 21478 | [中文/English](docs/skills/postgres-schema-migration-review.md) |
@@ -160,7 +168,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-04T17:41:18+08:00`.
+Latest star snapshot time: `2026-08-05T17:35:59+08:00`.
 
 ## 安装 / Install
 

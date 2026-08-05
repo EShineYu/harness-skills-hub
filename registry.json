@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-04T17:41:18+08:00",
+  "generated_at": "2026-08-05T17:35:59+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -4590,6 +4590,289 @@
       },
       "skill_path": "skills/productivity-automation/pre-commit-hook-maintenance",
       "usage_doc": "docs/skills/pre-commit-hook-maintenance.md",
+      "status": "official"
+    },
+    {
+      "slug": "pydantic-model-validation",
+      "name": "pydantic-model-validation",
+      "category": "software-engineering-development",
+      "tags": [
+        "python",
+        "pydantic",
+        "validation",
+        "serialization",
+        "json-schema",
+        "typing"
+      ],
+      "source_url": "https://github.com/pydantic/pydantic",
+      "evidence_url": "https://api.github.com/repos/pydantic/pydantic",
+      "stars": 28473,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pydantic-model-validation",
+        "claude-code": "~/.claude/skills/pydantic-model-validation"
+      },
+      "skill_path": "skills/software-engineering-development/pydantic-model-validation",
+      "usage_doc": "docs/skills/pydantic-model-validation.md",
+      "status": "official"
+    },
+    {
+      "slug": "msw-api-mocking",
+      "name": "msw-api-mocking",
+      "category": "testing-qa",
+      "tags": [
+        "msw",
+        "api-mocking",
+        "rest",
+        "graphql",
+        "testing",
+        "browser",
+        "node"
+      ],
+      "source_url": "https://github.com/mswjs/msw",
+      "evidence_url": "https://api.github.com/repos/mswjs/msw",
+      "stars": 18111,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/msw-api-mocking",
+        "claude-code": "~/.claude/skills/msw-api-mocking"
+      },
+      "skill_path": "skills/testing-qa/msw-api-mocking",
+      "usage_doc": "docs/skills/msw-api-mocking.md",
+      "status": "official"
+    },
+    {
+      "slug": "react-component-testing",
+      "name": "react-component-testing",
+      "category": "testing-qa",
+      "tags": [
+        "react",
+        "testing-library",
+        "component-tests",
+        "user-events",
+        "accessibility",
+        "async"
+      ],
+      "source_url": "https://github.com/testing-library/react-testing-library",
+      "evidence_url": "https://api.github.com/repos/testing-library/react-testing-library",
+      "stars": 19633,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/react-component-testing",
+        "claude-code": "~/.claude/skills/react-component-testing"
+      },
+      "skill_path": "skills/testing-qa/react-component-testing",
+      "usage_doc": "docs/skills/react-component-testing.md",
+      "status": "official"
+    },
+    {
+      "slug": "github-actions-workflow-review",
+      "name": "github-actions-workflow-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "github-actions",
+        "ci",
+        "workflow",
+        "security",
+        "permissions",
+        "caching",
+        "act"
+      ],
+      "source_url": "https://github.com/nektos/act",
+      "evidence_url": "https://api.github.com/repos/nektos/act",
+      "stars": 71334,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/github-actions-workflow-review",
+        "claude-code": "~/.claude/skills/github-actions-workflow-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/github-actions-workflow-review",
+      "usage_doc": "docs/skills/github-actions-workflow-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "owasp-secure-code-review",
+      "name": "owasp-secure-code-review",
+      "category": "security",
+      "tags": [
+        "owasp",
+        "secure-code-review",
+        "web-security",
+        "api-security",
+        "authentication",
+        "input-validation"
+      ],
+      "source_url": "https://github.com/OWASP/CheatSheetSeries",
+      "evidence_url": "https://api.github.com/repos/OWASP/CheatSheetSeries",
+      "stars": 32811,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/owasp-secure-code-review",
+        "claude-code": "~/.claude/skills/owasp-secure-code-review"
+      },
+      "skill_path": "skills/security/owasp-secure-code-review",
+      "usage_doc": "docs/skills/owasp-secure-code-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "grpc-api-service-design",
+      "name": "grpc-api-service-design",
+      "category": "domain-specific",
+      "tags": [
+        "grpc",
+        "protobuf",
+        "api",
+        "streaming",
+        "retries",
+        "deadlines",
+        "compatibility"
+      ],
+      "source_url": "https://github.com/grpc/grpc",
+      "evidence_url": "https://api.github.com/repos/grpc/grpc",
+      "stars": 45249,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/grpc-api-service-design",
+        "claude-code": "~/.claude/skills/grpc-api-service-design"
+      },
+      "skill_path": "skills/domain-specific/grpc-api-service-design",
+      "usage_doc": "docs/skills/grpc-api-service-design.md",
+      "status": "official"
+    },
+    {
+      "slug": "celery-task-reliability-review",
+      "name": "celery-task-reliability-review",
+      "category": "domain-specific",
+      "tags": [
+        "celery",
+        "task-queue",
+        "retries",
+        "idempotency",
+        "broker",
+        "workers"
+      ],
+      "source_url": "https://github.com/celery/celery",
+      "evidence_url": "https://api.github.com/repos/celery/celery",
+      "stars": 28763,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/celery-task-reliability-review",
+        "claude-code": "~/.claude/skills/celery-task-reliability-review"
+      },
+      "skill_path": "skills/domain-specific/celery-task-reliability-review",
+      "usage_doc": "docs/skills/celery-task-reliability-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "spark-data-pipeline-review",
+      "name": "spark-data-pipeline-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "spark",
+        "dataframes",
+        "structured-streaming",
+        "sql",
+        "partitions",
+        "checkpoint"
+      ],
+      "source_url": "https://github.com/apache/spark",
+      "evidence_url": "https://api.github.com/repos/apache/spark",
+      "stars": 43787,
+      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/spark-data-pipeline-review",
+        "claude-code": "~/.claude/skills/spark-data-pipeline-review"
+      },
+      "skill_path": "skills/data-ai-ml/spark-data-pipeline-review",
+      "usage_doc": "docs/skills/spark-data-pipeline-review.md",
       "status": "official"
     }
   ]

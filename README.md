@@ -43,6 +43,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `go-code-quality-review` | `software-engineering-development` | 135317 | [中文/English](docs/skills/go-code-quality-review.md) |
 | `nextjs-app-router-review` | `software-engineering-development` | 141016 | [中文/English](docs/skills/nextjs-app-router-review.md) |
 | `pydantic-model-validation` | `software-engineering-development` | 28473 | [中文/English](docs/skills/pydantic-model-validation.md) |
+| `react-application-development` | `software-engineering-development` | 247085 | [中文/English](docs/skills/react-application-development.md) |
 | `react-hook-form-review` | `software-engineering-development` | 44792 | [中文/English](docs/skills/react-hook-form-review.md) |
 | `ruff-python-quality` | `software-engineering-development` | 48483 | [中文/English](docs/skills/ruff-python-quality.md) |
 | `ruff-python-quality-review` | `software-engineering-development` | 48750 | [中文/English](docs/skills/ruff-python-quality-review.md) |
@@ -84,6 +85,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `kustomize-manifest-review` | `devops-cloud-sre` | 12130 | [中文/English](docs/skills/kustomize-manifest-review.md) |
 | `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
+| `nginx-reverse-proxy-review` | `devops-cloud-sre` | 31354 | [中文/English](docs/skills/nginx-reverse-proxy-review.md) |
 | `prometheus-alerting-review` | `devops-cloud-sre` | 65197 | [中文/English](docs/skills/prometheus-alerting-review.md) |
 | `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
 | `pulumi-infrastructure-review` | `devops-cloud-sre` | 25509 | [中文/English](docs/skills/pulumi-infrastructure-review.md) |
@@ -103,6 +105,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
 | `pandas-dataframe-analysis` | `data-ai-ml` | 49168 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |
 | `polars-dataframe-performance-review` | `data-ai-ml` | 39037 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
+| `pytorch-model-engineering` | `data-ai-ml` | 102258 | [中文/English](docs/skills/pytorch-model-engineering.md) |
 | `rag-pipeline-evaluation` | `data-ai-ml` | 141902 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
 | `scikit-learn-model-evaluation` | `data-ai-ml` | 66742 | [中文/English](docs/skills/scikit-learn-model-evaluation.md) |
 | `spark-data-pipeline-review` | `data-ai-ml` | 43787 | [中文/English](docs/skills/spark-data-pipeline-review.md) |
@@ -168,7 +171,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-05T17:35:59+08:00`.
+Latest star snapshot time: `2026-08-07T17:33:48+08:00`.
 
 ## 安装 / Install
 

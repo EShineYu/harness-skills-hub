@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-05T17:35:59+08:00",
+  "generated_at": "2026-08-07T17:33:48+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -300,6 +300,40 @@
       },
       "skill_path": "skills/software-engineering-development/nextjs-app-router-review",
       "usage_doc": "docs/skills/nextjs-app-router-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "react-application-development",
+      "name": "react-application-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "react",
+        "frontend",
+        "components",
+        "hooks",
+        "state-management"
+      ],
+      "source_url": "https://github.com/react/react",
+      "evidence_url": "https://api.github.com/repos/react/react",
+      "stars": 247085,
+      "stars_checked_at": "2026-08-07T17:33:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/react-application-development",
+        "claude-code": "~/.claude/skills/react-application-development"
+      },
+      "skill_path": "skills/software-engineering-development/react-application-development",
+      "usage_doc": "docs/skills/react-application-development.md",
       "status": "official"
     },
     {
@@ -1558,6 +1592,41 @@
       "status": "official"
     },
     {
+      "slug": "nginx-reverse-proxy-review",
+      "name": "nginx-reverse-proxy-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "nginx",
+        "reverse-proxy",
+        "tls",
+        "routing",
+        "caching",
+        "sre"
+      ],
+      "source_url": "https://github.com/nginx/nginx",
+      "evidence_url": "https://api.github.com/repos/nginx/nginx",
+      "stars": 31354,
+      "stars_checked_at": "2026-08-07T17:33:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/nginx-reverse-proxy-review",
+        "claude-code": "~/.claude/skills/nginx-reverse-proxy-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/nginx-reverse-proxy-review",
+      "usage_doc": "docs/skills/nginx-reverse-proxy-review.md",
+      "status": "official"
+    },
+    {
       "slug": "prometheus-alerting-review",
       "name": "prometheus-alerting-review",
       "category": "devops-cloud-sre",
@@ -2217,6 +2286,41 @@
       },
       "skill_path": "skills/data-ai-ml/polars-dataframe-performance-review",
       "usage_doc": "docs/skills/polars-dataframe-performance-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "pytorch-model-engineering",
+      "name": "pytorch-model-engineering",
+      "category": "data-ai-ml",
+      "tags": [
+        "pytorch",
+        "deep-learning",
+        "training",
+        "inference",
+        "gpu",
+        "reproducibility"
+      ],
+      "source_url": "https://github.com/pytorch/pytorch",
+      "evidence_url": "https://api.github.com/repos/pytorch/pytorch",
+      "stars": 102258,
+      "stars_checked_at": "2026-08-07T17:33:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/pytorch-model-engineering",
+        "claude-code": "~/.claude/skills/pytorch-model-engineering"
+      },
+      "skill_path": "skills/data-ai-ml/pytorch-model-engineering",
+      "usage_doc": "docs/skills/pytorch-model-engineering.md",
       "status": "official"
     },
     {

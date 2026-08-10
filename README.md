@@ -78,6 +78,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
 | `github-actions-workflow-review` | `devops-cloud-sre` | 71334 | [中文/English](docs/skills/github-actions-workflow-review.md) |
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
+| `jaeger-trace-investigation` | `devops-cloud-sre` | 23089 | [中文/English](docs/skills/jaeger-trace-investigation.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
 | `kafka-event-streaming-review` | `devops-cloud-sre` | 33435 | [中文/English](docs/skills/kafka-event-streaming-review.md) |
@@ -99,6 +100,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
 | `duckdb-analytics-review` | `data-ai-ml` | 39961 | [中文/English](docs/skills/duckdb-analytics-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
+| `flink-stream-processing-review` | `data-ai-ml` | 26256 | [中文/English](docs/skills/flink-stream-processing-review.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
@@ -155,6 +157,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
 | `drizzle-orm-schema-workflow` | `domain-specific` | 35327 | [中文/English](docs/skills/drizzle-orm-schema-workflow.md) |
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
+| `expo-react-native-development` | `domain-specific` | 51502 | [中文/English](docs/skills/expo-react-native-development.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
 | `flask-service-maintenance` | `domain-specific` | 72096 | [中文/English](docs/skills/flask-service-maintenance.md) |
 | `grpc-api-service-design` | `domain-specific` | 45249 | [中文/English](docs/skills/grpc-api-service-design.md) |
@@ -166,12 +169,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `prisma-schema-workflow` | `domain-specific` | 47107 | [中文/English](docs/skills/prisma-schema-workflow.md) |
 | `rails-app-maintenance` | `domain-specific` | 58668 | [中文/English](docs/skills/rails-app-maintenance.md) |
 | `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
+| `sqlalchemy-orm-schema-review` | `domain-specific` | 12058 | [中文/English](docs/skills/sqlalchemy-orm-schema-review.md) |
 | `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
+| `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-07T17:33:48+08:00`.
+Latest star snapshot time: `2026-08-10T17:33:55+08:00`.
 
 ## 安装 / Install
 

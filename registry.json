@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-07T17:33:48+08:00",
+  "generated_at": "2026-08-10T17:33:55+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -4942,6 +4942,181 @@
       },
       "skill_path": "skills/domain-specific/celery-task-reliability-review",
       "usage_doc": "docs/skills/celery-task-reliability-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "flink-stream-processing-review",
+      "name": "flink-stream-processing-review",
+      "category": "data-ai-ml",
+      "tags": [
+        "flink",
+        "stream-processing",
+        "event-time",
+        "watermarks",
+        "state",
+        "checkpoints"
+      ],
+      "source_url": "https://github.com/apache/flink",
+      "evidence_url": "https://api.github.com/repos/apache/flink",
+      "stars": 26256,
+      "stars_checked_at": "2026-08-10T17:33:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/flink-stream-processing-review",
+        "claude-code": "~/.claude/skills/flink-stream-processing-review"
+      },
+      "skill_path": "skills/data-ai-ml/flink-stream-processing-review",
+      "usage_doc": "docs/skills/flink-stream-processing-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "jaeger-trace-investigation",
+      "name": "jaeger-trace-investigation",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "jaeger",
+        "distributed-tracing",
+        "spans",
+        "trace-context",
+        "incident-response",
+        "observability"
+      ],
+      "source_url": "https://github.com/jaegertracing/jaeger",
+      "evidence_url": "https://api.github.com/repos/jaegertracing/jaeger",
+      "stars": 23089,
+      "stars_checked_at": "2026-08-10T17:33:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/jaeger-trace-investigation",
+        "claude-code": "~/.claude/skills/jaeger-trace-investigation"
+      },
+      "skill_path": "skills/devops-cloud-sre/jaeger-trace-investigation",
+      "usage_doc": "docs/skills/jaeger-trace-investigation.md",
+      "status": "official"
+    },
+    {
+      "slug": "expo-react-native-development",
+      "name": "expo-react-native-development",
+      "category": "domain-specific",
+      "tags": [
+        "expo",
+        "react-native",
+        "mobile",
+        "ios",
+        "android",
+        "eas"
+      ],
+      "source_url": "https://github.com/expo/expo",
+      "evidence_url": "https://api.github.com/repos/expo/expo",
+      "stars": 51502,
+      "stars_checked_at": "2026-08-10T17:33:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/expo-react-native-development",
+        "claude-code": "~/.claude/skills/expo-react-native-development"
+      },
+      "skill_path": "skills/domain-specific/expo-react-native-development",
+      "usage_doc": "docs/skills/expo-react-native-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "sqlalchemy-orm-schema-review",
+      "name": "sqlalchemy-orm-schema-review",
+      "category": "domain-specific",
+      "tags": [
+        "sqlalchemy",
+        "orm",
+        "python",
+        "database",
+        "transactions",
+        "async"
+      ],
+      "source_url": "https://github.com/sqlalchemy/sqlalchemy",
+      "evidence_url": "https://api.github.com/repos/sqlalchemy/sqlalchemy",
+      "stars": 12058,
+      "stars_checked_at": "2026-08-10T17:33:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/sqlalchemy-orm-schema-review",
+        "claude-code": "~/.claude/skills/sqlalchemy-orm-schema-review"
+      },
+      "skill_path": "skills/domain-specific/sqlalchemy-orm-schema-review",
+      "usage_doc": "docs/skills/sqlalchemy-orm-schema-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "trpc-end-to-end-api-design",
+      "name": "trpc-end-to-end-api-design",
+      "category": "domain-specific",
+      "tags": [
+        "trpc",
+        "typescript",
+        "api",
+        "procedures",
+        "authorization",
+        "contracts"
+      ],
+      "source_url": "https://github.com/trpc/trpc",
+      "evidence_url": "https://api.github.com/repos/trpc/trpc",
+      "stars": 40503,
+      "stars_checked_at": "2026-08-10T17:33:55+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/trpc-end-to-end-api-design",
+        "claude-code": "~/.claude/skills/trpc-end-to-end-api-design"
+      },
+      "skill_path": "skills/domain-specific/trpc-end-to-end-api-design",
+      "usage_doc": "docs/skills/trpc-end-to-end-api-design.md",
       "status": "official"
     },
     {

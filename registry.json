@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-10T17:33:55+08:00",
+  "generated_at": "2026-08-11T17:34:40+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -5153,6 +5153,239 @@
       "skill_path": "skills/data-ai-ml/spark-data-pipeline-review",
       "usage_doc": "docs/skills/spark-data-pipeline-review.md",
       "status": "official"
+    },
+    {
+      "slug": "appium-mobile-test-automation",
+      "name": "appium-mobile-test-automation",
+      "category": "testing-qa",
+      "tags": [
+        "appium",
+        "mobile-testing",
+        "android",
+        "ios",
+        "webdriver",
+        "e2e"
+      ],
+      "source_url": "https://github.com/appium/appium",
+      "evidence_url": "https://api.github.com/repos/appium/appium",
+      "stars": 21845,
+      "stars_checked_at": "2026-08-11T17:34:40+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/appium-mobile-test-automation",
+        "claude-code": "~/.claude/skills/appium-mobile-test-automation"
+      },
+      "skill_path": "skills/testing-qa/appium-mobile-test-automation",
+      "usage_doc": "docs/skills/appium-mobile-test-automation.md",
+      "status": "official",
+      "aliases": [
+        "appium-e2e-testing",
+        "mobile-ui-test-automation"
+      ]
+    },
+    {
+      "slug": "deno-runtime-tooling",
+      "name": "deno-runtime-tooling",
+      "category": "productivity-automation",
+      "tags": [
+        "deno",
+        "typescript",
+        "javascript",
+        "runtime",
+        "permissions",
+        "tooling"
+      ],
+      "source_url": "https://github.com/denoland/deno",
+      "evidence_url": "https://api.github.com/repos/denoland/deno",
+      "stars": 108221,
+      "stars_checked_at": "2026-08-11T17:34:40+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/deno-runtime-tooling",
+        "claude-code": "~/.claude/skills/deno-runtime-tooling"
+      },
+      "skill_path": "skills/productivity-automation/deno-runtime-tooling",
+      "usage_doc": "docs/skills/deno-runtime-tooling.md",
+      "status": "official",
+      "aliases": [
+        "deno-toolchain-review",
+        "deno-project-maintenance"
+      ]
+    },
+    {
+      "slug": "huggingface-datasets-pipeline",
+      "name": "huggingface-datasets-pipeline",
+      "category": "data-ai-ml",
+      "tags": [
+        "huggingface",
+        "datasets",
+        "data-pipeline",
+        "streaming",
+        "preprocessing",
+        "reproducibility"
+      ],
+      "source_url": "https://github.com/huggingface/datasets",
+      "evidence_url": "https://api.github.com/repos/huggingface/datasets",
+      "stars": 21830,
+      "stars_checked_at": "2026-08-11T17:34:40+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/huggingface-datasets-pipeline",
+        "claude-code": "~/.claude/skills/huggingface-datasets-pipeline"
+      },
+      "skill_path": "skills/data-ai-ml/huggingface-datasets-pipeline",
+      "usage_doc": "docs/skills/huggingface-datasets-pipeline.md",
+      "status": "official",
+      "aliases": [
+        "huggingface-datasets-workflow",
+        "dataset-pipeline-review"
+      ]
+    },
+    {
+      "slug": "zaproxy-web-security-scanning",
+      "name": "zaproxy-web-security-scanning",
+      "category": "security",
+      "tags": [
+        "zaproxy",
+        "owasp-zap",
+        "web-security",
+        "dast",
+        "vulnerability-scanning",
+        "authorized-testing"
+      ],
+      "source_url": "https://github.com/zaproxy/zaproxy",
+      "evidence_url": "https://api.github.com/repos/zaproxy/zaproxy",
+      "stars": 15565,
+      "stars_checked_at": "2026-08-11T17:34:40+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/zaproxy-web-security-scanning",
+        "claude-code": "~/.claude/skills/zaproxy-web-security-scanning"
+      },
+      "skill_path": "skills/security/zaproxy-web-security-scanning",
+      "usage_doc": "docs/skills/zaproxy-web-security-scanning.md",
+      "status": "official",
+      "aliases": [
+        "zap-web-security-scan",
+        "owasp-zap-security-review"
+      ]
+    },
+    {
+      "slug": "markitdown-document-conversion",
+      "name": "markitdown-document-conversion",
+      "category": "docs-knowledge",
+      "tags": [
+        "markitdown",
+        "markdown",
+        "document-conversion",
+        "office-documents",
+        "extraction",
+        "provenance"
+      ],
+      "source_url": "https://github.com/microsoft/markitdown",
+      "evidence_url": "https://api.github.com/repos/microsoft/markitdown",
+      "stars": 173058,
+      "stars_checked_at": "2026-08-11T17:34:40+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/markitdown-document-conversion",
+        "claude-code": "~/.claude/skills/markitdown-document-conversion"
+      },
+      "skill_path": "skills/docs-knowledge/markitdown-document-conversion",
+      "usage_doc": "docs/skills/markitdown-document-conversion.md",
+      "status": "official",
+      "aliases": [
+        "document-to-markdown-conversion"
+      ]
+    },
+    {
+      "slug": "mui-component-system",
+      "name": "mui-component-system",
+      "category": "product-design",
+      "tags": [
+        "mui",
+        "material-ui",
+        "react",
+        "design-system",
+        "accessibility",
+        "theming"
+      ],
+      "source_url": "https://github.com/mui/material-ui",
+      "evidence_url": "https://api.github.com/repos/mui/material-ui",
+      "stars": 98736,
+      "stars_checked_at": "2026-08-11T17:34:40+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/mui-component-system",
+        "claude-code": "~/.claude/skills/mui-component-system"
+      },
+      "skill_path": "skills/product-design/mui-component-system",
+      "usage_doc": "docs/skills/mui-component-system.md",
+      "status": "official",
+      "aliases": [
+        "material-ui-component-review",
+        "mui-design-system-review"
+      ]
     }
   ]
 }

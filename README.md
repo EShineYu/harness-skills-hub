@@ -56,6 +56,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `vite-frontend-build-review` | `software-engineering-development` | 82162 | [中文/English](docs/skills/vite-frontend-build-review.md) |
 | `vue-frontend-development` | `software-engineering-development` | 54096 | [中文/English](docs/skills/vue-frontend-development.md) |
 | `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
+| `appium-mobile-test-automation` | `testing-qa` | 21845 | [中文/English](docs/skills/appium-mobile-test-automation.md) |
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
 | `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
@@ -101,6 +102,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `duckdb-analytics-review` | `data-ai-ml` | 39961 | [中文/English](docs/skills/duckdb-analytics-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 | `flink-stream-processing-review` | `data-ai-ml` | 26256 | [中文/English](docs/skills/flink-stream-processing-review.md) |
+| `huggingface-datasets-pipeline` | `data-ai-ml` | 21830 | [中文/English](docs/skills/huggingface-datasets-pipeline.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
@@ -124,14 +126,17 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `supabase-rls-security-review` | `security` | 106632 | [中文/English](docs/skills/supabase-rls-security-review.md) |
 | `trivy-security-scan` | `security` | 36921 | [中文/English](docs/skills/trivy-security-scan.md) |
 | `trivy-vulnerability-scanning` | `security` | 36965 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
+| `zaproxy-web-security-scanning` | `security` | 15565 | [中文/English](docs/skills/zaproxy-web-security-scanning.md) |
 | `astro-content-site-maintenance` | `docs-knowledge` | 61436 | [中文/English](docs/skills/astro-content-site-maintenance.md) |
 | `codex-skill-creator` | `docs-knowledge` | 23799 | [中文/English](docs/skills/codex-skill-creator.md) |
 | `docusaurus-docs-site-maintenance` | `docs-knowledge` | 65653 | [中文/English](docs/skills/docusaurus-docs-site-maintenance.md) |
 | `graphql-api-schema-review` | `docs-knowledge` | 14581 | [中文/English](docs/skills/graphql-api-schema-review.md) |
+| `markitdown-document-conversion` | `docs-knowledge` | 173058 | [中文/English](docs/skills/markitdown-document-conversion.md) |
 | `mermaid-diagram-documentation` | `docs-knowledge` | 89201 | [中文/English](docs/skills/mermaid-diagram-documentation.md) |
 | `mkdocs-documentation-site` | `docs-knowledge` | 22255 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 | `mkdocs-documentation-site-maintenance` | `docs-knowledge` | 22271 | [中文/English](docs/skills/mkdocs-documentation-site-maintenance.md) |
 | `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
+| `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
 | `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
 | `shadcn-ui-component-review` | `product-design` | 119444 | [中文/English](docs/skills/shadcn-ui-component-review.md) |
@@ -145,6 +150,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
 | `bun-runtime-tooling-review` | `productivity-automation` | 95128 | [中文/English](docs/skills/bun-runtime-tooling-review.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
+| `deno-runtime-tooling` | `productivity-automation` | 108221 | [中文/English](docs/skills/deno-runtime-tooling.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `nx-monorepo-task-graph` | `productivity-automation` | 29164 | [中文/English](docs/skills/nx-monorepo-task-graph.md) |
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
@@ -176,7 +182,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-10T17:33:55+08:00`.
+Latest star snapshot time: `2026-08-11T17:34:40+08:00`.
 
 ## 安装 / Install
 

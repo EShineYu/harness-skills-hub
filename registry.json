@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-11T17:34:40+08:00",
+  "generated_at": "2026-08-12T17:34:30+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -5385,6 +5385,201 @@
       "aliases": [
         "material-ui-component-review",
         "mui-design-system-review"
+      ]
+    },
+    {
+      "slug": "github-cli-workflow",
+      "name": "github-cli-workflow",
+      "category": "productivity-automation",
+      "tags": [
+        "github",
+        "github-cli",
+        "pull-requests",
+        "issues",
+        "actions",
+        "automation"
+      ],
+      "source_url": "https://github.com/cli/cli",
+      "evidence_url": "https://api.github.com/repos/cli/cli",
+      "stars": 45824,
+      "stars_checked_at": "2026-08-12T17:34:30+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/github-cli-workflow",
+        "claude-code": "~/.claude/skills/github-cli-workflow"
+      },
+      "skill_path": "skills/productivity-automation/github-cli-workflow",
+      "usage_doc": "docs/skills/github-cli-workflow.md",
+      "status": "official",
+      "aliases": [
+        "gh-cli-workflow",
+        "github-automation-workflow"
+      ]
+    },
+    {
+      "slug": "vault-secrets-operations",
+      "name": "vault-secrets-operations",
+      "category": "security",
+      "tags": [
+        "vault",
+        "hashicorp",
+        "secrets",
+        "authentication",
+        "policies",
+        "secret-rotation"
+      ],
+      "source_url": "https://github.com/hashicorp/vault",
+      "evidence_url": "https://api.github.com/repos/hashicorp/vault",
+      "stars": 36108,
+      "stars_checked_at": "2026-08-12T17:34:30+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/vault-secrets-operations",
+        "claude-code": "~/.claude/skills/vault-secrets-operations"
+      },
+      "skill_path": "skills/security/vault-secrets-operations",
+      "usage_doc": "docs/skills/vault-secrets-operations.md",
+      "status": "official",
+      "aliases": [
+        "hashicorp-vault-operations",
+        "vault-secrets-management"
+      ]
+    },
+    {
+      "slug": "caddy-web-server-configuration",
+      "name": "caddy-web-server-configuration",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "caddy",
+        "web-server",
+        "reverse-proxy",
+        "https",
+        "tls",
+        "configuration"
+      ],
+      "source_url": "https://github.com/caddyserver/caddy",
+      "evidence_url": "https://api.github.com/repos/caddyserver/caddy",
+      "stars": 74874,
+      "stars_checked_at": "2026-08-12T17:34:30+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/caddy-web-server-configuration",
+        "claude-code": "~/.claude/skills/caddy-web-server-configuration"
+      },
+      "skill_path": "skills/devops-cloud-sre/caddy-web-server-configuration",
+      "usage_doc": "docs/skills/caddy-web-server-configuration.md",
+      "status": "official",
+      "aliases": [
+        "caddyfile-review",
+        "caddy-reverse-proxy-review"
+      ]
+    },
+    {
+      "slug": "sonarqube-code-quality-analysis",
+      "name": "sonarqube-code-quality-analysis",
+      "category": "testing-qa",
+      "tags": [
+        "sonarqube",
+        "static-analysis",
+        "quality-gate",
+        "code-coverage",
+        "ci",
+        "pull-requests"
+      ],
+      "source_url": "https://github.com/SonarSource/sonarqube",
+      "evidence_url": "https://api.github.com/repos/SonarSource/sonarqube",
+      "stars": 10885,
+      "stars_checked_at": "2026-08-12T17:34:30+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/sonarqube-code-quality-analysis",
+        "claude-code": "~/.claude/skills/sonarqube-code-quality-analysis"
+      },
+      "skill_path": "skills/testing-qa/sonarqube-code-quality-analysis",
+      "usage_doc": "docs/skills/sonarqube-code-quality-analysis.md",
+      "status": "official",
+      "aliases": [
+        "sonarqube-quality-gate-review",
+        "sonar-code-analysis"
+      ]
+    },
+    {
+      "slug": "strapi-content-platform-development",
+      "name": "strapi-content-platform-development",
+      "category": "domain-specific",
+      "tags": [
+        "strapi",
+        "headless-cms",
+        "content-types",
+        "rest",
+        "graphql",
+        "permissions"
+      ],
+      "source_url": "https://github.com/strapi/strapi",
+      "evidence_url": "https://api.github.com/repos/strapi/strapi",
+      "stars": 72849,
+      "stars_checked_at": "2026-08-12T17:34:30+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/strapi-content-platform-development",
+        "claude-code": "~/.claude/skills/strapi-content-platform-development"
+      },
+      "skill_path": "skills/domain-specific/strapi-content-platform-development",
+      "usage_doc": "docs/skills/strapi-content-platform-development.md",
+      "status": "official",
+      "aliases": [
+        "strapi-cms-development",
+        "strapi-content-type-review"
       ]
     }
   ]

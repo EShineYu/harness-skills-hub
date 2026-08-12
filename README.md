@@ -68,10 +68,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pytest-test-suite-design` | `testing-qa` | 14325 | [中文/English](docs/skills/pytest-test-suite-design.md) |
 | `pytest-test-suite-maintenance` | `testing-qa` | 14345 | [中文/English](docs/skills/pytest-test-suite-maintenance.md) |
 | `react-component-testing` | `testing-qa` | 19633 | [中文/English](docs/skills/react-component-testing.md) |
+| `sonarqube-code-quality-analysis` | `testing-qa` | 10885 | [中文/English](docs/skills/sonarqube-code-quality-analysis.md) |
 | `vitest-unit-testing` | `testing-qa` | 16851 | [中文/English](docs/skills/vitest-unit-testing.md) |
 | `webapp-testing` | `testing-qa` | 161564 | [中文/English](docs/skills/webapp-testing.md) |
 | `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
 | `argo-cd-gitops-release-review` | `devops-cloud-sre` | 23726 | [中文/English](docs/skills/argo-cd-gitops-release-review.md) |
+| `caddy-web-server-configuration` | `devops-cloud-sre` | 74874 | [中文/English](docs/skills/caddy-web-server-configuration.md) |
 | `docker-compose-environment-review` | `devops-cloud-sre` | 37788 | [中文/English](docs/skills/docker-compose-environment-review.md) |
 | `docker-compose-local-stack-review` | `devops-cloud-sre` | 37884 | [中文/English](docs/skills/docker-compose-local-stack-review.md) |
 | `docker-compose-stack-review` | `devops-cloud-sre` | 37836 | [中文/English](docs/skills/docker-compose-stack-review.md) |
@@ -126,6 +128,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `supabase-rls-security-review` | `security` | 106632 | [中文/English](docs/skills/supabase-rls-security-review.md) |
 | `trivy-security-scan` | `security` | 36921 | [中文/English](docs/skills/trivy-security-scan.md) |
 | `trivy-vulnerability-scanning` | `security` | 36965 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
+| `vault-secrets-operations` | `security` | 36108 | [中文/English](docs/skills/vault-secrets-operations.md) |
 | `zaproxy-web-security-scanning` | `security` | 15565 | [中文/English](docs/skills/zaproxy-web-security-scanning.md) |
 | `astro-content-site-maintenance` | `docs-knowledge` | 61436 | [中文/English](docs/skills/astro-content-site-maintenance.md) |
 | `codex-skill-creator` | `docs-knowledge` | 23799 | [中文/English](docs/skills/codex-skill-creator.md) |
@@ -151,6 +154,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `bun-runtime-tooling-review` | `productivity-automation` | 95128 | [中文/English](docs/skills/bun-runtime-tooling-review.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `deno-runtime-tooling` | `productivity-automation` | 108221 | [中文/English](docs/skills/deno-runtime-tooling.md) |
+| `github-cli-workflow` | `productivity-automation` | 45824 | [中文/English](docs/skills/github-cli-workflow.md) |
 | `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `nx-monorepo-task-graph` | `productivity-automation` | 29164 | [中文/English](docs/skills/nx-monorepo-task-graph.md) |
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
@@ -177,12 +181,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `redis-cache-data-model-review` | `domain-specific` | 75625 | [中文/English](docs/skills/redis-cache-data-model-review.md) |
 | `sqlalchemy-orm-schema-review` | `domain-specific` | 12058 | [中文/English](docs/skills/sqlalchemy-orm-schema-review.md) |
 | `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
+| `strapi-content-platform-development` | `domain-specific` | 72849 | [中文/English](docs/skills/strapi-content-platform-development.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-11T17:34:40+08:00`.
+Latest star snapshot time: `2026-08-12T17:34:30+08:00`.
 
 ## 安装 / Install
 
@@ -197,3 +202,11 @@ See [installers/client-install.md](installers/client-install.md).
 机器可读索引在 [registry.json](registry.json)。
 
 The machine-readable index lives in [registry.json](registry.json).
+
+## 候选观察 / Candidate Observations
+
+未达 10K stars 门槛的候选仅记录在观察区，不能作为正式可安装 skill。
+
+Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
+
+See [2026-08-12 candidate observation](candidates/2026-08-12.md).

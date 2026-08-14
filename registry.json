@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-12T17:34:30+08:00",
+  "generated_at": "2026-08-14T17:33:22+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -5580,6 +5580,240 @@
       "aliases": [
         "strapi-cms-development",
         "strapi-content-type-review"
+      ]
+    },
+    {
+      "slug": "backstage-developer-portal",
+      "name": "backstage-developer-portal",
+      "category": "software-engineering-development",
+      "tags": [
+        "backstage",
+        "developer-portal",
+        "software-catalog",
+        "platform-engineering",
+        "scaffolder",
+        "plugins"
+      ],
+      "source_url": "https://github.com/backstage/backstage",
+      "evidence_url": "https://api.github.com/repos/backstage/backstage",
+      "stars": 34138,
+      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/backstage-developer-portal",
+        "claude-code": "~/.claude/skills/backstage-developer-portal"
+      },
+      "skill_path": "skills/software-engineering-development/backstage-developer-portal",
+      "usage_doc": "docs/skills/backstage-developer-portal.md",
+      "status": "official",
+      "aliases": [
+        "backstage-catalog-workflow",
+        "backstage-platform-engineering"
+      ]
+    },
+    {
+      "slug": "great-expectations-data-quality",
+      "name": "great-expectations-data-quality",
+      "category": "data-ai-ml",
+      "tags": [
+        "great-expectations",
+        "data-quality",
+        "data-validation",
+        "expectation-suites",
+        "checkpoints",
+        "data-docs"
+      ],
+      "source_url": "https://github.com/fivetran/great_expectations",
+      "evidence_url": "https://api.github.com/repos/fivetran/great_expectations",
+      "stars": 11711,
+      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/great-expectations-data-quality",
+        "claude-code": "~/.claude/skills/great-expectations-data-quality"
+      },
+      "skill_path": "skills/data-ai-ml/great-expectations-data-quality",
+      "usage_doc": "docs/skills/great-expectations-data-quality.md",
+      "status": "official",
+      "aliases": [
+        "great-expectations-validation",
+        "ge-data-quality"
+      ]
+    },
+    {
+      "slug": "mlflow-experiment-lifecycle",
+      "name": "mlflow-experiment-lifecycle",
+      "category": "data-ai-ml",
+      "tags": [
+        "mlflow",
+        "experiment-tracking",
+        "model-registry",
+        "model-evaluation",
+        "artifacts",
+        "mlops"
+      ],
+      "source_url": "https://github.com/mlflow/mlflow",
+      "evidence_url": "https://api.github.com/repos/mlflow/mlflow",
+      "stars": 27512,
+      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/mlflow-experiment-lifecycle",
+        "claude-code": "~/.claude/skills/mlflow-experiment-lifecycle"
+      },
+      "skill_path": "skills/data-ai-ml/mlflow-experiment-lifecycle",
+      "usage_doc": "docs/skills/mlflow-experiment-lifecycle.md",
+      "status": "official",
+      "aliases": [
+        "mlflow-experiment-tracking",
+        "mlflow-model-lifecycle"
+      ]
+    },
+    {
+      "slug": "keycloak-identity-access-management",
+      "name": "keycloak-identity-access-management",
+      "category": "security",
+      "tags": [
+        "keycloak",
+        "identity-access-management",
+        "oidc",
+        "oauth2",
+        "saml",
+        "authorization"
+      ],
+      "source_url": "https://github.com/keycloak/keycloak",
+      "evidence_url": "https://api.github.com/repos/keycloak/keycloak",
+      "stars": 36177,
+      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/keycloak-identity-access-management",
+        "claude-code": "~/.claude/skills/keycloak-identity-access-management"
+      },
+      "skill_path": "skills/security/keycloak-identity-access-management",
+      "usage_doc": "docs/skills/keycloak-identity-access-management.md",
+      "status": "official",
+      "aliases": [
+        "keycloak-auth-integration",
+        "keycloak-iam"
+      ]
+    },
+    {
+      "slug": "tauri-desktop-app-development",
+      "name": "tauri-desktop-app-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "tauri",
+        "desktop-app",
+        "rust",
+        "ipc",
+        "capabilities",
+        "application-bundling"
+      ],
+      "source_url": "https://github.com/tauri-apps/tauri",
+      "evidence_url": "https://api.github.com/repos/tauri-apps/tauri",
+      "stars": 110224,
+      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/tauri-desktop-app-development",
+        "claude-code": "~/.claude/skills/tauri-desktop-app-development"
+      },
+      "skill_path": "skills/software-engineering-development/tauri-desktop-app-development",
+      "usage_doc": "docs/skills/tauri-desktop-app-development.md",
+      "status": "official",
+      "aliases": [
+        "tauri-cross-platform-desktop",
+        "tauri-app-development"
+      ]
+    },
+    {
+      "slug": "swagger-ui-api-documentation",
+      "name": "swagger-ui-api-documentation",
+      "category": "docs-knowledge",
+      "tags": [
+        "swagger-ui",
+        "openapi",
+        "api-documentation",
+        "cors",
+        "oauth",
+        "developer-experience"
+      ],
+      "source_url": "https://github.com/swagger-api/swagger-ui",
+      "evidence_url": "https://api.github.com/repos/swagger-api/swagger-ui",
+      "stars": 28973,
+      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/swagger-ui-api-documentation",
+        "claude-code": "~/.claude/skills/swagger-ui-api-documentation"
+      },
+      "skill_path": "skills/docs-knowledge/swagger-ui-api-documentation",
+      "usage_doc": "docs/skills/swagger-ui-api-documentation.md",
+      "status": "official",
+      "aliases": [
+        "swagger-api-documentation",
+        "swagger-ui-integration"
       ]
     }
   ]

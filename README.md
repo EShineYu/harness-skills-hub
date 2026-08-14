@@ -34,6 +34,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
 | `angular-frontend-development` | `software-engineering-development` | 100704 | [中文/English](docs/skills/angular-frontend-development.md) |
+| `backstage-developer-portal` | `software-engineering-development` | 34138 | [中文/English](docs/skills/backstage-developer-portal.md) |
 | `biome-web-toolchain-review` | `software-engineering-development` | 25348 | [中文/English](docs/skills/biome-web-toolchain-review.md) |
 | `eslint-code-quality-review` | `software-engineering-development` | 27372 | [中文/English](docs/skills/eslint-code-quality-review.md) |
 | `eslint-javascript-quality` | `software-engineering-development` | 27508 | [中文/English](docs/skills/eslint-javascript-quality.md) |
@@ -51,6 +52,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `svelte-frontend-development` | `software-engineering-development` | 87829 | [中文/English](docs/skills/svelte-frontend-development.md) |
 | `systematic-debugging` | `software-engineering-development` | 255706 | [中文/English](docs/skills/systematic-debugging.md) |
 | `tanstack-query-state-review` | `software-engineering-development` | 49980 | [中文/English](docs/skills/tanstack-query-state-review.md) |
+| `tauri-desktop-app-development` | `software-engineering-development` | 110224 | [中文/English](docs/skills/tauri-desktop-app-development.md) |
 | `test-driven-development` | `software-engineering-development` | 255706 | [中文/English](docs/skills/test-driven-development.md) |
 | `typescript-strict-migration` | `software-engineering-development` | 109856 | [中文/English](docs/skills/typescript-strict-migration.md) |
 | `vite-frontend-build-review` | `software-engineering-development` | 82162 | [中文/English](docs/skills/vite-frontend-build-review.md) |
@@ -104,9 +106,11 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `duckdb-analytics-review` | `data-ai-ml` | 39961 | [中文/English](docs/skills/duckdb-analytics-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 | `flink-stream-processing-review` | `data-ai-ml` | 26256 | [中文/English](docs/skills/flink-stream-processing-review.md) |
+| `great-expectations-data-quality` | `data-ai-ml` | 11711 | [中文/English](docs/skills/great-expectations-data-quality.md) |
 | `huggingface-datasets-pipeline` | `data-ai-ml` | 21830 | [中文/English](docs/skills/huggingface-datasets-pipeline.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
+| `mlflow-experiment-lifecycle` | `data-ai-ml` | 27512 | [中文/English](docs/skills/mlflow-experiment-lifecycle.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
 | `pandas-dataframe-analysis` | `data-ai-ml` | 49168 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |
@@ -119,6 +123,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
 | `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
+| `keycloak-identity-access-management` | `security` | 36177 | [中文/English](docs/skills/keycloak-identity-access-management.md) |
 | `owasp-secure-code-review` | `security` | 32811 | [中文/English](docs/skills/owasp-secure-code-review.md) |
 | `opa-policy-as-code-review` | `security` | 12023 | [中文/English](docs/skills/opa-policy-as-code-review.md) |
 | `security-threat-modeling` | `security` | 23799 | [中文/English](docs/skills/security-threat-modeling.md) |
@@ -139,6 +144,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `mkdocs-documentation-site` | `docs-knowledge` | 22255 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 | `mkdocs-documentation-site-maintenance` | `docs-knowledge` | 22271 | [中文/English](docs/skills/mkdocs-documentation-site-maintenance.md) |
 | `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
+| `swagger-ui-api-documentation` | `docs-knowledge` | 28973 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
 | `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
 | `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
@@ -187,7 +193,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 
-Latest star snapshot time: `2026-08-12T17:34:30+08:00`.
+Latest star snapshot time: `2026-08-14T17:33:22+08:00`.
 
 ## 安装 / Install
 

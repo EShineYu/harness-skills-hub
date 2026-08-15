@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-14T17:33:22+08:00",
+  "generated_at": "2026-08-15T17:33:20+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -5815,6 +5815,216 @@
         "swagger-api-documentation",
         "swagger-ui-integration"
       ]
+    },
+    {
+      "slug": "ollama-local-inference",
+      "name": "ollama-local-inference",
+      "category": "data-ai-ml",
+      "tags": [
+        "ollama",
+        "local-inference",
+        "llm",
+        "mlops",
+        "runtime"
+      ],
+      "source_url": "https://github.com/ollama/ollama",
+      "evidence_url": "https://api.github.com/repos/ollama/ollama",
+      "stars": 178544,
+      "stars_checked_at": "2026-08-15T17:33:20+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/ollama-local-inference",
+        "claude-code": "~/.claude/skills/ollama-local-inference"
+      },
+      "skill_path": "skills/data-ai-ml/ollama-local-inference",
+      "usage_doc": "docs/skills/ollama-local-inference.md",
+      "status": "official",
+      "aliases": []
+    },
+    {
+      "slug": "langchain-agent-orchestration",
+      "name": "langchain-agent-orchestration",
+      "category": "software-engineering-development",
+      "tags": [
+        "langchain",
+        "agents",
+        "llm",
+        "orchestration",
+        "tracing"
+      ],
+      "source_url": "https://github.com/langchain-ai/langchain",
+      "evidence_url": "https://api.github.com/repos/langchain-ai/langchain",
+      "stars": 144251,
+      "stars_checked_at": "2026-08-15T17:33:20+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/langchain-agent-orchestration",
+        "claude-code": "~/.claude/skills/langchain-agent-orchestration"
+      },
+      "skill_path": "skills/software-engineering-development/langchain-agent-orchestration",
+      "usage_doc": "docs/skills/langchain-agent-orchestration.md",
+      "status": "official",
+      "aliases": []
+    },
+    {
+      "slug": "istio-service-mesh-review",
+      "name": "istio-service-mesh-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "istio",
+        "service-mesh",
+        "kubernetes",
+        "mtls",
+        "traffic"
+      ],
+      "source_url": "https://github.com/istio/istio",
+      "evidence_url": "https://api.github.com/repos/istio/istio",
+      "stars": 38352,
+      "stars_checked_at": "2026-08-15T17:33:20+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/istio-service-mesh-review",
+        "claude-code": "~/.claude/skills/istio-service-mesh-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/istio-service-mesh-review",
+      "usage_doc": "docs/skills/istio-service-mesh-review.md",
+      "status": "official",
+      "aliases": []
+    },
+    {
+      "slug": "minio-object-storage-review",
+      "name": "minio-object-storage-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "minio",
+        "object-storage",
+        "s3",
+        "bucket",
+        "replication"
+      ],
+      "source_url": "https://github.com/minio/minio",
+      "evidence_url": "https://api.github.com/repos/minio/minio",
+      "stars": 61395,
+      "stars_checked_at": "2026-08-15T17:33:20+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/minio-object-storage-review",
+        "claude-code": "~/.claude/skills/minio-object-storage-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/minio-object-storage-review",
+      "usage_doc": "docs/skills/minio-object-storage-review.md",
+      "status": "official",
+      "aliases": []
+    },
+    {
+      "slug": "opentofu-infrastructure-review",
+      "name": "opentofu-infrastructure-review",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "opentofu",
+        "terraform",
+        "infrastructure",
+        "plan",
+        "iac"
+      ],
+      "source_url": "https://github.com/opentofu/opentofu",
+      "evidence_url": "https://api.github.com/repos/opentofu/opentofu",
+      "stars": 29791,
+      "stars_checked_at": "2026-08-15T17:33:20+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/opentofu-infrastructure-review",
+        "claude-code": "~/.claude/skills/opentofu-infrastructure-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/opentofu-infrastructure-review",
+      "usage_doc": "docs/skills/opentofu-infrastructure-review.md",
+      "status": "official",
+      "aliases": []
+    },
+    {
+      "slug": "dapr-distributed-app-review",
+      "name": "dapr-distributed-app-review",
+      "category": "domain-specific",
+      "tags": [
+        "dapr",
+        "microservices",
+        "actors",
+        "pubsub",
+        "state"
+      ],
+      "source_url": "https://github.com/dapr/dapr",
+      "evidence_url": "https://api.github.com/repos/dapr/dapr",
+      "stars": 26020,
+      "stars_checked_at": "2026-08-15T17:33:20+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/dapr-distributed-app-review",
+        "claude-code": "~/.claude/skills/dapr-distributed-app-review"
+      },
+      "skill_path": "skills/domain-specific/dapr-distributed-app-review",
+      "usage_doc": "docs/skills/dapr-distributed-app-review.md",
+      "status": "official",
+      "aliases": []
     }
   ]
 }

@@ -58,6 +58,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `vite-frontend-build-review` | `software-engineering-development` | 82162 | [中文/English](docs/skills/vite-frontend-build-review.md) |
 | `vue-frontend-development` | `software-engineering-development` | 54096 | [中文/English](docs/skills/vue-frontend-development.md) |
 | `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
+| `langchain-agent-orchestration` | `software-engineering-development` | 144251 | [中文/English](docs/skills/langchain-agent-orchestration.md) |
 | `appium-mobile-test-automation` | `testing-qa` | 21845 | [中文/English](docs/skills/appium-mobile-test-automation.md) |
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
@@ -99,6 +100,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
+| `istio-service-mesh-review` | `devops-cloud-sre` | 38352 | [中文/English](docs/skills/istio-service-mesh-review.md) |
+| `minio-object-storage-review` | `devops-cloud-sre` | 61395 | [中文/English](docs/skills/minio-object-storage-review.md) |
+| `opentofu-infrastructure-review` | `devops-cloud-sre` | 29791 | [中文/English](docs/skills/opentofu-infrastructure-review.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
@@ -121,6 +125,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `spark-data-pipeline-review` | `data-ai-ml` | 43787 | [中文/English](docs/skills/spark-data-pipeline-review.md) |
 | `transformers-llm-integration-review` | `data-ai-ml` | 162992 | [中文/English](docs/skills/transformers-llm-integration-review.md) |
 | `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
+| `ollama-local-inference` | `data-ai-ml` | 178544 | [中文/English](docs/skills/ollama-local-inference.md) |
 | `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
 | `keycloak-identity-access-management` | `security` | 36177 | [中文/English](docs/skills/keycloak-identity-access-management.md) |
@@ -192,8 +197,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
+| `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
 
-Latest star snapshot time: `2026-08-14T17:33:22+08:00`.
+Latest star snapshot time: `2026-08-15T17:33:20+08:00`.
 
 ## 安装 / Install
 

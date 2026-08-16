@@ -114,6 +114,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `huggingface-datasets-pipeline` | `data-ai-ml` | 21830 | [中文/English](docs/skills/huggingface-datasets-pipeline.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
+| `meilisearch-index-integration` | `data-ai-ml` | 58980 | [中文/English](docs/skills/meilisearch-index-integration.md) |
 | `mlflow-experiment-lifecycle` | `data-ai-ml` | 27512 | [中文/English](docs/skills/mlflow-experiment-lifecycle.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 49211 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
@@ -122,6 +123,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pytorch-model-engineering` | `data-ai-ml` | 102258 | [中文/English](docs/skills/pytorch-model-engineering.md) |
 | `rag-pipeline-evaluation` | `data-ai-ml` | 141902 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
 | `scikit-learn-model-evaluation` | `data-ai-ml` | 66742 | [中文/English](docs/skills/scikit-learn-model-evaluation.md) |
+| `semantic-kernel-agent-integration` | `data-ai-ml` | 28455 | [中文/English](docs/skills/semantic-kernel-agent-integration.md) |
 | `spark-data-pipeline-review` | `data-ai-ml` | 43787 | [中文/English](docs/skills/spark-data-pipeline-review.md) |
 | `transformers-llm-integration-review` | `data-ai-ml` | 162992 | [中文/English](docs/skills/transformers-llm-integration-review.md) |
 | `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
@@ -149,7 +151,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `mkdocs-documentation-site` | `docs-knowledge` | 22255 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 | `mkdocs-documentation-site-maintenance` | `docs-knowledge` | 22271 | [中文/English](docs/skills/mkdocs-documentation-site-maintenance.md) |
 | `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
+| `openapi-generator-client-development` | `docs-knowledge` | 26674 | [中文/English](docs/skills/openapi-generator-client-development.md) |
 | `swagger-ui-api-documentation` | `docs-knowledge` | 28973 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
+| `chakra-ui-component-implementation` | `product-design` | 40577 | [中文/English](docs/skills/chakra-ui-component-implementation.md) |
 | `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
 | `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
@@ -171,12 +175,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
 | `pnpm-workspace-maintenance` | `productivity-automation` | 35926 | [中文/English](docs/skills/pnpm-workspace-maintenance.md) |
 | `pre-commit-hook-maintenance` | `productivity-automation` | 15483 | [中文/English](docs/skills/pre-commit-hook-maintenance.md) |
+| `semantic-release-automation` | `productivity-automation` | 23979 | [中文/English](docs/skills/semantic-release-automation.md) |
 | `uv-python-environment-management` | `productivity-automation` | 88190 | [中文/English](docs/skills/uv-python-environment-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 | `celery-task-reliability-review` | `domain-specific` | 28763 | [中文/English](docs/skills/celery-task-reliability-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
 | `drizzle-orm-schema-workflow` | `domain-specific` | 35327 | [中文/English](docs/skills/drizzle-orm-schema-workflow.md) |
+| `entity-framework-core-data-access` | `domain-specific` | 14769 | [中文/English](docs/skills/entity-framework-core-data-access.md) |
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
 | `expo-react-native-development` | `domain-specific` | 51502 | [中文/English](docs/skills/expo-react-native-development.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
@@ -199,7 +205,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
 
-Latest star snapshot time: `2026-08-15T17:33:20+08:00`.
+Latest star snapshot time: `2026-08-16T17:36:48+08:00`.
 
 ## 安装 / Install
 
@@ -221,4 +227,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md) and [2026-08-16 candidate observation](candidates/2026-08-16.md).

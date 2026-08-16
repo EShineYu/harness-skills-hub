@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-15T17:33:20+08:00",
+  "generated_at": "2026-08-16T17:36:48+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6025,6 +6025,234 @@
       "usage_doc": "docs/skills/dapr-distributed-app-review.md",
       "status": "official",
       "aliases": []
+    },
+    {
+      "slug": "chakra-ui-component-implementation",
+      "name": "chakra-ui-component-implementation",
+      "category": "product-design",
+      "tags": [
+        "chakra-ui",
+        "react",
+        "components",
+        "theming",
+        "accessibility"
+      ],
+      "source_url": "https://github.com/chakra-ui/chakra-ui",
+      "evidence_url": "https://api.github.com/repos/chakra-ui/chakra-ui",
+      "stars": 40577,
+      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/chakra-ui-component-implementation",
+        "claude-code": "~/.claude/skills/chakra-ui-component-implementation"
+      },
+      "skill_path": "skills/product-design/chakra-ui-component-implementation",
+      "usage_doc": "docs/skills/chakra-ui-component-implementation.md",
+      "status": "official",
+      "aliases": [
+        "chakra-ui-workflow",
+        "chakra-react-components"
+      ]
+    },
+    {
+      "slug": "semantic-release-automation",
+      "name": "semantic-release-automation",
+      "category": "productivity-automation",
+      "tags": [
+        "semantic-release",
+        "release",
+        "ci",
+        "conventional-commits",
+        "npm"
+      ],
+      "source_url": "https://github.com/semantic-release/semantic-release",
+      "evidence_url": "https://api.github.com/repos/semantic-release/semantic-release",
+      "stars": 23979,
+      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/semantic-release-automation",
+        "claude-code": "~/.claude/skills/semantic-release-automation"
+      },
+      "skill_path": "skills/productivity-automation/semantic-release-automation",
+      "usage_doc": "docs/skills/semantic-release-automation.md",
+      "status": "official",
+      "aliases": [
+        "semantic-release-workflow",
+        "automated-release"
+      ]
+    },
+    {
+      "slug": "entity-framework-core-data-access",
+      "name": "entity-framework-core-data-access",
+      "category": "domain-specific",
+      "tags": [
+        "entity-framework-core",
+        "dotnet",
+        "orm",
+        "migrations",
+        "database"
+      ],
+      "source_url": "https://github.com/dotnet/efcore",
+      "evidence_url": "https://api.github.com/repos/dotnet/efcore",
+      "stars": 14769,
+      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/entity-framework-core-data-access",
+        "claude-code": "~/.claude/skills/entity-framework-core-data-access"
+      },
+      "skill_path": "skills/domain-specific/entity-framework-core-data-access",
+      "usage_doc": "docs/skills/entity-framework-core-data-access.md",
+      "status": "official",
+      "aliases": [
+        "ef-core-workflow",
+        "efcore-data-access"
+      ]
+    },
+    {
+      "slug": "openapi-generator-client-development",
+      "name": "openapi-generator-client-development",
+      "category": "docs-knowledge",
+      "tags": [
+        "openapi-generator",
+        "openapi",
+        "code-generation",
+        "sdk",
+        "api-client"
+      ],
+      "source_url": "https://github.com/OpenAPITools/openapi-generator",
+      "evidence_url": "https://api.github.com/repos/OpenAPITools/openapi-generator",
+      "stars": 26674,
+      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/openapi-generator-client-development",
+        "claude-code": "~/.claude/skills/openapi-generator-client-development"
+      },
+      "skill_path": "skills/docs-knowledge/openapi-generator-client-development",
+      "usage_doc": "docs/skills/openapi-generator-client-development.md",
+      "status": "official",
+      "aliases": [
+        "openapi-code-generation",
+        "openapi-generator"
+      ]
+    },
+    {
+      "slug": "meilisearch-index-integration",
+      "name": "meilisearch-index-integration",
+      "category": "data-ai-ml",
+      "tags": [
+        "meilisearch",
+        "search",
+        "indexing",
+        "filtering",
+        "relevance"
+      ],
+      "source_url": "https://github.com/meilisearch/meilisearch",
+      "evidence_url": "https://api.github.com/repos/meilisearch/meilisearch",
+      "stars": 58980,
+      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/meilisearch-index-integration",
+        "claude-code": "~/.claude/skills/meilisearch-index-integration"
+      },
+      "skill_path": "skills/data-ai-ml/meilisearch-index-integration",
+      "usage_doc": "docs/skills/meilisearch-index-integration.md",
+      "status": "official",
+      "aliases": [
+        "meilisearch-integration",
+        "meilisearch-search"
+      ]
+    },
+    {
+      "slug": "semantic-kernel-agent-integration",
+      "name": "semantic-kernel-agent-integration",
+      "category": "data-ai-ml",
+      "tags": [
+        "semantic-kernel",
+        "agents",
+        "llm",
+        "plugins",
+        "dotnet"
+      ],
+      "source_url": "https://github.com/microsoft/semantic-kernel",
+      "evidence_url": "https://api.github.com/repos/microsoft/semantic-kernel",
+      "stars": 28455,
+      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/semantic-kernel-agent-integration",
+        "claude-code": "~/.claude/skills/semantic-kernel-agent-integration"
+      },
+      "skill_path": "skills/data-ai-ml/semantic-kernel-agent-integration",
+      "usage_doc": "docs/skills/semantic-kernel-agent-integration.md",
+      "status": "official",
+      "aliases": [
+        "semantic-kernel-workflow",
+        "semantic-kernel-integration"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-16T17:36:48+08:00",
+  "generated_at": "2026-08-20T17:33:45+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6252,6 +6252,244 @@
       "aliases": [
         "semantic-kernel-workflow",
         "semantic-kernel-integration"
+      ]
+    },
+    {
+      "slug": "signoz-observability-investigation",
+      "name": "signoz-observability-investigation",
+      "category": "devops-cloud-sre",
+      "tags": [
+        "signoz",
+        "observability",
+        "opentelemetry",
+        "traces",
+        "metrics",
+        "logs",
+        "incident-response"
+      ],
+      "source_url": "https://github.com/SigNoz/signoz",
+      "evidence_url": "https://api.github.com/repos/SigNoz/signoz",
+      "stars": 31886,
+      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/signoz-observability-investigation",
+        "claude-code": "~/.claude/skills/signoz-observability-investigation"
+      },
+      "skill_path": "skills/devops-cloud-sre/signoz-observability-investigation",
+      "usage_doc": "docs/skills/signoz-observability-investigation.md",
+      "status": "official",
+      "aliases": [
+        "signoz-incident-investigation",
+        "signoz-opentelemetry-observability"
+      ]
+    },
+    {
+      "slug": "vitepress-documentation-site",
+      "name": "vitepress-documentation-site",
+      "category": "docs-knowledge",
+      "tags": [
+        "vitepress",
+        "documentation",
+        "docs-site",
+        "vue",
+        "markdown",
+        "navigation"
+      ],
+      "source_url": "https://github.com/vuejs/vitepress",
+      "evidence_url": "https://api.github.com/repos/vuejs/vitepress",
+      "stars": 18207,
+      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/vitepress-documentation-site",
+        "claude-code": "~/.claude/skills/vitepress-documentation-site"
+      },
+      "skill_path": "skills/docs-knowledge/vitepress-documentation-site",
+      "usage_doc": "docs/skills/vitepress-documentation-site.md",
+      "status": "official",
+      "aliases": [
+        "vitepress-docs-maintenance",
+        "vitepress-site-review"
+      ]
+    },
+    {
+      "slug": "bazel-build-system-workflow",
+      "name": "bazel-build-system-workflow",
+      "category": "productivity-automation",
+      "tags": [
+        "bazel",
+        "build-system",
+        "bzlmod",
+        "toolchains",
+        "hermetic-builds",
+        "remote-cache"
+      ],
+      "source_url": "https://github.com/bazelbuild/bazel",
+      "evidence_url": "https://api.github.com/repos/bazelbuild/bazel",
+      "stars": 25731,
+      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/bazel-build-system-workflow",
+        "claude-code": "~/.claude/skills/bazel-build-system-workflow"
+      },
+      "skill_path": "skills/productivity-automation/bazel-build-system-workflow",
+      "usage_doc": "docs/skills/bazel-build-system-workflow.md",
+      "status": "official",
+      "aliases": [
+        "bazel-build-review",
+        "bazel-bzlmod-workflow"
+      ]
+    },
+    {
+      "slug": "fastify-service-development",
+      "name": "fastify-service-development",
+      "category": "domain-specific",
+      "tags": [
+        "fastify",
+        "nodejs",
+        "api",
+        "plugins",
+        "schemas",
+        "serialization",
+        "testing"
+      ],
+      "source_url": "https://github.com/fastify/fastify",
+      "evidence_url": "https://api.github.com/repos/fastify/fastify",
+      "stars": 37010,
+      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/fastify-service-development",
+        "claude-code": "~/.claude/skills/fastify-service-development"
+      },
+      "skill_path": "skills/domain-specific/fastify-service-development",
+      "usage_doc": "docs/skills/fastify-service-development.md",
+      "status": "official",
+      "aliases": [
+        "fastify-api-development",
+        "fastify-service-review"
+      ]
+    },
+    {
+      "slug": "gin-go-api-development",
+      "name": "gin-go-api-development",
+      "category": "domain-specific",
+      "tags": [
+        "gin",
+        "go",
+        "api",
+        "middleware",
+        "validation",
+        "http",
+        "testing"
+      ],
+      "source_url": "https://github.com/gin-gonic/gin",
+      "evidence_url": "https://api.github.com/repos/gin-gonic/gin",
+      "stars": 89086,
+      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/gin-go-api-development",
+        "claude-code": "~/.claude/skills/gin-go-api-development"
+      },
+      "skill_path": "skills/domain-specific/gin-go-api-development",
+      "usage_doc": "docs/skills/gin-go-api-development.md",
+      "status": "official",
+      "aliases": [
+        "gin-api-development",
+        "gin-service-review"
+      ]
+    },
+    {
+      "slug": "langfuse-llm-observability",
+      "name": "langfuse-llm-observability",
+      "category": "data-ai-ml",
+      "tags": [
+        "langfuse",
+        "llm-observability",
+        "llm-evaluation",
+        "prompts",
+        "tracing",
+        "llmops",
+        "datasets"
+      ],
+      "source_url": "https://github.com/langfuse/langfuse",
+      "evidence_url": "https://api.github.com/repos/langfuse/langfuse",
+      "stars": 33447,
+      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "windsurf",
+        "continue",
+        "cline",
+        "roo-code",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/langfuse-llm-observability",
+        "claude-code": "~/.claude/skills/langfuse-llm-observability"
+      },
+      "skill_path": "skills/data-ai-ml/langfuse-llm-observability",
+      "usage_doc": "docs/skills/langfuse-llm-observability.md",
+      "status": "official",
+      "aliases": [
+        "langfuse-evaluation-workflow",
+        "langfuse-ai-observability"
       ]
     }
   ]

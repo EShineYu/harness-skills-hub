@@ -97,6 +97,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `prometheus-alerting-slo-review` | `devops-cloud-sre` | 65186 | [中文/English](docs/skills/prometheus-alerting-slo-review.md) |
 | `pulumi-infrastructure-review` | `devops-cloud-sre` | 25509 | [中文/English](docs/skills/pulumi-infrastructure-review.md) |
 | `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
+| `signoz-observability-investigation` | `devops-cloud-sre` | 31886 | [中文/English](docs/skills/signoz-observability-investigation.md) |
 | `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
 | `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
@@ -114,6 +115,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `huggingface-datasets-pipeline` | `data-ai-ml` | 21830 | [中文/English](docs/skills/huggingface-datasets-pipeline.md) |
 | `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
+| `langfuse-llm-observability` | `data-ai-ml` | 33447 | [中文/English](docs/skills/langfuse-llm-observability.md) |
 | `meilisearch-index-integration` | `data-ai-ml` | 58980 | [中文/English](docs/skills/meilisearch-index-integration.md) |
 | `mlflow-experiment-lifecycle` | `data-ai-ml` | 27512 | [中文/English](docs/skills/mlflow-experiment-lifecycle.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 49231 | [中文/English](docs/skills/pandas-data-analysis.md) |
@@ -153,6 +155,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
 | `openapi-generator-client-development` | `docs-knowledge` | 26674 | [中文/English](docs/skills/openapi-generator-client-development.md) |
 | `swagger-ui-api-documentation` | `docs-knowledge` | 28973 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
+| `vitepress-documentation-site` | `docs-knowledge` | 18207 | [中文/English](docs/skills/vitepress-documentation-site.md) |
 | `chakra-ui-component-implementation` | `product-design` | 40577 | [中文/English](docs/skills/chakra-ui-component-implementation.md) |
 | `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
@@ -166,6 +169,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `tailwind-ui-implementation` | `product-design` | 95994 | [中文/English](docs/skills/tailwind-ui-implementation.md) |
 | `tailwindcss-ui-styling` | `product-design` | 95954 | [中文/English](docs/skills/tailwindcss-ui-styling.md) |
 | `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
+| `bazel-build-system-workflow` | `productivity-automation` | 25731 | [中文/English](docs/skills/bazel-build-system-workflow.md) |
 | `bun-runtime-tooling-review` | `productivity-automation` | 95128 | [中文/English](docs/skills/bun-runtime-tooling-review.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `deno-runtime-tooling` | `productivity-automation` | 108221 | [中文/English](docs/skills/deno-runtime-tooling.md) |
@@ -186,7 +190,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `express-api-middleware-review` | `domain-specific` | 69253 | [中文/English](docs/skills/express-api-middleware-review.md) |
 | `expo-react-native-development` | `domain-specific` | 51502 | [中文/English](docs/skills/expo-react-native-development.md) |
 | `fastapi-service-design` | `domain-specific` | 100567 | [中文/English](docs/skills/fastapi-service-design.md) |
+| `fastify-service-development` | `domain-specific` | 37010 | [中文/English](docs/skills/fastify-service-development.md) |
 | `flask-service-maintenance` | `domain-specific` | 72096 | [中文/English](docs/skills/flask-service-maintenance.md) |
+| `gin-go-api-development` | `domain-specific` | 89086 | [中文/English](docs/skills/gin-go-api-development.md) |
 | `grpc-api-service-design` | `domain-specific` | 45249 | [中文/English](docs/skills/grpc-api-service-design.md) |
 | `laravel-app-maintenance` | `domain-specific` | 34835 | [中文/English](docs/skills/laravel-app-maintenance.md) |
 | `nestjs-service-architecture-review` | `domain-specific` | 76174 | [中文/English](docs/skills/nestjs-service-architecture-review.md) |
@@ -205,7 +211,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
 
-Latest star snapshot time: `2026-08-16T17:36:48+08:00`.
+Latest star snapshot time: `2026-08-20T17:33:45+08:00`.
 
 ## 安装 / Install
 

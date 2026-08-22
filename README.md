@@ -59,6 +59,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `vue-frontend-development` | `software-engineering-development` | 54096 | [中文/English](docs/skills/vue-frontend-development.md) |
 | `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
 | `langchain-agent-orchestration` | `software-engineering-development` | 144251 | [中文/English](docs/skills/langchain-agent-orchestration.md) |
+| `commitlint-commit-message-validation` | `software-engineering-development` | 18699 | [中文/English](docs/skills/commitlint-commit-message-validation.md) |
 | `appium-mobile-test-automation` | `testing-qa` | 21845 | [中文/English](docs/skills/appium-mobile-test-automation.md) |
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
@@ -104,6 +105,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `istio-service-mesh-review` | `devops-cloud-sre` | 38352 | [中文/English](docs/skills/istio-service-mesh-review.md) |
 | `minio-object-storage-review` | `devops-cloud-sre` | 61395 | [中文/English](docs/skills/minio-object-storage-review.md) |
 | `opentofu-infrastructure-review` | `devops-cloud-sre` | 29791 | [中文/English](docs/skills/opentofu-infrastructure-review.md) |
+| `nix-reproducible-development` | `devops-cloud-sre` | 17550 | [中文/English](docs/skills/nix-reproducible-development.md) |
 | `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
@@ -130,6 +132,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `transformers-llm-integration-review` | `data-ai-ml` | 162992 | [中文/English](docs/skills/transformers-llm-integration-review.md) |
 | `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
 | `ollama-local-inference` | `data-ai-ml` | 178544 | [中文/English](docs/skills/ollama-local-inference.md) |
+| `litellm-llm-gateway-operations` | `data-ai-ml` | 56982 | [中文/English](docs/skills/litellm-llm-gateway-operations.md) |
 | `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
 | `keycloak-identity-access-management` | `security` | 36177 | [中文/English](docs/skills/keycloak-identity-access-management.md) |
@@ -156,6 +159,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `openapi-generator-client-development` | `docs-knowledge` | 26674 | [中文/English](docs/skills/openapi-generator-client-development.md) |
 | `swagger-ui-api-documentation` | `docs-knowledge` | 28973 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
 | `vitepress-documentation-site` | `docs-knowledge` | 18207 | [中文/English](docs/skills/vitepress-documentation-site.md) |
+| `nextra-documentation-site` | `docs-knowledge` | 13905 | [中文/English](docs/skills/nextra-documentation-site.md) |
 | `chakra-ui-component-implementation` | `product-design` | 40577 | [中文/English](docs/skills/chakra-ui-component-implementation.md) |
 | `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
 | `radix-ui-accessible-component-review` | `product-design` | 19084 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
@@ -168,6 +172,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `tailwind-responsive-ui-review` | `product-design` | 95962 | [中文/English](docs/skills/tailwind-responsive-ui-review.md) |
 | `tailwind-ui-implementation` | `product-design` | 95994 | [中文/English](docs/skills/tailwind-ui-implementation.md) |
 | `tailwindcss-ui-styling` | `product-design` | 95954 | [中文/English](docs/skills/tailwindcss-ui-styling.md) |
+| `ant-design-component-system` | `product-design` | 99141 | [中文/English](docs/skills/ant-design-component-system.md) |
 | `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
 | `bazel-build-system-workflow` | `productivity-automation` | 25731 | [中文/English](docs/skills/bazel-build-system-workflow.md) |
 | `bun-runtime-tooling-review` | `productivity-automation` | 95128 | [中文/English](docs/skills/bun-runtime-tooling-review.md) |
@@ -182,6 +187,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `semantic-release-automation` | `productivity-automation` | 23979 | [中文/English](docs/skills/semantic-release-automation.md) |
 | `uv-python-environment-management` | `productivity-automation` | 88190 | [中文/English](docs/skills/uv-python-environment-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
+| `taskfile-build-automation` | `productivity-automation` | 16018 | [中文/English](docs/skills/taskfile-build-automation.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 | `celery-task-reliability-review` | `domain-specific` | 28763 | [中文/English](docs/skills/celery-task-reliability-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
@@ -211,7 +217,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
 
-Latest star snapshot time: `2026-08-20T17:33:45+08:00`.
+Latest star snapshot time: `2026-08-22T17:33:57+08:00`.
 
 ## 安装 / Install
 

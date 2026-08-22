@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-20T17:33:45+08:00",
+  "generated_at": "2026-08-22T17:33:57+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6491,6 +6491,120 @@
         "langfuse-evaluation-workflow",
         "langfuse-ai-observability"
       ]
+    },
+    {
+      "slug": "commitlint-commit-message-validation",
+      "name": "commitlint-commit-message-validation",
+      "category": "software-engineering-development",
+      "tags": ["commitlint", "git", "commit-message", "conventional-commits", "ci"],
+      "source_url": "https://github.com/conventional-changelog/commitlint",
+      "evidence_url": "https://api.github.com/repos/conventional-changelog/commitlint",
+      "stars": 18699,
+      "stars_checked_at": "2026-08-22T17:33:57+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/commitlint-commit-message-validation",
+        "claude-code": "~/.claude/skills/commitlint-commit-message-validation"
+      },
+      "skill_path": "skills/software-engineering-development/commitlint-commit-message-validation",
+      "usage_doc": "docs/skills/commitlint-commit-message-validation.md",
+      "status": "official",
+      "aliases": ["commitlint-review", "commit-message-linting"]
+    },
+    {
+      "slug": "nix-reproducible-development",
+      "name": "nix-reproducible-development",
+      "category": "devops-cloud-sre",
+      "tags": ["nix", "flakes", "reproducibility", "dev-shell", "infrastructure"],
+      "source_url": "https://github.com/NixOS/nix",
+      "evidence_url": "https://api.github.com/repos/NixOS/nix",
+      "stars": 17550,
+      "stars_checked_at": "2026-08-22T17:33:57+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nix-reproducible-development",
+        "claude-code": "~/.claude/skills/nix-reproducible-development"
+      },
+      "skill_path": "skills/devops-cloud-sre/nix-reproducible-development",
+      "usage_doc": "docs/skills/nix-reproducible-development.md",
+      "status": "official",
+      "aliases": ["nix-flake-workflow", "nix-dev-environment"]
+    },
+    {
+      "slug": "litellm-llm-gateway-operations",
+      "name": "litellm-llm-gateway-operations",
+      "category": "data-ai-ml",
+      "tags": ["litellm", "llm-gateway", "model-routing", "observability", "guardrails"],
+      "source_url": "https://github.com/BerriAI/litellm",
+      "evidence_url": "https://api.github.com/repos/BerriAI/litellm",
+      "stars": 56982,
+      "stars_checked_at": "2026-08-22T17:33:57+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/litellm-llm-gateway-operations",
+        "claude-code": "~/.claude/skills/litellm-llm-gateway-operations"
+      },
+      "skill_path": "skills/data-ai-ml/litellm-llm-gateway-operations",
+      "usage_doc": "docs/skills/litellm-llm-gateway-operations.md",
+      "status": "official",
+      "aliases": ["litellm-proxy-operations", "llm-gateway-routing"]
+    },
+    {
+      "slug": "nextra-documentation-site",
+      "name": "nextra-documentation-site",
+      "category": "docs-knowledge",
+      "tags": ["nextra", "nextjs", "mdx", "documentation", "search"],
+      "source_url": "https://github.com/shuding/nextra",
+      "evidence_url": "https://api.github.com/repos/shuding/nextra",
+      "stars": 13905,
+      "stars_checked_at": "2026-08-22T17:33:57+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nextra-documentation-site",
+        "claude-code": "~/.claude/skills/nextra-documentation-site"
+      },
+      "skill_path": "skills/docs-knowledge/nextra-documentation-site",
+      "usage_doc": "docs/skills/nextra-documentation-site.md",
+      "status": "official",
+      "aliases": ["nextra-docs", "nextjs-mdx-documentation"]
+    },
+    {
+      "slug": "ant-design-component-system",
+      "name": "ant-design-component-system",
+      "category": "product-design",
+      "tags": ["ant-design", "react", "design-system", "components", "accessibility"],
+      "source_url": "https://github.com/ant-design/ant-design",
+      "evidence_url": "https://api.github.com/repos/ant-design/ant-design",
+      "stars": 99141,
+      "stars_checked_at": "2026-08-22T17:33:57+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ant-design-component-system",
+        "claude-code": "~/.claude/skills/ant-design-component-system"
+      },
+      "skill_path": "skills/product-design/ant-design-component-system",
+      "usage_doc": "docs/skills/ant-design-component-system.md",
+      "status": "official",
+      "aliases": ["antd-component-workflow", "ant-design-ui-review"]
+    },
+    {
+      "slug": "taskfile-build-automation",
+      "name": "taskfile-build-automation",
+      "category": "productivity-automation",
+      "tags": ["task", "taskfile", "build", "automation", "ci"],
+      "source_url": "https://github.com/go-task/task",
+      "evidence_url": "https://api.github.com/repos/go-task/task",
+      "stars": 16018,
+      "stars_checked_at": "2026-08-22T17:33:57+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/taskfile-build-automation",
+        "claude-code": "~/.claude/skills/taskfile-build-automation"
+      },
+      "skill_path": "skills/productivity-automation/taskfile-build-automation",
+      "usage_doc": "docs/skills/taskfile-build-automation.md",
+      "status": "official",
+      "aliases": ["taskfile-workflow", "go-task-automation"]
     }
   ]
 }

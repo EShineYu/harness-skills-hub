@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-22T17:33:57+08:00",
+  "generated_at": "2026-08-23T17:36:25+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6605,6 +6605,82 @@
       "usage_doc": "docs/skills/taskfile-build-automation.md",
       "status": "official",
       "aliases": ["taskfile-workflow", "go-task-automation"]
+    },
+    {
+      "slug": "golangci-lint-quality-review",
+      "name": "golangci-lint-quality-review",
+      "category": "software-engineering-development",
+      "tags": ["go", "golangci-lint", "lint", "static-analysis", "ci"],
+      "source_url": "https://github.com/golangci/golangci-lint",
+      "evidence_url": "https://api.github.com/repos/golangci/golangci-lint",
+      "stars": 19300,
+      "stars_checked_at": "2026-08-23T17:36:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/golangci-lint-quality-review",
+        "claude-code": "~/.claude/skills/golangci-lint-quality-review"
+      },
+      "skill_path": "skills/software-engineering-development/golangci-lint-quality-review",
+      "usage_doc": "docs/skills/golangci-lint-quality-review.md",
+      "status": "official",
+      "aliases": ["golangci-lint-review", "go-linter-configuration"]
+    },
+    {
+      "slug": "mise-development-environment-management",
+      "name": "mise-development-environment-management",
+      "category": "productivity-automation",
+      "tags": ["mise", "tool-versions", "environment", "tasks", "automation"],
+      "source_url": "https://github.com/jdx/mise",
+      "evidence_url": "https://api.github.com/repos/jdx/mise",
+      "stars": 32851,
+      "stars_checked_at": "2026-08-23T17:36:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mise-development-environment-management",
+        "claude-code": "~/.claude/skills/mise-development-environment-management"
+      },
+      "skill_path": "skills/productivity-automation/mise-development-environment-management",
+      "usage_doc": "docs/skills/mise-development-environment-management.md",
+      "status": "official",
+      "aliases": ["mise-tool-version-management", "mise-dev-environment"]
+    },
+    {
+      "slug": "qdrant-vector-search-review",
+      "name": "qdrant-vector-search-review",
+      "category": "data-ai-ml",
+      "tags": ["qdrant", "vector-database", "vector-search", "embeddings", "rag"],
+      "source_url": "https://github.com/qdrant/qdrant",
+      "evidence_url": "https://api.github.com/repos/qdrant/qdrant",
+      "stars": 34135,
+      "stars_checked_at": "2026-08-23T17:36:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/qdrant-vector-search-review",
+        "claude-code": "~/.claude/skills/qdrant-vector-search-review"
+      },
+      "skill_path": "skills/data-ai-ml/qdrant-vector-search-review",
+      "usage_doc": "docs/skills/qdrant-vector-search-review.md",
+      "status": "official",
+      "aliases": ["qdrant-vector-database", "qdrant-collection-review"]
+    },
+    {
+      "slug": "agentic-code-review-workflow",
+      "name": "agentic-code-review-workflow",
+      "category": "software-engineering-development",
+      "tags": ["code-review", "agentic-workflow", "git-diff", "static-rules", "quality"],
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "evidence_url": "https://api.github.com/repos/alibaba/open-code-review",
+      "stars": 21178,
+      "stars_checked_at": "2026-08-23T17:36:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/agentic-code-review-workflow",
+        "claude-code": "~/.claude/skills/agentic-code-review-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/agentic-code-review-workflow",
+      "usage_doc": "docs/skills/agentic-code-review-workflow.md",
+      "status": "official",
+      "aliases": ["open-code-review", "ai-code-review-workflow"]
     }
   ]
 }

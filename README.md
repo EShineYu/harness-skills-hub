@@ -60,6 +60,8 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `zod-schema-validation` | `software-engineering-development` | 43249 | [中文/English](docs/skills/zod-schema-validation.md) |
 | `langchain-agent-orchestration` | `software-engineering-development` | 144251 | [中文/English](docs/skills/langchain-agent-orchestration.md) |
 | `commitlint-commit-message-validation` | `software-engineering-development` | 18699 | [中文/English](docs/skills/commitlint-commit-message-validation.md) |
+| `golangci-lint-quality-review` | `software-engineering-development` | 19300 | [中文/English](docs/skills/golangci-lint-quality-review.md) |
+| `agentic-code-review-workflow` | `software-engineering-development` | 21178 | [中文/English](docs/skills/agentic-code-review-workflow.md) |
 | `appium-mobile-test-automation` | `testing-qa` | 21845 | [中文/English](docs/skills/appium-mobile-test-automation.md) |
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
@@ -133,6 +135,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `transformers-model-integration` | `data-ai-ml` | 162589 | [中文/English](docs/skills/transformers-model-integration.md) |
 | `ollama-local-inference` | `data-ai-ml` | 178544 | [中文/English](docs/skills/ollama-local-inference.md) |
 | `litellm-llm-gateway-operations` | `data-ai-ml` | 56982 | [中文/English](docs/skills/litellm-llm-gateway-operations.md) |
+| `qdrant-vector-search-review` | `data-ai-ml` | 34135 | [中文/English](docs/skills/qdrant-vector-search-review.md) |
 | `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
 | `keycloak-identity-access-management` | `security` | 36177 | [中文/English](docs/skills/keycloak-identity-access-management.md) |
@@ -188,6 +191,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `uv-python-environment-management` | `productivity-automation` | 88190 | [中文/English](docs/skills/uv-python-environment-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `taskfile-build-automation` | `productivity-automation` | 16018 | [中文/English](docs/skills/taskfile-build-automation.md) |
+| `mise-development-environment-management` | `productivity-automation` | 32851 | [中文/English](docs/skills/mise-development-environment-management.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 | `celery-task-reliability-review` | `domain-specific` | 28763 | [中文/English](docs/skills/celery-task-reliability-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
@@ -217,7 +221,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
 
-Latest star snapshot time: `2026-08-22T17:33:57+08:00`.
+Latest star snapshot time: `2026-08-23T17:36:25+08:00`.
 
 ## 安装 / Install
 
@@ -239,4 +243,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md) and [2026-08-16 candidate observation](candidates/2026-08-16.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), and [2026-08-23 candidate observation](candidates/2026-08-23.md).

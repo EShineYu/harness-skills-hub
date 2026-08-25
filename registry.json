@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-23T17:36:25+08:00",
+  "generated_at": "2026-08-25T17:34:34+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6681,6 +6681,120 @@
       "usage_doc": "docs/skills/agentic-code-review-workflow.md",
       "status": "official",
       "aliases": ["open-code-review", "ai-code-review-workflow"]
+    },
+    {
+      "slug": "react-router-framework-routing",
+      "name": "react-router-framework-routing",
+      "category": "software-engineering-development",
+      "tags": ["react-router", "routing", "loaders", "actions", "navigation"],
+      "source_url": "https://github.com/remix-run/react-router",
+      "evidence_url": "https://api.github.com/repos/remix-run/react-router",
+      "stars": 56571,
+      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/react-router-framework-routing",
+        "claude-code": "~/.claude/skills/react-router-framework-routing"
+      },
+      "skill_path": "skills/software-engineering-development/react-router-framework-routing",
+      "usage_doc": "docs/skills/react-router-framework-routing.md",
+      "status": "official",
+      "aliases": ["react-router-routing", "remix-router-workflow"]
+    },
+    {
+      "slug": "bruno-api-collection-testing",
+      "name": "bruno-api-collection-testing",
+      "category": "testing-qa",
+      "tags": ["bruno", "api-testing", "collections", "assertions", "regression"],
+      "source_url": "https://github.com/usebruno/bruno",
+      "evidence_url": "https://api.github.com/repos/usebruno/bruno",
+      "stars": 46533,
+      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/bruno-api-collection-testing",
+        "claude-code": "~/.claude/skills/bruno-api-collection-testing"
+      },
+      "skill_path": "skills/testing-qa/bruno-api-collection-testing",
+      "usage_doc": "docs/skills/bruno-api-collection-testing.md",
+      "status": "official",
+      "aliases": ["bruno-api-testing", "bruno-collection-review"]
+    },
+    {
+      "slug": "nuclei-security-template-scanning",
+      "name": "nuclei-security-template-scanning",
+      "category": "security",
+      "tags": ["nuclei", "vulnerability-scanning", "security-templates", "authorized-scanning"],
+      "source_url": "https://github.com/projectdiscovery/nuclei",
+      "evidence_url": "https://api.github.com/repos/projectdiscovery/nuclei",
+      "stars": 30778,
+      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nuclei-security-template-scanning",
+        "claude-code": "~/.claude/skills/nuclei-security-template-scanning"
+      },
+      "skill_path": "skills/security/nuclei-security-template-scanning",
+      "usage_doc": "docs/skills/nuclei-security-template-scanning.md",
+      "status": "official",
+      "aliases": ["nuclei-vulnerability-scan", "nuclei-template-review"]
+    },
+    {
+      "slug": "dspy-prompt-optimization",
+      "name": "dspy-prompt-optimization",
+      "category": "data-ai-ml",
+      "tags": ["dspy", "llm-programming", "prompt-optimization", "evaluation", "metrics"],
+      "source_url": "https://github.com/stanfordnlp/dspy",
+      "evidence_url": "https://api.github.com/repos/stanfordnlp/dspy",
+      "stars": 37581,
+      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dspy-prompt-optimization",
+        "claude-code": "~/.claude/skills/dspy-prompt-optimization"
+      },
+      "skill_path": "skills/data-ai-ml/dspy-prompt-optimization",
+      "usage_doc": "docs/skills/dspy-prompt-optimization.md",
+      "status": "official",
+      "aliases": ["dspy-program-optimization", "dspy-evaluation-workflow"]
+    },
+    {
+      "slug": "husky-git-hooks-management",
+      "name": "husky-git-hooks-management",
+      "category": "productivity-automation",
+      "tags": ["husky", "git-hooks", "pre-commit", "quality-gates", "ci"],
+      "source_url": "https://github.com/typicode/husky",
+      "evidence_url": "https://api.github.com/repos/typicode/husky",
+      "stars": 35283,
+      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/husky-git-hooks-management",
+        "claude-code": "~/.claude/skills/husky-git-hooks-management"
+      },
+      "skill_path": "skills/productivity-automation/husky-git-hooks-management",
+      "usage_doc": "docs/skills/husky-git-hooks-management.md",
+      "status": "official",
+      "aliases": ["husky-hook-workflow", "git-hook-management"]
+    },
+    {
+      "slug": "hono-web-api-development",
+      "name": "hono-web-api-development",
+      "category": "domain-specific",
+      "tags": ["hono", "web-api", "middleware", "edge-runtime", "validation"],
+      "source_url": "https://github.com/honojs/hono",
+      "evidence_url": "https://api.github.com/repos/honojs/hono",
+      "stars": 31952,
+      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/hono-web-api-development",
+        "claude-code": "~/.claude/skills/hono-web-api-development"
+      },
+      "skill_path": "skills/domain-specific/hono-web-api-development",
+      "usage_doc": "docs/skills/hono-web-api-development.md",
+      "status": "official",
+      "aliases": ["hono-api-development", "hono-service-review"]
     }
   ]
 }

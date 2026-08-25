@@ -220,8 +220,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
+| `react-router-framework-routing` | `software-engineering-development` | 56571 | [中文/English](docs/skills/react-router-framework-routing.md) |
+| `bruno-api-collection-testing` | `testing-qa` | 46533 | [中文/English](docs/skills/bruno-api-collection-testing.md) |
+| `nuclei-security-template-scanning` | `security` | 30778 | [中文/English](docs/skills/nuclei-security-template-scanning.md) |
+| `dspy-prompt-optimization` | `data-ai-ml` | 37581 | [中文/English](docs/skills/dspy-prompt-optimization.md) |
+| `husky-git-hooks-management` | `productivity-automation` | 35283 | [中文/English](docs/skills/husky-git-hooks-management.md) |
+| `hono-web-api-development` | `domain-specific` | 31952 | [中文/English](docs/skills/hono-web-api-development.md) |
 
-Latest star snapshot time: `2026-08-23T17:36:25+08:00`.
+Latest star snapshot time: `2026-08-25T17:34:34+08:00`.
 
 ## 安装 / Install
 

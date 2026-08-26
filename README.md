@@ -226,8 +226,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `dspy-prompt-optimization` | `data-ai-ml` | 37581 | [中文/English](docs/skills/dspy-prompt-optimization.md) |
 | `husky-git-hooks-management` | `productivity-automation` | 35283 | [中文/English](docs/skills/husky-git-hooks-management.md) |
 | `hono-web-api-development` | `domain-specific` | 31952 | [中文/English](docs/skills/hono-web-api-development.md) |
+| `netdata-observability-investigation` | `devops-cloud-sre` | 80303 | [中文/English](docs/skills/netdata-observability-investigation.md) |
+| `mitmproxy-http-debugging` | `security` | 44815 | [中文/English](docs/skills/mitmproxy-http-debugging.md) |
+| `puppeteer-browser-automation` | `testing-qa` | 95500 | [中文/English](docs/skills/puppeteer-browser-automation.md) |
+| `prefect-data-pipeline-orchestration` | `data-ai-ml` | 23688 | [中文/English](docs/skills/prefect-data-pipeline-orchestration.md) |
+| `cilium-ebpf-network-security` | `devops-cloud-sre` | 25011 | [中文/English](docs/skills/cilium-ebpf-network-security.md) |
+| `effect-typescript-application-development` | `software-engineering-development` | 15500 | [中文/English](docs/skills/effect-typescript-application-development.md) |
 
-Latest star snapshot time: `2026-08-25T17:34:34+08:00`.
+Latest star snapshot time: `2026-08-26T17:33:41+08:00`.
 
 ## 安装 / Install
 

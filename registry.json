@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-25T17:34:34+08:00",
+  "generated_at": "2026-08-26T17:33:41+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6795,6 +6795,120 @@
       "usage_doc": "docs/skills/hono-web-api-development.md",
       "status": "official",
       "aliases": ["hono-api-development", "hono-service-review"]
+    },
+    {
+      "slug": "netdata-observability-investigation",
+      "name": "netdata-observability-investigation",
+      "category": "devops-cloud-sre",
+      "tags": ["netdata", "observability", "metrics", "health-alarms", "incident-response"],
+      "source_url": "https://github.com/netdata/netdata",
+      "evidence_url": "https://api.github.com/repos/netdata/netdata",
+      "stars": 80303,
+      "stars_checked_at": "2026-08-26T17:33:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/netdata-observability-investigation",
+        "claude-code": "~/.claude/skills/netdata-observability-investigation"
+      },
+      "skill_path": "skills/devops-cloud-sre/netdata-observability-investigation",
+      "usage_doc": "docs/skills/netdata-observability-investigation.md",
+      "status": "official",
+      "aliases": ["netdata-monitoring", "netdata-incident-investigation"]
+    },
+    {
+      "slug": "mitmproxy-http-debugging",
+      "name": "mitmproxy-http-debugging",
+      "category": "security",
+      "tags": ["mitmproxy", "http", "https", "traffic-debugging", "authorized-testing"],
+      "source_url": "https://github.com/mitmproxy/mitmproxy",
+      "evidence_url": "https://api.github.com/repos/mitmproxy/mitmproxy",
+      "stars": 44815,
+      "stars_checked_at": "2026-08-26T17:33:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mitmproxy-http-debugging",
+        "claude-code": "~/.claude/skills/mitmproxy-http-debugging"
+      },
+      "skill_path": "skills/security/mitmproxy-http-debugging",
+      "usage_doc": "docs/skills/mitmproxy-http-debugging.md",
+      "status": "official",
+      "aliases": ["mitmproxy-traffic-debugging", "http-interception-debugging"]
+    },
+    {
+      "slug": "puppeteer-browser-automation",
+      "name": "puppeteer-browser-automation",
+      "category": "testing-qa",
+      "tags": ["puppeteer", "browser-automation", "e2e", "chromium", "screenshots"],
+      "source_url": "https://github.com/puppeteer/puppeteer",
+      "evidence_url": "https://api.github.com/repos/puppeteer/puppeteer",
+      "stars": 95500,
+      "stars_checked_at": "2026-08-26T17:33:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/puppeteer-browser-automation",
+        "claude-code": "~/.claude/skills/puppeteer-browser-automation"
+      },
+      "skill_path": "skills/testing-qa/puppeteer-browser-automation",
+      "usage_doc": "docs/skills/puppeteer-browser-automation.md",
+      "status": "official",
+      "aliases": ["puppeteer-e2e-testing", "chromium-browser-automation"]
+    },
+    {
+      "slug": "prefect-data-pipeline-orchestration",
+      "name": "prefect-data-pipeline-orchestration",
+      "category": "data-ai-ml",
+      "tags": ["prefect", "data-pipelines", "workflow-orchestration", "retries", "deployments"],
+      "source_url": "https://github.com/PrefectHQ/prefect",
+      "evidence_url": "https://api.github.com/repos/PrefectHQ/prefect",
+      "stars": 23688,
+      "stars_checked_at": "2026-08-26T17:33:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prefect-data-pipeline-orchestration",
+        "claude-code": "~/.claude/skills/prefect-data-pipeline-orchestration"
+      },
+      "skill_path": "skills/data-ai-ml/prefect-data-pipeline-orchestration",
+      "usage_doc": "docs/skills/prefect-data-pipeline-orchestration.md",
+      "status": "official",
+      "aliases": ["prefect-flow-orchestration", "prefect-pipeline-operations"]
+    },
+    {
+      "slug": "cilium-ebpf-network-security",
+      "name": "cilium-ebpf-network-security",
+      "category": "devops-cloud-sre",
+      "tags": ["cilium", "ebpf", "kubernetes-networking", "network-policy", "hubble"],
+      "source_url": "https://github.com/cilium/cilium",
+      "evidence_url": "https://api.github.com/repos/cilium/cilium",
+      "stars": 25011,
+      "stars_checked_at": "2026-08-26T17:33:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/cilium-ebpf-network-security",
+        "claude-code": "~/.claude/skills/cilium-ebpf-network-security"
+      },
+      "skill_path": "skills/devops-cloud-sre/cilium-ebpf-network-security",
+      "usage_doc": "docs/skills/cilium-ebpf-network-security.md",
+      "status": "official",
+      "aliases": ["cilium-network-policy", "cilium-hubble-investigation"]
+    },
+    {
+      "slug": "effect-typescript-application-development",
+      "name": "effect-typescript-application-development",
+      "category": "software-engineering-development",
+      "tags": ["effect-ts", "typescript", "typed-errors", "layers", "concurrency"],
+      "source_url": "https://github.com/Effect-TS/effect",
+      "evidence_url": "https://api.github.com/repos/Effect-TS/effect",
+      "stars": 15500,
+      "stars_checked_at": "2026-08-26T17:33:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/effect-typescript-application-development",
+        "claude-code": "~/.claude/skills/effect-typescript-application-development"
+      },
+      "skill_path": "skills/software-engineering-development/effect-typescript-application-development",
+      "usage_doc": "docs/skills/effect-typescript-application-development.md",
+      "status": "official",
+      "aliases": ["effect-ts-application-development", "effect-typescript-workflow"]
     }
   ]
 }

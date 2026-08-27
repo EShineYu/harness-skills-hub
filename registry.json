@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-26T17:33:41+08:00",
+  "generated_at": "2026-08-27T17:42:06+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -6909,6 +6909,139 @@
       "usage_doc": "docs/skills/effect-typescript-application-development.md",
       "status": "official",
       "aliases": ["effect-ts-application-development", "effect-typescript-workflow"]
+    },
+    {
+      "slug": "spec-driven-development",
+      "name": "spec-driven-development",
+      "category": "software-engineering-development",
+      "tags": ["spec-kit", "requirements", "specification", "planning", "acceptance-criteria"],
+      "source_url": "https://github.com/github/spec-kit",
+      "evidence_url": "https://api.github.com/repos/github/spec-kit",
+      "stars": 131780,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/spec-driven-development",
+        "claude-code": "~/.claude/skills/spec-driven-development"
+      },
+      "skill_path": "skills/software-engineering-development/spec-driven-development",
+      "usage_doc": "docs/skills/spec-driven-development.md",
+      "status": "official",
+      "aliases": ["spec-kit-workflow", "requirements-to-tasks"]
+    },
+    {
+      "slug": "nodejs-best-practices-review",
+      "name": "nodejs-best-practices-review",
+      "category": "software-engineering-development",
+      "tags": ["nodejs", "javascript", "service-review", "reliability", "performance", "security"],
+      "source_url": "https://github.com/goldbergyoni/nodebestpractices",
+      "evidence_url": "https://api.github.com/repos/goldbergyoni/nodebestpractices",
+      "stars": 105601,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nodejs-best-practices-review",
+        "claude-code": "~/.claude/skills/nodejs-best-practices-review"
+      },
+      "skill_path": "skills/software-engineering-development/nodejs-best-practices-review",
+      "usage_doc": "docs/skills/nodejs-best-practices-review.md",
+      "status": "official",
+      "aliases": ["node-best-practices", "nodejs-service-review"]
+    },
+    {
+      "slug": "testify-go-testing",
+      "name": "testify-go-testing",
+      "category": "testing-qa",
+      "tags": ["go", "golang", "testify", "assertions", "mocks", "test-suites"],
+      "source_url": "https://github.com/stretchr/testify",
+      "evidence_url": "https://api.github.com/repos/stretchr/testify",
+      "stars": 26184,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/testify-go-testing",
+        "claude-code": "~/.claude/skills/testify-go-testing"
+      },
+      "skill_path": "skills/testing-qa/testify-go-testing",
+      "usage_doc": "docs/skills/testify-go-testing.md",
+      "status": "official",
+      "aliases": ["go-testify", "go-assertions-and-mocks"]
+    },
+    {
+      "slug": "promptfoo-llm-evaluation-testing",
+      "name": "promptfoo-llm-evaluation-testing",
+      "category": "testing-qa",
+      "tags": ["promptfoo", "llm-evaluation", "rag", "red-team", "regression", "safety"],
+      "source_url": "https://github.com/promptfoo/promptfoo",
+      "evidence_url": "https://api.github.com/repos/promptfoo/promptfoo",
+      "stars": 24611,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/promptfoo-llm-evaluation-testing",
+        "claude-code": "~/.claude/skills/promptfoo-llm-evaluation-testing"
+      },
+      "skill_path": "skills/testing-qa/promptfoo-llm-evaluation-testing",
+      "usage_doc": "docs/skills/promptfoo-llm-evaluation-testing.md",
+      "status": "official",
+      "aliases": ["promptfoo-evals", "llm-prompt-regression-testing"]
+    },
+    {
+      "slug": "vector-observability-pipeline",
+      "name": "vector-observability-pipeline",
+      "category": "devops-cloud-sre",
+      "tags": ["vector", "observability", "logs", "metrics", "traces", "backpressure", "sinks"],
+      "source_url": "https://github.com/vectordotdev/vector",
+      "evidence_url": "https://api.github.com/repos/vectordotdev/vector",
+      "stars": 22463,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vector-observability-pipeline",
+        "claude-code": "~/.claude/skills/vector-observability-pipeline"
+      },
+      "skill_path": "skills/devops-cloud-sre/vector-observability-pipeline",
+      "usage_doc": "docs/skills/vector-observability-pipeline.md",
+      "status": "official",
+      "aliases": ["vector-log-pipeline", "vector-telemetry-pipeline"]
+    },
+    {
+      "slug": "firecrawl-web-data-extraction",
+      "name": "firecrawl-web-data-extraction",
+      "category": "data-ai-ml",
+      "tags": ["firecrawl", "web-crawling", "web-search", "data-extraction", "provenance", "rag"],
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "evidence_url": "https://api.github.com/repos/firecrawl/firecrawl",
+      "stars": 173000,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/firecrawl-web-data-extraction",
+        "claude-code": "~/.claude/skills/firecrawl-web-data-extraction"
+      },
+      "skill_path": "skills/data-ai-ml/firecrawl-web-data-extraction",
+      "usage_doc": "docs/skills/firecrawl-web-data-extraction.md",
+      "status": "official",
+      "aliases": ["firecrawl-research", "web-content-extraction"]
+    },
+    {
+      "slug": "rtk-token-efficient-cli",
+      "name": "rtk-token-efficient-cli",
+      "category": "productivity-automation",
+      "tags": ["rtk", "cli", "token-efficiency", "context-management", "developer-tools"],
+      "source_url": "https://github.com/rtk-ai/rtk",
+      "evidence_url": "https://api.github.com/repos/rtk-ai/rtk",
+      "stars": 77568,
+      "stars_checked_at": "2026-08-27T17:42:06+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/rtk-token-efficient-cli",
+        "claude-code": "~/.claude/skills/rtk-token-efficient-cli"
+      },
+      "skill_path": "skills/productivity-automation/rtk-token-efficient-cli",
+      "usage_doc": "docs/skills/rtk-token-efficient-cli.md",
+      "status": "official",
+      "aliases": ["token-efficient-cli", "rtk-cli-output-filtering"]
     }
   ]
 }

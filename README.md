@@ -232,8 +232,15 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `prefect-data-pipeline-orchestration` | `data-ai-ml` | 23688 | [中文/English](docs/skills/prefect-data-pipeline-orchestration.md) |
 | `cilium-ebpf-network-security` | `devops-cloud-sre` | 25011 | [中文/English](docs/skills/cilium-ebpf-network-security.md) |
 | `effect-typescript-application-development` | `software-engineering-development` | 15500 | [中文/English](docs/skills/effect-typescript-application-development.md) |
+| `spec-driven-development` | `software-engineering-development` | 131780 | [中文/English](docs/skills/spec-driven-development.md) |
+| `nodejs-best-practices-review` | `software-engineering-development` | 105601 | [中文/English](docs/skills/nodejs-best-practices-review.md) |
+| `testify-go-testing` | `testing-qa` | 26184 | [中文/English](docs/skills/testify-go-testing.md) |
+| `promptfoo-llm-evaluation-testing` | `testing-qa` | 24611 | [中文/English](docs/skills/promptfoo-llm-evaluation-testing.md) |
+| `vector-observability-pipeline` | `devops-cloud-sre` | 22463 | [中文/English](docs/skills/vector-observability-pipeline.md) |
+| `firecrawl-web-data-extraction` | `data-ai-ml` | 173000 | [中文/English](docs/skills/firecrawl-web-data-extraction.md) |
+| `rtk-token-efficient-cli` | `productivity-automation` | 77568 | [中文/English](docs/skills/rtk-token-efficient-cli.md) |
 
-Latest star snapshot time: `2026-08-26T17:33:41+08:00`.
+Latest star snapshot time: `2026-08-27T17:42:06+08:00`.
 
 ## 安装 / Install
 

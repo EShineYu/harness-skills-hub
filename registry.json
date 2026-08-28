@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-27T17:42:06+08:00",
+  "generated_at": "2026-08-28T17:38:48+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7042,6 +7042,120 @@
       "usage_doc": "docs/skills/rtk-token-efficient-cli.md",
       "status": "official",
       "aliases": ["token-efficient-cli", "rtk-cli-output-filtering"]
+    },
+    {
+      "slug": "prettier-code-formatting",
+      "name": "prettier-code-formatting",
+      "category": "software-engineering-development",
+      "tags": ["prettier", "formatting", "javascript", "typescript", "markdown", "ci"],
+      "source_url": "https://github.com/prettier/prettier",
+      "evidence_url": "https://api.github.com/repos/prettier/prettier",
+      "stars": 52216,
+      "stars_checked_at": "2026-08-28T17:38:48+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prettier-code-formatting",
+        "claude-code": "~/.claude/skills/prettier-code-formatting"
+      },
+      "skill_path": "skills/software-engineering-development/prettier-code-formatting",
+      "usage_doc": "docs/skills/prettier-code-formatting.md",
+      "status": "official",
+      "aliases": ["prettier-formatting", "prettier-config-review"]
+    },
+    {
+      "slug": "dagger-ci-automation",
+      "name": "dagger-ci-automation",
+      "category": "devops-cloud-sre",
+      "tags": ["dagger", "ci", "containers", "pipelines", "caching", "secrets"],
+      "source_url": "https://github.com/dagger/dagger",
+      "evidence_url": "https://api.github.com/repos/dagger/dagger",
+      "stars": 16209,
+      "stars_checked_at": "2026-08-28T17:38:48+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dagger-ci-automation",
+        "claude-code": "~/.claude/skills/dagger-ci-automation"
+      },
+      "skill_path": "skills/devops-cloud-sre/dagger-ci-automation",
+      "usage_doc": "docs/skills/dagger-ci-automation.md",
+      "status": "official",
+      "aliases": ["dagger-pipeline-automation", "dagger-build-test-ship"]
+    },
+    {
+      "slug": "k3s-lightweight-kubernetes-operations",
+      "name": "k3s-lightweight-kubernetes-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["k3s", "kubernetes", "cluster-operations", "edge", "ingress", "datastore"],
+      "source_url": "https://github.com/k3s-io/k3s",
+      "evidence_url": "https://api.github.com/repos/k3s-io/k3s",
+      "stars": 33839,
+      "stars_checked_at": "2026-08-28T17:38:48+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/k3s-lightweight-kubernetes-operations",
+        "claude-code": "~/.claude/skills/k3s-lightweight-kubernetes-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/k3s-lightweight-kubernetes-operations",
+      "usage_doc": "docs/skills/k3s-lightweight-kubernetes-operations.md",
+      "status": "official",
+      "aliases": ["k3s-cluster-operations", "lightweight-kubernetes-ops"]
+    },
+    {
+      "slug": "crossplane-cloud-control-plane",
+      "name": "crossplane-cloud-control-plane",
+      "category": "devops-cloud-sre",
+      "tags": ["crossplane", "kubernetes", "platform-engineering", "compositions", "providers", "cloud-control-plane"],
+      "source_url": "https://github.com/crossplane/crossplane",
+      "evidence_url": "https://api.github.com/repos/crossplane/crossplane",
+      "stars": 11984,
+      "stars_checked_at": "2026-08-28T17:38:48+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/crossplane-cloud-control-plane",
+        "claude-code": "~/.claude/skills/crossplane-cloud-control-plane"
+      },
+      "skill_path": "skills/devops-cloud-sre/crossplane-cloud-control-plane",
+      "usage_doc": "docs/skills/crossplane-cloud-control-plane.md",
+      "status": "official",
+      "aliases": ["crossplane-platform-api", "crossplane-composition-review"]
+    },
+    {
+      "slug": "teleport-infrastructure-access",
+      "name": "teleport-infrastructure-access",
+      "category": "security",
+      "tags": ["teleport", "zero-trust", "ssh", "kubernetes", "identity", "audit"],
+      "source_url": "https://github.com/gravitational/teleport",
+      "evidence_url": "https://api.github.com/repos/gravitational/teleport",
+      "stars": 20856,
+      "stars_checked_at": "2026-08-28T17:38:48+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/teleport-infrastructure-access",
+        "claude-code": "~/.claude/skills/teleport-infrastructure-access"
+      },
+      "skill_path": "skills/security/teleport-infrastructure-access",
+      "usage_doc": "docs/skills/teleport-infrastructure-access.md",
+      "status": "official",
+      "aliases": ["teleport-zero-trust-access", "teleport-access-review"]
+    },
+    {
+      "slug": "apache-superset-data-exploration",
+      "name": "apache-superset-data-exploration",
+      "category": "data-ai-ml",
+      "tags": ["superset", "data-visualization", "sql", "dashboards", "semantic-layer", "analytics"],
+      "source_url": "https://github.com/apache/superset",
+      "evidence_url": "https://api.github.com/repos/apache/superset",
+      "stars": 74505,
+      "stars_checked_at": "2026-08-28T17:38:48+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/apache-superset-data-exploration",
+        "claude-code": "~/.claude/skills/apache-superset-data-exploration"
+      },
+      "skill_path": "skills/data-ai-ml/apache-superset-data-exploration",
+      "usage_doc": "docs/skills/apache-superset-data-exploration.md",
+      "status": "official",
+      "aliases": ["superset-dashboard-review", "superset-analytics-workflow"]
     }
   ]
 }

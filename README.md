@@ -239,8 +239,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `vector-observability-pipeline` | `devops-cloud-sre` | 22463 | [中文/English](docs/skills/vector-observability-pipeline.md) |
 | `firecrawl-web-data-extraction` | `data-ai-ml` | 173000 | [中文/English](docs/skills/firecrawl-web-data-extraction.md) |
 | `rtk-token-efficient-cli` | `productivity-automation` | 77568 | [中文/English](docs/skills/rtk-token-efficient-cli.md) |
+| `prettier-code-formatting` | `software-engineering-development` | 52216 | [中文/English](docs/skills/prettier-code-formatting.md) |
+| `dagger-ci-automation` | `devops-cloud-sre` | 16209 | [中文/English](docs/skills/dagger-ci-automation.md) |
+| `k3s-lightweight-kubernetes-operations` | `devops-cloud-sre` | 33839 | [中文/English](docs/skills/k3s-lightweight-kubernetes-operations.md) |
+| `crossplane-cloud-control-plane` | `devops-cloud-sre` | 11984 | [中文/English](docs/skills/crossplane-cloud-control-plane.md) |
+| `teleport-infrastructure-access` | `security` | 20856 | [中文/English](docs/skills/teleport-infrastructure-access.md) |
+| `apache-superset-data-exploration` | `data-ai-ml` | 74505 | [中文/English](docs/skills/apache-superset-data-exploration.md) |
 
-Latest star snapshot time: `2026-08-27T17:42:06+08:00`.
+Latest star snapshot time: `2026-08-28T17:38:48+08:00`.
 
 ## 安装 / Install
 
@@ -262,4 +268,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), and [2026-08-23 candidate observation](candidates/2026-08-23.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), and [2026-08-28 candidate observation](candidates/2026-08-28.md).

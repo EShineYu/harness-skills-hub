@@ -245,8 +245,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `crossplane-cloud-control-plane` | `devops-cloud-sre` | 11984 | [中文/English](docs/skills/crossplane-cloud-control-plane.md) |
 | `teleport-infrastructure-access` | `security` | 20856 | [中文/English](docs/skills/teleport-infrastructure-access.md) |
 | `apache-superset-data-exploration` | `data-ai-ml` | 74505 | [中文/English](docs/skills/apache-superset-data-exploration.md) |
+| `ast-grep-structural-refactor` | `software-engineering-development` | 15687 | [中文/English](docs/skills/ast-grep-structural-refactor.md) |
+| `fastmcp-server-development` | `software-engineering-development` | 27430 | [中文/English](docs/skills/fastmcp-server-development.md) |
+| `osv-dependency-vulnerability-triage` | `security` | 10939 | [中文/English](docs/skills/osv-dependency-vulnerability-triage.md) |
+| `just-task-automation` | `productivity-automation` | 35534 | [中文/English](docs/skills/just-task-automation.md) |
+| `mdbook-technical-documentation` | `docs-knowledge` | 22104 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
+| `react-flow-diagram-development` | `product-design` | 38191 | [中文/English](docs/skills/react-flow-diagram-development.md) |
 
-Latest star snapshot time: `2026-08-28T17:38:48+08:00`.
+Latest star snapshot time: `2026-08-29T17:34:38+08:00`.
 
 ## 安装 / Install
 

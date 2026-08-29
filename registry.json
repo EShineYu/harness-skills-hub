@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-28T17:38:48+08:00",
+  "generated_at": "2026-08-29T17:34:38+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7156,6 +7156,120 @@
       "usage_doc": "docs/skills/apache-superset-data-exploration.md",
       "status": "official",
       "aliases": ["superset-dashboard-review", "superset-analytics-workflow"]
+    },
+    {
+      "slug": "ast-grep-structural-refactor",
+      "name": "ast-grep-structural-refactor",
+      "category": "software-engineering-development",
+      "tags": ["ast-grep", "structural-search", "codemod", "refactoring", "static-analysis"],
+      "source_url": "https://github.com/ast-grep/ast-grep",
+      "evidence_url": "https://api.github.com/repos/ast-grep/ast-grep",
+      "stars": 15687,
+      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ast-grep-structural-refactor",
+        "claude-code": "~/.claude/skills/ast-grep-structural-refactor"
+      },
+      "skill_path": "skills/software-engineering-development/ast-grep-structural-refactor",
+      "usage_doc": "docs/skills/ast-grep-structural-refactor.md",
+      "status": "official",
+      "aliases": ["ast-grep-code-search", "ast-structural-rewrite"]
+    },
+    {
+      "slug": "fastmcp-server-development",
+      "name": "fastmcp-server-development",
+      "category": "software-engineering-development",
+      "tags": ["fastmcp", "mcp", "python", "agent-tools", "tool-contracts", "server-development"],
+      "source_url": "https://github.com/PrefectHQ/fastmcp",
+      "evidence_url": "https://api.github.com/repos/PrefectHQ/fastmcp",
+      "stars": 27430,
+      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/fastmcp-server-development",
+        "claude-code": "~/.claude/skills/fastmcp-server-development"
+      },
+      "skill_path": "skills/software-engineering-development/fastmcp-server-development",
+      "usage_doc": "docs/skills/fastmcp-server-development.md",
+      "status": "official",
+      "aliases": ["fastmcp-python-server", "python-mcp-server"]
+    },
+    {
+      "slug": "osv-dependency-vulnerability-triage",
+      "name": "osv-dependency-vulnerability-triage",
+      "category": "security",
+      "tags": ["osv-scanner", "dependencies", "vulnerability-management", "sbom", "lockfiles", "triage"],
+      "source_url": "https://github.com/google/osv-scanner",
+      "evidence_url": "https://api.github.com/repos/google/osv-scanner",
+      "stars": 10939,
+      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/osv-dependency-vulnerability-triage",
+        "claude-code": "~/.claude/skills/osv-dependency-vulnerability-triage"
+      },
+      "skill_path": "skills/security/osv-dependency-vulnerability-triage",
+      "usage_doc": "docs/skills/osv-dependency-vulnerability-triage.md",
+      "status": "official",
+      "aliases": ["osv-scanner", "dependency-advisory-triage"]
+    },
+    {
+      "slug": "just-task-automation",
+      "name": "just-task-automation",
+      "category": "productivity-automation",
+      "tags": ["just", "justfile", "task-runner", "developer-experience", "automation", "recipes"],
+      "source_url": "https://github.com/casey/just",
+      "evidence_url": "https://api.github.com/repos/casey/just",
+      "stars": 35534,
+      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/just-task-automation",
+        "claude-code": "~/.claude/skills/just-task-automation"
+      },
+      "skill_path": "skills/productivity-automation/just-task-automation",
+      "usage_doc": "docs/skills/just-task-automation.md",
+      "status": "official",
+      "aliases": ["justfile-automation", "just-recipes"]
+    },
+    {
+      "slug": "mdbook-technical-documentation",
+      "name": "mdbook-technical-documentation",
+      "category": "docs-knowledge",
+      "tags": ["mdbook", "documentation", "technical-writing", "rust", "publishing", "knowledge-base"],
+      "source_url": "https://github.com/rust-lang/mdBook",
+      "evidence_url": "https://api.github.com/repos/rust-lang/mdBook",
+      "stars": 22104,
+      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mdbook-technical-documentation",
+        "claude-code": "~/.claude/skills/mdbook-technical-documentation"
+      },
+      "skill_path": "skills/docs-knowledge/mdbook-technical-documentation",
+      "usage_doc": "docs/skills/mdbook-technical-documentation.md",
+      "status": "official",
+      "aliases": ["mdbook-docs", "rust-mdbook"]
+    },
+    {
+      "slug": "react-flow-diagram-development",
+      "name": "react-flow-diagram-development",
+      "category": "product-design",
+      "tags": ["react-flow", "xyflow", "react", "diagrams", "node-editor", "workflow-ui"],
+      "source_url": "https://github.com/xyflow/xyflow",
+      "evidence_url": "https://api.github.com/repos/xyflow/xyflow",
+      "stars": 38191,
+      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/react-flow-diagram-development",
+        "claude-code": "~/.claude/skills/react-flow-diagram-development"
+      },
+      "skill_path": "skills/product-design/react-flow-diagram-development",
+      "usage_doc": "docs/skills/react-flow-diagram-development.md",
+      "status": "official",
+      "aliases": ["reactflow-development", "xyflow-diagrams"]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-29T17:34:38+08:00",
+  "generated_at": "2026-08-30T17:35:38+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7270,6 +7270,158 @@
       "usage_doc": "docs/skills/react-flow-diagram-development.md",
       "status": "official",
       "aliases": ["reactflow-development", "xyflow-diagrams"]
+    },
+    {
+      "slug": "uptime-kuma-service-monitoring",
+      "name": "uptime-kuma-service-monitoring",
+      "category": "devops-cloud-sre",
+      "tags": ["uptime-kuma", "monitoring", "status-page", "incident-response", "alerting", "synthetic-monitoring"],
+      "source_url": "https://github.com/louislam/uptime-kuma",
+      "evidence_url": "https://api.github.com/repos/louislam/uptime-kuma",
+      "stars": 90763,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/uptime-kuma-service-monitoring",
+        "claude-code": "~/.claude/skills/uptime-kuma-service-monitoring"
+      },
+      "skill_path": "skills/devops-cloud-sre/uptime-kuma-service-monitoring",
+      "usage_doc": "docs/skills/uptime-kuma-service-monitoring.md",
+      "status": "official",
+      "aliases": ["uptime-monitoring", "uptime-kuma-alerting"]
+    },
+    {
+      "slug": "tldraw-infinite-canvas-development",
+      "name": "tldraw-infinite-canvas-development",
+      "category": "product-design",
+      "tags": ["tldraw", "react", "infinite-canvas", "whiteboard", "diagram", "collaboration"],
+      "source_url": "https://github.com/tldraw/tldraw",
+      "evidence_url": "https://api.github.com/repos/tldraw/tldraw",
+      "stars": 50035,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tldraw-infinite-canvas-development",
+        "claude-code": "~/.claude/skills/tldraw-infinite-canvas-development"
+      },
+      "skill_path": "skills/product-design/tldraw-infinite-canvas-development",
+      "usage_doc": "docs/skills/tldraw-infinite-canvas-development.md",
+      "status": "official",
+      "aliases": ["tldraw-development", "react-infinite-canvas"]
+    },
+    {
+      "slug": "tailscale-zero-trust-network-access",
+      "name": "tailscale-zero-trust-network-access",
+      "category": "security",
+      "tags": ["tailscale", "zero-trust", "network-access", "acl", "wireguard", "identity"],
+      "source_url": "https://github.com/tailscale/tailscale",
+      "evidence_url": "https://api.github.com/repos/tailscale/tailscale",
+      "stars": 35791,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tailscale-zero-trust-network-access",
+        "claude-code": "~/.claude/skills/tailscale-zero-trust-network-access"
+      },
+      "skill_path": "skills/security/tailscale-zero-trust-network-access",
+      "usage_doc": "docs/skills/tailscale-zero-trust-network-access.md",
+      "status": "official",
+      "aliases": ["tailscale-acl-review", "zero-trust-networking"]
+    },
+    {
+      "slug": "directus-data-platform-development",
+      "name": "directus-data-platform-development",
+      "category": "domain-specific",
+      "tags": ["directus", "headless-cms", "data-platform", "rest", "graphql", "permissions"],
+      "source_url": "https://github.com/directus/directus",
+      "evidence_url": "https://api.github.com/repos/directus/directus",
+      "stars": 37702,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/directus-data-platform-development",
+        "claude-code": "~/.claude/skills/directus-data-platform-development"
+      },
+      "skill_path": "skills/domain-specific/directus-data-platform-development",
+      "usage_doc": "docs/skills/directus-data-platform-development.md",
+      "status": "official",
+      "aliases": ["directus-api-development", "directus-permissions-review"]
+    },
+    {
+      "slug": "haystack-rag-pipeline-engineering",
+      "name": "haystack-rag-pipeline-engineering",
+      "category": "data-ai-ml",
+      "tags": ["haystack", "rag", "retrieval", "ai-agents", "semantic-search", "evaluation"],
+      "source_url": "https://github.com/deepset-ai/haystack",
+      "evidence_url": "https://api.github.com/repos/deepset-ai/haystack",
+      "stars": 26362,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/haystack-rag-pipeline-engineering",
+        "claude-code": "~/.claude/skills/haystack-rag-pipeline-engineering"
+      },
+      "skill_path": "skills/data-ai-ml/haystack-rag-pipeline-engineering",
+      "usage_doc": "docs/skills/haystack-rag-pipeline-engineering.md",
+      "status": "official",
+      "aliases": ["haystack-rag", "haystack-agent-pipelines"]
+    },
+    {
+      "slug": "vllm-inference-serving-operations",
+      "name": "vllm-inference-serving-operations",
+      "category": "data-ai-ml",
+      "tags": ["vllm", "llm-serving", "inference", "gpu", "benchmarking", "operations"],
+      "source_url": "https://github.com/vllm-project/vllm",
+      "evidence_url": "https://api.github.com/repos/vllm-project/vllm",
+      "stars": 90458,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vllm-inference-serving-operations",
+        "claude-code": "~/.claude/skills/vllm-inference-serving-operations"
+      },
+      "skill_path": "skills/data-ai-ml/vllm-inference-serving-operations",
+      "usage_doc": "docs/skills/vllm-inference-serving-operations.md",
+      "status": "official",
+      "aliases": ["vllm-serving", "llm-inference-operations"]
+    },
+    {
+      "slug": "docsify-documentation-site",
+      "name": "docsify-documentation-site",
+      "category": "docs-knowledge",
+      "tags": ["docsify", "documentation", "static-site", "markdown", "knowledge-base", "navigation"],
+      "source_url": "https://github.com/docsifyjs/docsify",
+      "evidence_url": "https://api.github.com/repos/docsifyjs/docsify",
+      "stars": 31491,
+      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docsify-documentation-site",
+        "claude-code": "~/.claude/skills/docsify-documentation-site"
+      },
+      "skill_path": "skills/docs-knowledge/docsify-documentation-site",
+      "usage_doc": "docs/skills/docsify-documentation-site.md",
+      "status": "official",
+      "aliases": ["docsify-docs", "docsify-site-maintenance"]
+    },
+    {
+      "slug": "opencode-agent-workflow",
+      "name": "opencode-agent-workflow",
+      "category": "software-engineering-development",
+      "tags": ["opencode", "coding-agent", "agent-config", "developer-workflow", "tool-permissions", "code-review"],
+      "source_url": "https://github.com/anomalyco/opencode",
+      "evidence_url": "https://api.github.com/repos/anomalyco/opencode",
+      "stars": 202469,
+      "stars_checked_at": "2026-08-30T17:42:49+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/opencode-agent-workflow",
+        "claude-code": "~/.claude/skills/opencode-agent-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/opencode-agent-workflow",
+      "usage_doc": "docs/skills/opencode-agent-workflow.md",
+      "status": "official",
+      "aliases": ["opencode-configuration", "open-code-agent-workflow"]
     }
   ]
 }

@@ -251,8 +251,16 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `just-task-automation` | `productivity-automation` | 35534 | [中文/English](docs/skills/just-task-automation.md) |
 | `mdbook-technical-documentation` | `docs-knowledge` | 22104 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
 | `react-flow-diagram-development` | `product-design` | 38191 | [中文/English](docs/skills/react-flow-diagram-development.md) |
+| `uptime-kuma-service-monitoring` | `devops-cloud-sre` | 90763 | [中文/English](docs/skills/uptime-kuma-service-monitoring.md) |
+| `tldraw-infinite-canvas-development` | `product-design` | 50035 | [中文/English](docs/skills/tldraw-infinite-canvas-development.md) |
+| `tailscale-zero-trust-network-access` | `security` | 35791 | [中文/English](docs/skills/tailscale-zero-trust-network-access.md) |
+| `directus-data-platform-development` | `domain-specific` | 37702 | [中文/English](docs/skills/directus-data-platform-development.md) |
+| `haystack-rag-pipeline-engineering` | `data-ai-ml` | 26362 | [中文/English](docs/skills/haystack-rag-pipeline-engineering.md) |
+| `vllm-inference-serving-operations` | `data-ai-ml` | 90458 | [中文/English](docs/skills/vllm-inference-serving-operations.md) |
+| `docsify-documentation-site` | `docs-knowledge` | 31491 | [中文/English](docs/skills/docsify-documentation-site.md) |
+| `opencode-agent-workflow` | `software-engineering-development` | 202469 | [中文/English](docs/skills/opencode-agent-workflow.md) |
 
-Latest star snapshot time: `2026-08-29T17:34:38+08:00`.
+Latest star snapshot time: `2026-08-30T17:35:38+08:00`.
 
 ## 安装 / Install
 
@@ -274,4 +282,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), and [2026-08-28 candidate observation](candidates/2026-08-28.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), and [2026-08-29 candidate observation](candidates/2026-08-29.md).

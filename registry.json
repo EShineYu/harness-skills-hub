@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-30T17:35:38+08:00",
+  "generated_at": "2026-08-31T17:34:43+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7422,6 +7422,120 @@
       "usage_doc": "docs/skills/opencode-agent-workflow.md",
       "status": "official",
       "aliases": ["opencode-configuration", "open-code-agent-workflow"]
+    },
+    {
+      "slug": "openhands-agent-workflow",
+      "name": "openhands-agent-workflow",
+      "category": "software-engineering-development",
+      "tags": ["openhands", "coding-agent", "agent-workflow", "sandbox", "permissions", "verification"],
+      "source_url": "https://github.com/OpenHands/OpenHands",
+      "evidence_url": "https://api.github.com/repos/OpenHands/OpenHands",
+      "stars": 85727,
+      "stars_checked_at": "2026-08-31T17:34:38+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openhands-agent-workflow",
+        "claude-code": "~/.claude/skills/openhands-agent-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/openhands-agent-workflow",
+      "usage_doc": "docs/skills/openhands-agent-workflow.md",
+      "status": "official",
+      "aliases": ["openhands-coding-agent", "openhands-sandbox-workflow"]
+    },
+    {
+      "slug": "dify-agentic-workflow-development",
+      "name": "dify-agentic-workflow-development",
+      "category": "data-ai-ml",
+      "tags": ["dify", "agent-workflow", "rag", "llm", "tool-integration", "evaluation"],
+      "source_url": "https://github.com/langgenius/dify",
+      "evidence_url": "https://api.github.com/repos/langgenius/dify",
+      "stars": 153979,
+      "stars_checked_at": "2026-08-31T17:34:39+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dify-agentic-workflow-development",
+        "claude-code": "~/.claude/skills/dify-agentic-workflow-development"
+      },
+      "skill_path": "skills/data-ai-ml/dify-agentic-workflow-development",
+      "usage_doc": "docs/skills/dify-agentic-workflow-development.md",
+      "status": "official",
+      "aliases": ["dify-workflow-development", "dify-rag-agent-review"]
+    },
+    {
+      "slug": "sops-secrets-management",
+      "name": "sops-secrets-management",
+      "category": "security",
+      "tags": ["sops", "secrets", "age", "kms", "pgp", "key-rotation"],
+      "source_url": "https://github.com/getsops/sops",
+      "evidence_url": "https://api.github.com/repos/getsops/sops",
+      "stars": 22973,
+      "stars_checked_at": "2026-08-31T17:34:40+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/sops-secrets-management",
+        "claude-code": "~/.claude/skills/sops-secrets-management"
+      },
+      "skill_path": "skills/security/sops-secrets-management",
+      "usage_doc": "docs/skills/sops-secrets-management.md",
+      "status": "official",
+      "aliases": ["sops-encrypted-secrets", "sops-key-management"]
+    },
+    {
+      "slug": "prowler-cloud-security-audit",
+      "name": "prowler-cloud-security-audit",
+      "category": "security",
+      "tags": ["prowler", "cloud-security", "compliance", "aws", "azure", "gcp"],
+      "source_url": "https://github.com/prowler-cloud/prowler",
+      "evidence_url": "https://api.github.com/repos/prowler-cloud/prowler",
+      "stars": 14722,
+      "stars_checked_at": "2026-08-31T17:34:41+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/prowler-cloud-security-audit",
+        "claude-code": "~/.claude/skills/prowler-cloud-security-audit"
+      },
+      "skill_path": "skills/security/prowler-cloud-security-audit",
+      "usage_doc": "docs/skills/prowler-cloud-security-audit.md",
+      "status": "official",
+      "aliases": ["prowler-cloud-audit", "prowler-compliance-review"]
+    },
+    {
+      "slug": "hurl-http-integration-testing",
+      "name": "hurl-http-integration-testing",
+      "category": "testing-qa",
+      "tags": ["hurl", "http", "integration-testing", "contract-testing", "e2e", "api"],
+      "source_url": "https://github.com/Orange-OpenSource/hurl",
+      "evidence_url": "https://api.github.com/repos/Orange-OpenSource/hurl",
+      "stars": 19168,
+      "stars_checked_at": "2026-08-31T17:34:42+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/hurl-http-integration-testing",
+        "claude-code": "~/.claude/skills/hurl-http-integration-testing"
+      },
+      "skill_path": "skills/testing-qa/hurl-http-integration-testing",
+      "usage_doc": "docs/skills/hurl-http-integration-testing.md",
+      "status": "official",
+      "aliases": ["hurl-api-testing", "hurl-http-contract-tests"]
+    },
+    {
+      "slug": "appwrite-backend-service-development",
+      "name": "appwrite-backend-service-development",
+      "category": "domain-specific",
+      "tags": ["appwrite", "backend", "authentication", "database", "storage", "permissions"],
+      "source_url": "https://github.com/appwrite/appwrite",
+      "evidence_url": "https://api.github.com/repos/appwrite/appwrite",
+      "stars": 57186,
+      "stars_checked_at": "2026-08-31T17:34:43+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/appwrite-backend-service-development",
+        "claude-code": "~/.claude/skills/appwrite-backend-service-development"
+      },
+      "skill_path": "skills/domain-specific/appwrite-backend-service-development",
+      "usage_doc": "docs/skills/appwrite-backend-service-development.md",
+      "status": "official",
+      "aliases": ["appwrite-backend-development", "appwrite-permissions-review"]
     }
   ]
 }

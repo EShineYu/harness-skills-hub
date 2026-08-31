@@ -259,8 +259,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `vllm-inference-serving-operations` | `data-ai-ml` | 90458 | [中文/English](docs/skills/vllm-inference-serving-operations.md) |
 | `docsify-documentation-site` | `docs-knowledge` | 31491 | [中文/English](docs/skills/docsify-documentation-site.md) |
 | `opencode-agent-workflow` | `software-engineering-development` | 202469 | [中文/English](docs/skills/opencode-agent-workflow.md) |
+| `openhands-agent-workflow` | `software-engineering-development` | 85727 | [中文/English](docs/skills/openhands-agent-workflow.md) |
+| `dify-agentic-workflow-development` | `data-ai-ml` | 153979 | [中文/English](docs/skills/dify-agentic-workflow-development.md) |
+| `sops-secrets-management` | `security` | 22973 | [中文/English](docs/skills/sops-secrets-management.md) |
+| `prowler-cloud-security-audit` | `security` | 14722 | [中文/English](docs/skills/prowler-cloud-security-audit.md) |
+| `hurl-http-integration-testing` | `testing-qa` | 19168 | [中文/English](docs/skills/hurl-http-integration-testing.md) |
+| `appwrite-backend-service-development` | `domain-specific` | 57186 | [中文/English](docs/skills/appwrite-backend-service-development.md) |
 
-Latest star snapshot time: `2026-08-30T17:35:38+08:00`.
+Latest star snapshot time: `2026-08-31T17:34:43+08:00`.
 
 ## 安装 / Install
 
@@ -282,4 +288,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), and [2026-08-29 candidate observation](candidates/2026-08-29.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), and [2026-08-31 candidate observation](candidates/2026-08-31.md).

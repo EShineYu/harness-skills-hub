@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-31T17:34:43+08:00",
+  "generated_at": "2026-09-02T17:33:59+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7536,6 +7536,120 @@
       "usage_doc": "docs/skills/appwrite-backend-service-development.md",
       "status": "official",
       "aliases": ["appwrite-backend-development", "appwrite-permissions-review"]
+    },
+    {
+      "slug": "redux-state-management",
+      "name": "redux-state-management",
+      "category": "software-engineering-development",
+      "tags": ["redux", "redux-toolkit", "state-management", "selectors", "middleware", "typescript"],
+      "source_url": "https://github.com/reduxjs/redux",
+      "evidence_url": "https://api.github.com/repos/reduxjs/redux",
+      "stars": 61508,
+      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/redux-state-management",
+        "claude-code": "~/.claude/skills/redux-state-management"
+      },
+      "skill_path": "skills/software-engineering-development/redux-state-management",
+      "usage_doc": "docs/skills/redux-state-management.md",
+      "status": "official",
+      "aliases": ["redux-toolkit-workflow", "redux-store-review"]
+    },
+    {
+      "slug": "dagster-data-asset-orchestration",
+      "name": "dagster-data-asset-orchestration",
+      "category": "data-ai-ml",
+      "tags": ["dagster", "data-assets", "orchestration", "partitions", "backfills", "lineage"],
+      "source_url": "https://github.com/dagster-io/dagster",
+      "evidence_url": "https://api.github.com/repos/dagster-io/dagster",
+      "stars": 16082,
+      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dagster-data-asset-orchestration",
+        "claude-code": "~/.claude/skills/dagster-data-asset-orchestration"
+      },
+      "skill_path": "skills/data-ai-ml/dagster-data-asset-orchestration",
+      "usage_doc": "docs/skills/dagster-data-asset-orchestration.md",
+      "status": "official",
+      "aliases": ["dagster-asset-workflow", "dagster-backfill-review"]
+    },
+    {
+      "slug": "streamlit-data-app-development",
+      "name": "streamlit-data-app-development",
+      "category": "data-ai-ml",
+      "tags": ["streamlit", "data-app", "ai-app", "session-state", "caching", "python"],
+      "source_url": "https://github.com/streamlit/streamlit",
+      "evidence_url": "https://api.github.com/repos/streamlit/streamlit",
+      "stars": 45662,
+      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/streamlit-data-app-development",
+        "claude-code": "~/.claude/skills/streamlit-data-app-development"
+      },
+      "skill_path": "skills/data-ai-ml/streamlit-data-app-development",
+      "usage_doc": "docs/skills/streamlit-data-app-development.md",
+      "status": "official",
+      "aliases": ["streamlit-app-review", "streamlit-session-state"]
+    },
+    {
+      "slug": "trufflehog-secret-detection",
+      "name": "trufflehog-secret-detection",
+      "category": "security",
+      "tags": ["trufflehog", "secret-scanning", "credential-detection", "git-history", "incident-response", "ci"],
+      "source_url": "https://github.com/trufflesecurity/trufflehog",
+      "evidence_url": "https://api.github.com/repos/trufflesecurity/trufflehog",
+      "stars": 27654,
+      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/trufflehog-secret-detection",
+        "claude-code": "~/.claude/skills/trufflehog-secret-detection"
+      },
+      "skill_path": "skills/security/trufflehog-secret-detection",
+      "usage_doc": "docs/skills/trufflehog-secret-detection.md",
+      "status": "official",
+      "aliases": ["trufflehog-secret-scanning", "verified-credential-triage"]
+    },
+    {
+      "slug": "pocketbase-backend-development",
+      "name": "pocketbase-backend-development",
+      "category": "domain-specific",
+      "tags": ["pocketbase", "backend", "authentication", "api-rules", "migrations", "realtime"],
+      "source_url": "https://github.com/pocketbase/pocketbase",
+      "evidence_url": "https://api.github.com/repos/pocketbase/pocketbase",
+      "stars": 60920,
+      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pocketbase-backend-development",
+        "claude-code": "~/.claude/skills/pocketbase-backend-development"
+      },
+      "skill_path": "skills/domain-specific/pocketbase-backend-development",
+      "usage_doc": "docs/skills/pocketbase-backend-development.md",
+      "status": "official",
+      "aliases": ["pocketbase-api-rules", "pocketbase-app-development"]
+    },
+    {
+      "slug": "typst-technical-document-authoring",
+      "name": "typst-technical-document-authoring",
+      "category": "docs-knowledge",
+      "tags": ["typst", "technical-writing", "typesetting", "pdf", "citations", "documentation"],
+      "source_url": "https://github.com/typst/typst",
+      "evidence_url": "https://api.github.com/repos/typst/typst",
+      "stars": 55796,
+      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/typst-technical-document-authoring",
+        "claude-code": "~/.claude/skills/typst-technical-document-authoring"
+      },
+      "skill_path": "skills/docs-knowledge/typst-technical-document-authoring",
+      "usage_doc": "docs/skills/typst-technical-document-authoring.md",
+      "status": "official",
+      "aliases": ["typst-documentation", "typst-pdf-authoring"]
     }
   ]
 }

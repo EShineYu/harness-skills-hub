@@ -265,8 +265,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `prowler-cloud-security-audit` | `security` | 14722 | [中文/English](docs/skills/prowler-cloud-security-audit.md) |
 | `hurl-http-integration-testing` | `testing-qa` | 19168 | [中文/English](docs/skills/hurl-http-integration-testing.md) |
 | `appwrite-backend-service-development` | `domain-specific` | 57186 | [中文/English](docs/skills/appwrite-backend-service-development.md) |
+| `redux-state-management` | `software-engineering-development` | 61508 | [中文/English](docs/skills/redux-state-management.md) |
+| `dagster-data-asset-orchestration` | `data-ai-ml` | 16082 | [中文/English](docs/skills/dagster-data-asset-orchestration.md) |
+| `streamlit-data-app-development` | `data-ai-ml` | 45662 | [中文/English](docs/skills/streamlit-data-app-development.md) |
+| `trufflehog-secret-detection` | `security` | 27654 | [中文/English](docs/skills/trufflehog-secret-detection.md) |
+| `pocketbase-backend-development` | `domain-specific` | 60920 | [中文/English](docs/skills/pocketbase-backend-development.md) |
+| `typst-technical-document-authoring` | `docs-knowledge` | 55796 | [中文/English](docs/skills/typst-technical-document-authoring.md) |
 
-Latest star snapshot time: `2026-08-31T17:34:43+08:00`.
+Latest star snapshot time: `2026-09-02T17:33:59+08:00`.
 
 ## 安装 / Install
 

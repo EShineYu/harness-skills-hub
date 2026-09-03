@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-02T17:33:59+08:00",
+  "generated_at": "2026-09-03T17:42:32+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7650,6 +7650,139 @@
       "usage_doc": "docs/skills/typst-technical-document-authoring.md",
       "status": "official",
       "aliases": ["typst-documentation", "typst-pdf-authoring"]
+    },
+    {
+      "slug": "kubernetes-certificate-lifecycle",
+      "name": "kubernetes-certificate-lifecycle",
+      "category": "devops-cloud-sre",
+      "tags": ["cert-manager", "kubernetes", "tls", "acme", "certificate-renewal", "secrets"],
+      "source_url": "https://github.com/cert-manager/cert-manager",
+      "evidence_url": "https://api.github.com/repos/cert-manager/cert-manager",
+      "stars": 14060,
+      "stars_checked_at": "2026-09-03T17:37:33+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kubernetes-certificate-lifecycle",
+        "claude-code": "~/.claude/skills/kubernetes-certificate-lifecycle"
+      },
+      "skill_path": "skills/devops-cloud-sre/kubernetes-certificate-lifecycle",
+      "usage_doc": "docs/skills/kubernetes-certificate-lifecycle.md",
+      "status": "official",
+      "aliases": ["cert-manager-certificate-operations", "kubernetes-tls-renewal"]
+    },
+    {
+      "slug": "authentik-identity-access-management",
+      "name": "authentik-identity-access-management",
+      "category": "security",
+      "tags": ["authentik", "iam", "sso", "oidc", "saml", "access-control"],
+      "source_url": "https://github.com/goauthentik/authentik",
+      "evidence_url": "https://api.github.com/repos/goauthentik/authentik",
+      "stars": 25331,
+      "stars_checked_at": "2026-09-03T17:37:33+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/authentik-identity-access-management",
+        "claude-code": "~/.claude/skills/authentik-identity-access-management"
+      },
+      "skill_path": "skills/security/authentik-identity-access-management",
+      "usage_doc": "docs/skills/authentik-identity-access-management.md",
+      "status": "official",
+      "aliases": ["authentik-sso-operations", "authentik-policy-review"]
+    },
+    {
+      "slug": "kong-api-gateway-operations",
+      "name": "kong-api-gateway-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["kong", "api-gateway", "routes", "plugins", "upstreams", "gateway-security"],
+      "source_url": "https://github.com/Kong/kong",
+      "evidence_url": "https://api.github.com/repos/Kong/kong",
+      "stars": 44077,
+      "stars_checked_at": "2026-09-03T17:37:33+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kong-api-gateway-operations",
+        "claude-code": "~/.claude/skills/kong-api-gateway-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/kong-api-gateway-operations",
+      "usage_doc": "docs/skills/kong-api-gateway-operations.md",
+      "status": "official",
+      "aliases": ["kong-gateway-review", "kong-route-policy-operations"]
+    },
+    {
+      "slug": "flutter-mobile-app-development",
+      "name": "flutter-mobile-app-development",
+      "category": "domain-specific",
+      "tags": ["flutter", "dart", "mobile", "widgets", "navigation", "release"],
+      "source_url": "https://github.com/flutter/flutter",
+      "evidence_url": "https://api.github.com/repos/flutter/flutter",
+      "stars": 178742,
+      "stars_checked_at": "2026-09-03T17:42:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/flutter-mobile-app-development",
+        "claude-code": "~/.claude/skills/flutter-mobile-app-development"
+      },
+      "skill_path": "skills/domain-specific/flutter-mobile-app-development",
+      "usage_doc": "docs/skills/flutter-mobile-app-development.md",
+      "status": "official",
+      "aliases": ["flutter-app-review", "flutter-mobile-workflow"]
+    },
+    {
+      "slug": "posthog-product-telemetry",
+      "name": "posthog-product-telemetry",
+      "category": "product-design",
+      "tags": ["posthog", "product-analytics", "event-instrumentation", "feature-flags", "experiments", "privacy"],
+      "source_url": "https://github.com/PostHog/posthog",
+      "evidence_url": "https://api.github.com/repos/PostHog/posthog",
+      "stars": 39575,
+      "stars_checked_at": "2026-09-03T17:37:33+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/posthog-product-telemetry",
+        "claude-code": "~/.claude/skills/posthog-product-telemetry"
+      },
+      "skill_path": "skills/product-design/posthog-product-telemetry",
+      "usage_doc": "docs/skills/posthog-product-telemetry.md",
+      "status": "official",
+      "aliases": ["posthog-event-instrumentation", "posthog-experiment-review"]
+    },
+    {
+      "slug": "google-workspace-cli-automation",
+      "name": "google-workspace-cli-automation",
+      "category": "productivity-automation",
+      "tags": ["gws", "google-workspace", "gmail", "drive", "calendar", "oauth"],
+      "source_url": "https://github.com/googleworkspace/cli",
+      "evidence_url": "https://api.github.com/repos/googleworkspace/cli",
+      "stars": 30711,
+      "stars_checked_at": "2026-09-03T17:37:33+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/google-workspace-cli-automation",
+        "claude-code": "~/.claude/skills/google-workspace-cli-automation"
+      },
+      "skill_path": "skills/productivity-automation/google-workspace-cli-automation",
+      "usage_doc": "docs/skills/google-workspace-cli-automation.md",
+      "status": "official",
+      "aliases": ["gws-workspace-automation", "google-workspace-agent-workflow"]
+    },
+    {
+      "slug": "cognee-agent-memory-engineering",
+      "name": "cognee-agent-memory-engineering",
+      "category": "data-ai-ml",
+      "tags": ["cognee", "agent-memory", "knowledge-graph", "retrieval", "embeddings", "data-governance"],
+      "source_url": "https://github.com/topoteretes/cognee",
+      "evidence_url": "https://api.github.com/repos/topoteretes/cognee",
+      "stars": 30431,
+      "stars_checked_at": "2026-09-03T17:37:33+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/cognee-agent-memory-engineering",
+        "claude-code": "~/.claude/skills/cognee-agent-memory-engineering"
+      },
+      "skill_path": "skills/data-ai-ml/cognee-agent-memory-engineering",
+      "usage_doc": "docs/skills/cognee-agent-memory-engineering.md",
+      "status": "official",
+      "aliases": ["cognee-knowledge-graph-memory", "agent-memory-retrieval-review"]
     }
   ]
 }

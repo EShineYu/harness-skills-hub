@@ -271,8 +271,15 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `trufflehog-secret-detection` | `security` | 27654 | [中文/English](docs/skills/trufflehog-secret-detection.md) |
 | `pocketbase-backend-development` | `domain-specific` | 60920 | [中文/English](docs/skills/pocketbase-backend-development.md) |
 | `typst-technical-document-authoring` | `docs-knowledge` | 55796 | [中文/English](docs/skills/typst-technical-document-authoring.md) |
+| `kubernetes-certificate-lifecycle` | `devops-cloud-sre` | 14060 | [中文/English](docs/skills/kubernetes-certificate-lifecycle.md) |
+| `authentik-identity-access-management` | `security` | 25331 | [中文/English](docs/skills/authentik-identity-access-management.md) |
+| `kong-api-gateway-operations` | `devops-cloud-sre` | 44077 | [中文/English](docs/skills/kong-api-gateway-operations.md) |
+| `flutter-mobile-app-development` | `domain-specific` | 178742 | [中文/English](docs/skills/flutter-mobile-app-development.md) |
+| `posthog-product-telemetry` | `product-design` | 39575 | [中文/English](docs/skills/posthog-product-telemetry.md) |
+| `google-workspace-cli-automation` | `productivity-automation` | 30711 | [中文/English](docs/skills/google-workspace-cli-automation.md) |
+| `cognee-agent-memory-engineering` | `data-ai-ml` | 30431 | [中文/English](docs/skills/cognee-agent-memory-engineering.md) |
 
-Latest star snapshot time: `2026-09-02T17:33:59+08:00`.
+Latest star snapshot time: `2026-09-03T17:42:32+08:00`.
 
 ## 安装 / Install
 
@@ -294,4 +301,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), and [2026-08-31 candidate observation](candidates/2026-08-31.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), and [2026-09-03 candidate observation](candidates/2026-09-03.md).

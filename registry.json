@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-03T17:42:32+08:00",
+  "generated_at": "2026-09-04T17:41:58+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7783,6 +7783,139 @@
       "usage_doc": "docs/skills/cognee-agent-memory-engineering.md",
       "status": "official",
       "aliases": ["cognee-knowledge-graph-memory", "agent-memory-retrieval-review"]
+    },
+    {
+      "slug": "lazygit-terminal-git-workflow",
+      "name": "lazygit-terminal-git-workflow",
+      "category": "productivity-automation",
+      "tags": ["lazygit", "git", "terminal-ui", "staging", "worktrees", "conflict-resolution"],
+      "source_url": "https://github.com/jesseduffield/lazygit",
+      "evidence_url": "https://api.github.com/repos/jesseduffield/lazygit",
+      "stars": 81977,
+      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/lazygit-terminal-git-workflow",
+        "claude-code": "~/.claude/skills/lazygit-terminal-git-workflow"
+      },
+      "skill_path": "skills/productivity-automation/lazygit-terminal-git-workflow",
+      "usage_doc": "docs/skills/lazygit-terminal-git-workflow.md",
+      "status": "official",
+      "aliases": ["lazygit-git-workflow", "terminal-git-review"]
+    },
+    {
+      "slug": "restic-backup-recovery",
+      "name": "restic-backup-recovery",
+      "category": "devops-cloud-sre",
+      "tags": ["restic", "backup", "recovery", "snapshots", "retention", "disaster-recovery"],
+      "source_url": "https://github.com/restic/restic",
+      "evidence_url": "https://api.github.com/repos/restic/restic",
+      "stars": 35850,
+      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/restic-backup-recovery",
+        "claude-code": "~/.claude/skills/restic-backup-recovery"
+      },
+      "skill_path": "skills/devops-cloud-sre/restic-backup-recovery",
+      "usage_doc": "docs/skills/restic-backup-recovery.md",
+      "status": "official",
+      "aliases": ["restic-backup-operations", "restic-restore-validation"]
+    },
+    {
+      "slug": "k9s-kubernetes-cluster-operations",
+      "name": "k9s-kubernetes-cluster-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["k9s", "kubernetes", "cluster-operations", "kubectl", "logs", "diagnostics"],
+      "source_url": "https://github.com/derailed/k9s",
+      "evidence_url": "https://api.github.com/repos/derailed/k9s",
+      "stars": 34498,
+      "stars_checked_at": "2026-09-04T17:41:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/k9s-kubernetes-cluster-operations",
+        "claude-code": "~/.claude/skills/k9s-kubernetes-cluster-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/k9s-kubernetes-cluster-operations",
+      "usage_doc": "docs/skills/k9s-kubernetes-cluster-operations.md",
+      "status": "official",
+      "aliases": ["k9s-cluster-triage", "kubernetes-terminal-operations"]
+    },
+    {
+      "slug": "harbor-artifact-registry-operations",
+      "name": "harbor-artifact-registry-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["harbor", "container-registry", "artifact-promotion", "image-signing", "vulnerability-scanning", "replication"],
+      "source_url": "https://github.com/goharbor/harbor",
+      "evidence_url": "https://api.github.com/repos/goharbor/harbor",
+      "stars": 29305,
+      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/harbor-artifact-registry-operations",
+        "claude-code": "~/.claude/skills/harbor-artifact-registry-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/harbor-artifact-registry-operations",
+      "usage_doc": "docs/skills/harbor-artifact-registry-operations.md",
+      "status": "official",
+      "aliases": ["harbor-registry-security", "harbor-image-promotion"]
+    },
+    {
+      "slug": "pgvector-postgres-vector-search",
+      "name": "pgvector-postgres-vector-search",
+      "category": "data-ai-ml",
+      "tags": ["pgvector", "postgresql", "vector-search", "embeddings", "hnsw", "ivfflat"],
+      "source_url": "https://github.com/pgvector/pgvector",
+      "evidence_url": "https://api.github.com/repos/pgvector/pgvector",
+      "stars": 22897,
+      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pgvector-postgres-vector-search",
+        "claude-code": "~/.claude/skills/pgvector-postgres-vector-search"
+      },
+      "skill_path": "skills/data-ai-ml/pgvector-postgres-vector-search",
+      "usage_doc": "docs/skills/pgvector-postgres-vector-search.md",
+      "status": "official",
+      "aliases": ["postgres-vector-search", "pgvector-retrieval-review"]
+    },
+    {
+      "slug": "wazuh-security-operations",
+      "name": "wazuh-security-operations",
+      "category": "security",
+      "tags": ["wazuh", "siem", "xdr", "security-monitoring", "file-integrity-monitoring", "incident-triage"],
+      "source_url": "https://github.com/wazuh/wazuh",
+      "evidence_url": "https://api.github.com/repos/wazuh/wazuh",
+      "stars": 16766,
+      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/wazuh-security-operations",
+        "claude-code": "~/.claude/skills/wazuh-security-operations"
+      },
+      "skill_path": "skills/security/wazuh-security-operations",
+      "usage_doc": "docs/skills/wazuh-security-operations.md",
+      "status": "official",
+      "aliases": ["wazuh-siem-operations", "wazuh-alert-tuning"]
+    },
+    {
+      "slug": "crowdsec-runtime-protection",
+      "name": "crowdsec-runtime-protection",
+      "category": "security",
+      "tags": ["crowdsec", "runtime-protection", "threat-intelligence", "bouncer", "log-parsing", "remediation"],
+      "source_url": "https://github.com/crowdsecurity/crowdsec",
+      "evidence_url": "https://api.github.com/repos/crowdsecurity/crowdsec",
+      "stars": 14750,
+      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/crowdsec-runtime-protection",
+        "claude-code": "~/.claude/skills/crowdsec-runtime-protection"
+      },
+      "skill_path": "skills/security/crowdsec-runtime-protection",
+      "usage_doc": "docs/skills/crowdsec-runtime-protection.md",
+      "status": "official",
+      "aliases": ["crowdsec-bouncer-operations", "crowdsec-threat-protection"]
     }
   ]
 }

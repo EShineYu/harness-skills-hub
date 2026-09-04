@@ -278,8 +278,15 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `posthog-product-telemetry` | `product-design` | 39575 | [中文/English](docs/skills/posthog-product-telemetry.md) |
 | `google-workspace-cli-automation` | `productivity-automation` | 30711 | [中文/English](docs/skills/google-workspace-cli-automation.md) |
 | `cognee-agent-memory-engineering` | `data-ai-ml` | 30431 | [中文/English](docs/skills/cognee-agent-memory-engineering.md) |
+| `lazygit-terminal-git-workflow` | `productivity-automation` | 81977 | [中文/English](docs/skills/lazygit-terminal-git-workflow.md) |
+| `restic-backup-recovery` | `devops-cloud-sre` | 35850 | [中文/English](docs/skills/restic-backup-recovery.md) |
+| `k9s-kubernetes-cluster-operations` | `devops-cloud-sre` | 34498 | [中文/English](docs/skills/k9s-kubernetes-cluster-operations.md) |
+| `harbor-artifact-registry-operations` | `devops-cloud-sre` | 29305 | [中文/English](docs/skills/harbor-artifact-registry-operations.md) |
+| `pgvector-postgres-vector-search` | `data-ai-ml` | 22897 | [中文/English](docs/skills/pgvector-postgres-vector-search.md) |
+| `wazuh-security-operations` | `security` | 16766 | [中文/English](docs/skills/wazuh-security-operations.md) |
+| `crowdsec-runtime-protection` | `security` | 14750 | [中文/English](docs/skills/crowdsec-runtime-protection.md) |
 
-Latest star snapshot time: `2026-09-03T17:42:32+08:00`.
+Latest star snapshot time: `2026-09-04T17:41:58+08:00`.
 
 ## 安装 / Install
 
@@ -301,4 +308,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), and [2026-09-03 candidate observation](candidates/2026-09-03.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), and [2026-09-04 candidate observation](candidates/2026-09-04.md).

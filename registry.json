@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-04T17:41:58+08:00",
+  "generated_at": "2026-09-06T17:35:28+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -7916,6 +7916,120 @@
       "usage_doc": "docs/skills/crowdsec-runtime-protection.md",
       "status": "official",
       "aliases": ["crowdsec-bouncer-operations", "crowdsec-threat-protection"]
+    },
+    {
+      "slug": "mypy-python-type-checking",
+      "name": "mypy-python-type-checking",
+      "category": "software-engineering-development",
+      "tags": ["mypy", "python", "type-checking", "static-analysis", "typing", "ci"],
+      "source_url": "https://github.com/python/mypy",
+      "evidence_url": "https://api.github.com/repos/python/mypy",
+      "stars": 20624,
+      "stars_checked_at": "2026-09-06T17:35:24+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mypy-python-type-checking",
+        "claude-code": "~/.claude/skills/mypy-python-type-checking"
+      },
+      "skill_path": "skills/software-engineering-development/mypy-python-type-checking",
+      "usage_doc": "docs/skills/mypy-python-type-checking.md",
+      "status": "official",
+      "aliases": ["mypy-type-checking", "python-static-typing"]
+    },
+    {
+      "slug": "mockito-java-unit-testing",
+      "name": "mockito-java-unit-testing",
+      "category": "testing-qa",
+      "tags": ["mockito", "java", "unit-testing", "junit", "mocking", "test-isolation"],
+      "source_url": "https://github.com/mockito/mockito",
+      "evidence_url": "https://api.github.com/repos/mockito/mockito",
+      "stars": 15451,
+      "stars_checked_at": "2026-09-06T17:35:28+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mockito-java-unit-testing",
+        "claude-code": "~/.claude/skills/mockito-java-unit-testing"
+      },
+      "skill_path": "skills/testing-qa/mockito-java-unit-testing",
+      "usage_doc": "docs/skills/mockito-java-unit-testing.md",
+      "status": "official",
+      "aliases": ["mockito-unit-test-review", "java-mocking-workflow"]
+    },
+    {
+      "slug": "firecracker-microvm-operations",
+      "name": "firecracker-microvm-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["firecracker", "microvm", "kvm", "jailer", "snapshots", "workload-isolation"],
+      "source_url": "https://github.com/firecracker-microvm/firecracker",
+      "evidence_url": "https://api.github.com/repos/firecracker-microvm/firecracker",
+      "stars": 36563,
+      "stars_checked_at": "2026-09-06T17:35:27+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/firecracker-microvm-operations",
+        "claude-code": "~/.claude/skills/firecracker-microvm-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/firecracker-microvm-operations",
+      "usage_doc": "docs/skills/firecracker-microvm-operations.md",
+      "status": "official",
+      "aliases": ["firecracker-microvm-review", "microvm-host-operations"]
+    },
+    {
+      "slug": "airbyte-data-integration-development",
+      "name": "airbyte-data-integration-development",
+      "category": "data-ai-ml",
+      "tags": ["airbyte", "data-integration", "connectors", "elt", "sync", "schema-evolution"],
+      "source_url": "https://github.com/airbytehq/airbyte",
+      "evidence_url": "https://api.github.com/repos/airbytehq/airbyte",
+      "stars": 21996,
+      "stars_checked_at": "2026-09-06T17:35:26+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/airbyte-data-integration-development",
+        "claude-code": "~/.claude/skills/airbyte-data-integration-development"
+      },
+      "skill_path": "skills/data-ai-ml/airbyte-data-integration-development",
+      "usage_doc": "docs/skills/airbyte-data-integration-development.md",
+      "status": "official",
+      "aliases": ["airbyte-connector-development", "airbyte-sync-operations"]
+    },
+    {
+      "slug": "grype-vulnerability-scanning",
+      "name": "grype-vulnerability-scanning",
+      "category": "security",
+      "tags": ["grype", "vulnerability-scanning", "container-security", "sbom", "cve", "supply-chain"],
+      "source_url": "https://github.com/anchore/grype",
+      "evidence_url": "https://api.github.com/repos/anchore/grype",
+      "stars": 12840,
+      "stars_checked_at": "2026-09-06T17:35:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/grype-vulnerability-scanning",
+        "claude-code": "~/.claude/skills/grype-vulnerability-scanning"
+      },
+      "skill_path": "skills/security/grype-vulnerability-scanning",
+      "usage_doc": "docs/skills/grype-vulnerability-scanning.md",
+      "status": "official",
+      "aliases": ["grype-container-scan", "sbom-vulnerability-triage"]
+    },
+    {
+      "slug": "goreleaser-release-automation",
+      "name": "goreleaser-release-automation",
+      "category": "productivity-automation",
+      "tags": ["goreleaser", "go", "release-automation", "packaging", "signing", "checksums"],
+      "source_url": "https://github.com/goreleaser/goreleaser",
+      "evidence_url": "https://api.github.com/repos/goreleaser/goreleaser",
+      "stars": 16019,
+      "stars_checked_at": "2026-09-06T17:35:26+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/goreleaser-release-automation",
+        "claude-code": "~/.claude/skills/goreleaser-release-automation"
+      },
+      "skill_path": "skills/productivity-automation/goreleaser-release-automation",
+      "usage_doc": "docs/skills/goreleaser-release-automation.md",
+      "status": "official",
+      "aliases": ["goreleaser-publishing", "go-release-workflow"]
     }
   ]
 }

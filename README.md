@@ -285,8 +285,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pgvector-postgres-vector-search` | `data-ai-ml` | 22897 | [中文/English](docs/skills/pgvector-postgres-vector-search.md) |
 | `wazuh-security-operations` | `security` | 16766 | [中文/English](docs/skills/wazuh-security-operations.md) |
 | `crowdsec-runtime-protection` | `security` | 14750 | [中文/English](docs/skills/crowdsec-runtime-protection.md) |
+| `mypy-python-type-checking` | `software-engineering-development` | 20624 | [中文/English](docs/skills/mypy-python-type-checking.md) |
+| `mockito-java-unit-testing` | `testing-qa` | 15451 | [中文/English](docs/skills/mockito-java-unit-testing.md) |
+| `firecracker-microvm-operations` | `devops-cloud-sre` | 36563 | [中文/English](docs/skills/firecracker-microvm-operations.md) |
+| `airbyte-data-integration-development` | `data-ai-ml` | 21996 | [中文/English](docs/skills/airbyte-data-integration-development.md) |
+| `grype-vulnerability-scanning` | `security` | 12840 | [中文/English](docs/skills/grype-vulnerability-scanning.md) |
+| `goreleaser-release-automation` | `productivity-automation` | 16019 | [中文/English](docs/skills/goreleaser-release-automation.md) |
 
-Latest star snapshot time: `2026-09-04T17:41:58+08:00`.
+Latest star snapshot time: `2026-09-06T17:35:28+08:00`.
 
 ## 安装 / Install
 

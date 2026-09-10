@@ -291,8 +291,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `airbyte-data-integration-development` | `data-ai-ml` | 21996 | [中文/English](docs/skills/airbyte-data-integration-development.md) |
 | `grype-vulnerability-scanning` | `security` | 12840 | [中文/English](docs/skills/grype-vulnerability-scanning.md) |
 | `goreleaser-release-automation` | `productivity-automation` | 16019 | [中文/English](docs/skills/goreleaser-release-automation.md) |
+| `zustand-state-management` | `software-engineering-development` | 58660 | [中文/English](docs/skills/zustand-state-management.md) |
+| `electron-desktop-app-development` | `domain-specific` | 122973 | [中文/English](docs/skills/electron-desktop-app-development.md) |
+| `dvc-data-versioning` | `data-ai-ml` | 15867 | [中文/English](docs/skills/dvc-data-versioning.md) |
+| `keda-event-driven-autoscaling` | `devops-cloud-sre` | 10512 | [中文/English](docs/skills/keda-event-driven-autoscaling.md) |
+| `osquery-endpoint-observability` | `security` | 23558 | [中文/English](docs/skills/osquery-endpoint-observability.md) |
+| `changesets-release-versioning` | `productivity-automation` | 12380 | [中文/English](docs/skills/changesets-release-versioning.md) |
 
-Latest star snapshot time: `2026-09-06T17:35:28+08:00`.
+Latest star snapshot time: `2026-09-10T17:44:29+08:00`.
 
 ## 安装 / Install
 

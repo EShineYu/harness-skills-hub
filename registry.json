@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-06T17:35:28+08:00",
+  "generated_at": "2026-09-10T17:44:29+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8030,6 +8030,120 @@
       "usage_doc": "docs/skills/goreleaser-release-automation.md",
       "status": "official",
       "aliases": ["goreleaser-publishing", "go-release-workflow"]
+    },
+    {
+      "slug": "zustand-state-management",
+      "name": "zustand-state-management",
+      "category": "software-engineering-development",
+      "tags": ["zustand", "react", "state-management", "selectors", "middleware", "persistence"],
+      "source_url": "https://github.com/pmndrs/zustand",
+      "evidence_url": "https://api.github.com/repos/pmndrs/zustand",
+      "stars": 58660,
+      "stars_checked_at": "2026-09-10T17:37:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/zustand-state-management",
+        "claude-code": "~/.claude/skills/zustand-state-management"
+      },
+      "skill_path": "skills/software-engineering-development/zustand-state-management",
+      "usage_doc": "docs/skills/zustand-state-management.md",
+      "status": "official",
+      "aliases": ["zustand-store-review", "react-zustand-state"]
+    },
+    {
+      "slug": "electron-desktop-app-development",
+      "name": "electron-desktop-app-development",
+      "category": "domain-specific",
+      "tags": ["electron", "desktop-app", "ipc", "preload", "security", "packaging"],
+      "source_url": "https://github.com/electron/electron",
+      "evidence_url": "https://api.github.com/repos/electron/electron",
+      "stars": 122973,
+      "stars_checked_at": "2026-09-10T17:44:29+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/electron-desktop-app-development",
+        "claude-code": "~/.claude/skills/electron-desktop-app-development"
+      },
+      "skill_path": "skills/domain-specific/electron-desktop-app-development",
+      "usage_doc": "docs/skills/electron-desktop-app-development.md",
+      "status": "official",
+      "aliases": ["electron-app-development", "electron-security-review"]
+    },
+    {
+      "slug": "dvc-data-versioning",
+      "name": "dvc-data-versioning",
+      "category": "data-ai-ml",
+      "tags": ["dvc", "data-versioning", "mlops", "pipelines", "experiments", "data-remotes"],
+      "source_url": "https://github.com/treeverse/dvc",
+      "evidence_url": "https://api.github.com/repos/treeverse/dvc",
+      "stars": 15867,
+      "stars_checked_at": "2026-09-10T17:37:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dvc-data-versioning",
+        "claude-code": "~/.claude/skills/dvc-data-versioning"
+      },
+      "skill_path": "skills/data-ai-ml/dvc-data-versioning",
+      "usage_doc": "docs/skills/dvc-data-versioning.md",
+      "status": "official",
+      "aliases": ["dvc-pipeline-reproducibility", "data-version-control"]
+    },
+    {
+      "slug": "keda-event-driven-autoscaling",
+      "name": "keda-event-driven-autoscaling",
+      "category": "devops-cloud-sre",
+      "tags": ["keda", "kubernetes", "autoscaling", "event-driven", "scaledobject", "scaledjob"],
+      "source_url": "https://github.com/kedacore/keda",
+      "evidence_url": "https://api.github.com/repos/kedacore/keda",
+      "stars": 10512,
+      "stars_checked_at": "2026-09-10T17:37:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/keda-event-driven-autoscaling",
+        "claude-code": "~/.claude/skills/keda-event-driven-autoscaling"
+      },
+      "skill_path": "skills/devops-cloud-sre/keda-event-driven-autoscaling",
+      "usage_doc": "docs/skills/keda-event-driven-autoscaling.md",
+      "status": "official",
+      "aliases": ["keda-scaling-operations", "event-driven-kubernetes-scaling"]
+    },
+    {
+      "slug": "osquery-endpoint-observability",
+      "name": "osquery-endpoint-observability",
+      "category": "security",
+      "tags": ["osquery", "endpoint-security", "telemetry", "detection-engineering", "query-packs", "fleet"],
+      "source_url": "https://github.com/osquery/osquery",
+      "evidence_url": "https://api.github.com/repos/osquery/osquery",
+      "stars": 23558,
+      "stars_checked_at": "2026-09-10T17:37:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/osquery-endpoint-observability",
+        "claude-code": "~/.claude/skills/osquery-endpoint-observability"
+      },
+      "skill_path": "skills/security/osquery-endpoint-observability",
+      "usage_doc": "docs/skills/osquery-endpoint-observability.md",
+      "status": "official",
+      "aliases": ["osquery-fleet-operations", "endpoint-query-observability"]
+    },
+    {
+      "slug": "changesets-release-versioning",
+      "name": "changesets-release-versioning",
+      "category": "productivity-automation",
+      "tags": ["changesets", "release-automation", "monorepo", "versioning", "publishing", "changelog"],
+      "source_url": "https://github.com/changesets/changesets",
+      "evidence_url": "https://api.github.com/repos/changesets/changesets",
+      "stars": 12380,
+      "stars_checked_at": "2026-09-10T17:37:53+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/changesets-release-versioning",
+        "claude-code": "~/.claude/skills/changesets-release-versioning"
+      },
+      "skill_path": "skills/productivity-automation/changesets-release-versioning",
+      "usage_doc": "docs/skills/changesets-release-versioning.md",
+      "status": "official",
+      "aliases": ["changesets-monorepo-release", "package-versioning-workflow"]
     }
   ]
 }

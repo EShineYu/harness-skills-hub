@@ -297,8 +297,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `keda-event-driven-autoscaling` | `devops-cloud-sre` | 10512 | [中文/English](docs/skills/keda-event-driven-autoscaling.md) |
 | `osquery-endpoint-observability` | `security` | 23558 | [中文/English](docs/skills/osquery-endpoint-observability.md) |
 | `changesets-release-versioning` | `productivity-automation` | 12380 | [中文/English](docs/skills/changesets-release-versioning.md) |
+| `codeql-code-security-analysis` | `security` | 10083 | [中文/English](docs/skills/codeql-code-security-analysis.md) |
+| `openobserve-observability-investigation` | `devops-cloud-sre` | 21765 | [中文/English](docs/skills/openobserve-observability-investigation.md) |
+| `hugo-documentation-site` | `docs-knowledge` | 89810 | [中文/English](docs/skills/hugo-documentation-site.md) |
+| `googletest-cpp-testing` | `testing-qa` | 39519 | [中文/English](docs/skills/googletest-cpp-testing.md) |
 
-Latest star snapshot time: `2026-09-10T17:44:29+08:00`.
+Latest star snapshot time: `2026-09-13T17:40:13+08:00`.
 
 ## 安装 / Install
 
@@ -320,4 +324,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), and [2026-09-04 candidate observation](candidates/2026-09-04.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), and [2026-09-13 candidate observation](candidates/2026-09-13.md).

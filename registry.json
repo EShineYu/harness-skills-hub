@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-10T17:44:29+08:00",
+  "generated_at": "2026-09-13T17:40:13+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8144,6 +8144,82 @@
       "usage_doc": "docs/skills/changesets-release-versioning.md",
       "status": "official",
       "aliases": ["changesets-monorepo-release", "package-versioning-workflow"]
+    },
+    {
+      "slug": "codeql-code-security-analysis",
+      "name": "codeql-code-security-analysis",
+      "category": "security",
+      "tags": ["codeql", "code-scanning", "static-analysis", "vulnerability-detection", "sarif", "ci"],
+      "source_url": "https://github.com/github/codeql",
+      "evidence_url": "https://api.github.com/repos/github/codeql",
+      "stars": 10083,
+      "stars_checked_at": "2026-09-13T17:40:13+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/codeql-code-security-analysis",
+        "claude-code": "~/.claude/skills/codeql-code-security-analysis"
+      },
+      "skill_path": "skills/security/codeql-code-security-analysis",
+      "usage_doc": "docs/skills/codeql-code-security-analysis.md",
+      "status": "official",
+      "aliases": ["codeql-security-scanning", "codeql-code-scanning"]
+    },
+    {
+      "slug": "openobserve-observability-investigation",
+      "name": "openobserve-observability-investigation",
+      "category": "devops-cloud-sre",
+      "tags": ["openobserve", "observability", "logs", "metrics", "traces", "alerts", "slo"],
+      "source_url": "https://github.com/openobserve/openobserve",
+      "evidence_url": "https://api.github.com/repos/openobserve/openobserve",
+      "stars": 21765,
+      "stars_checked_at": "2026-09-13T17:40:13+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openobserve-observability-investigation",
+        "claude-code": "~/.claude/skills/openobserve-observability-investigation"
+      },
+      "skill_path": "skills/devops-cloud-sre/openobserve-observability-investigation",
+      "usage_doc": "docs/skills/openobserve-observability-investigation.md",
+      "status": "official",
+      "aliases": ["openobserve-incident-investigation", "openobserve-telemetry-operations"]
+    },
+    {
+      "slug": "hugo-documentation-site",
+      "name": "hugo-documentation-site",
+      "category": "docs-knowledge",
+      "tags": ["hugo", "documentation", "static-site", "markdown", "templates", "multilingual"],
+      "source_url": "https://github.com/gohugoio/hugo",
+      "evidence_url": "https://api.github.com/repos/gohugoio/hugo",
+      "stars": 89810,
+      "stars_checked_at": "2026-09-13T17:40:13+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/hugo-documentation-site",
+        "claude-code": "~/.claude/skills/hugo-documentation-site"
+      },
+      "skill_path": "skills/docs-knowledge/hugo-documentation-site",
+      "usage_doc": "docs/skills/hugo-documentation-site.md",
+      "status": "official",
+      "aliases": ["hugo-docs-site", "hugo-content-site-maintenance"]
+    },
+    {
+      "slug": "googletest-cpp-testing",
+      "name": "googletest-cpp-testing",
+      "category": "testing-qa",
+      "tags": ["googletest", "googlemock", "cpp", "unit-testing", "integration-testing", "cmake", "ctest"],
+      "source_url": "https://github.com/google/googletest",
+      "evidence_url": "https://api.github.com/repos/google/googletest",
+      "stars": 39519,
+      "stars_checked_at": "2026-09-13T17:40:13+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/googletest-cpp-testing",
+        "claude-code": "~/.claude/skills/googletest-cpp-testing"
+      },
+      "skill_path": "skills/testing-qa/googletest-cpp-testing",
+      "usage_doc": "docs/skills/googletest-cpp-testing.md",
+      "status": "official",
+      "aliases": ["googletest-unit-testing", "gtest-gmock-testing"]
     }
   ]
 }

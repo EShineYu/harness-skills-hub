@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-13T17:40:13+08:00",
+  "generated_at": "2026-09-14T17:40:30+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8220,6 +8220,101 @@
       "usage_doc": "docs/skills/googletest-cpp-testing.md",
       "status": "official",
       "aliases": ["googletest-unit-testing", "gtest-gmock-testing"]
+    },
+    {
+      "slug": "envoy-proxy-configuration-review",
+      "name": "envoy-proxy-configuration-review",
+      "category": "devops-cloud-sre",
+      "tags": ["envoy", "proxy", "routing", "xds", "filters", "service-mesh"],
+      "source_url": "https://github.com/envoyproxy/envoy",
+      "evidence_url": "https://api.github.com/repos/envoyproxy/envoy",
+      "stars": 28918,
+      "stars_checked_at": "2026-09-14T17:40:30+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/envoy-proxy-configuration-review",
+        "claude-code": "~/.claude/skills/envoy-proxy-configuration-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/envoy-proxy-configuration-review",
+      "usage_doc": "docs/skills/envoy-proxy-configuration-review.md",
+      "status": "official",
+      "aliases": ["envoy-routing-review", "envoy-service-proxy-operations"]
+    },
+    {
+      "slug": "vscode-extension-development",
+      "name": "vscode-extension-development",
+      "category": "software-engineering-development",
+      "tags": ["vscode", "extension", "extension-host", "webview", "language-server", "marketplace"],
+      "source_url": "https://github.com/microsoft/vscode",
+      "evidence_url": "https://api.github.com/repos/microsoft/vscode",
+      "stars": 192495,
+      "stars_checked_at": "2026-09-14T17:40:30+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vscode-extension-development",
+        "claude-code": "~/.claude/skills/vscode-extension-development"
+      },
+      "skill_path": "skills/software-engineering-development/vscode-extension-development",
+      "usage_doc": "docs/skills/vscode-extension-development.md",
+      "status": "official",
+      "aliases": ["visual-studio-code-extension-development", "vscode-plugin-development"]
+    },
+    {
+      "slug": "tiptap-rich-text-editor-development",
+      "name": "tiptap-rich-text-editor-development",
+      "category": "product-design",
+      "tags": ["tiptap", "rich-text", "editor", "prosemirror", "extensions", "collaboration"],
+      "source_url": "https://github.com/ueberdosis/tiptap",
+      "evidence_url": "https://api.github.com/repos/ueberdosis/tiptap",
+      "stars": 38376,
+      "stars_checked_at": "2026-09-14T17:40:30+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tiptap-rich-text-editor-development",
+        "claude-code": "~/.claude/skills/tiptap-rich-text-editor-development"
+      },
+      "skill_path": "skills/product-design/tiptap-rich-text-editor-development",
+      "usage_doc": "docs/skills/tiptap-rich-text-editor-development.md",
+      "status": "official",
+      "aliases": ["tiptap-editor-development", "rich-text-editor-workflow"]
+    },
+    {
+      "slug": "gemini-cli-agent-workflow",
+      "name": "gemini-cli-agent-workflow",
+      "category": "productivity-automation",
+      "tags": ["gemini-cli", "agent", "gemini-md", "mcp", "automation", "terminal"],
+      "source_url": "https://github.com/google-gemini/gemini-cli",
+      "evidence_url": "https://api.github.com/repos/google-gemini/gemini-cli",
+      "stars": 106970,
+      "stars_checked_at": "2026-09-14T17:40:30+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/gemini-cli-agent-workflow",
+        "claude-code": "~/.claude/skills/gemini-cli-agent-workflow"
+      },
+      "skill_path": "skills/productivity-automation/gemini-cli-agent-workflow",
+      "usage_doc": "docs/skills/gemini-cli-agent-workflow.md",
+      "status": "official",
+      "aliases": ["gemini-cli-automation", "gemini-md-agent-workflow"]
+    },
+    {
+      "slug": "nats-messaging-operations",
+      "name": "nats-messaging-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["nats", "jetstream", "messaging", "subjects", "consumers", "event-driven"],
+      "source_url": "https://github.com/nats-io/nats-server",
+      "evidence_url": "https://api.github.com/repos/nats-io/nats-server",
+      "stars": 20702,
+      "stars_checked_at": "2026-09-14T17:40:30+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nats-messaging-operations",
+        "claude-code": "~/.claude/skills/nats-messaging-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/nats-messaging-operations",
+      "usage_doc": "docs/skills/nats-messaging-operations.md",
+      "status": "official",
+      "aliases": ["nats-jetstream-operations", "nats-event-messaging"]
     }
   ]
 }

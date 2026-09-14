@@ -301,8 +301,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `openobserve-observability-investigation` | `devops-cloud-sre` | 21765 | [中文/English](docs/skills/openobserve-observability-investigation.md) |
 | `hugo-documentation-site` | `docs-knowledge` | 89810 | [中文/English](docs/skills/hugo-documentation-site.md) |
 | `googletest-cpp-testing` | `testing-qa` | 39519 | [中文/English](docs/skills/googletest-cpp-testing.md) |
+| `envoy-proxy-configuration-review` | `devops-cloud-sre` | 28918 | [中文/English](docs/skills/envoy-proxy-configuration-review.md) |
+| `vscode-extension-development` | `software-engineering-development` | 192495 | [中文/English](docs/skills/vscode-extension-development.md) |
+| `tiptap-rich-text-editor-development` | `product-design` | 38376 | [中文/English](docs/skills/tiptap-rich-text-editor-development.md) |
+| `gemini-cli-agent-workflow` | `productivity-automation` | 106970 | [中文/English](docs/skills/gemini-cli-agent-workflow.md) |
+| `nats-messaging-operations` | `devops-cloud-sre` | 20702 | [中文/English](docs/skills/nats-messaging-operations.md) |
 
-Latest star snapshot time: `2026-09-13T17:40:13+08:00`.
+Latest star snapshot time: `2026-09-14T17:40:30+08:00`.
 
 ## 安装 / Install
 
@@ -324,4 +329,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), and [2026-09-13 candidate observation](candidates/2026-09-13.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), and [2026-09-14 candidate observation](candidates/2026-09-14.md).

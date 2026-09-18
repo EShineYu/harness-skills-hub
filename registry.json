@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-14T17:40:30+08:00",
+  "generated_at": "2026-09-18T17:34:58+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8315,6 +8315,120 @@
       "usage_doc": "docs/skills/nats-messaging-operations.md",
       "status": "official",
       "aliases": ["nats-jetstream-operations", "nats-event-messaging"]
+    },
+    {
+      "slug": "aspnet-core-service-development",
+      "name": "aspnet-core-service-development",
+      "category": "domain-specific",
+      "tags": ["aspnet-core", "dotnet", "web-api", "middleware", "dependency-injection", "authentication"],
+      "source_url": "https://github.com/dotnet/aspnetcore",
+      "evidence_url": "https://api.github.com/repos/dotnet/aspnetcore",
+      "stars": 38445,
+      "stars_checked_at": "2026-09-18T17:34:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/aspnet-core-service-development",
+        "claude-code": "~/.claude/skills/aspnet-core-service-development"
+      },
+      "skill_path": "skills/domain-specific/aspnet-core-service-development",
+      "usage_doc": "docs/skills/aspnet-core-service-development.md",
+      "status": "official",
+      "aliases": ["aspnet-service-development", "dotnet-web-api-development"]
+    },
+    {
+      "slug": "gradle-build-automation",
+      "name": "gradle-build-automation",
+      "category": "productivity-automation",
+      "tags": ["gradle", "java", "kotlin", "build", "dependency-management", "ci", "caching"],
+      "source_url": "https://github.com/gradle/gradle",
+      "evidence_url": "https://api.github.com/repos/gradle/gradle",
+      "stars": 18844,
+      "stars_checked_at": "2026-09-18T17:34:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/gradle-build-automation",
+        "claude-code": "~/.claude/skills/gradle-build-automation"
+      },
+      "skill_path": "skills/productivity-automation/gradle-build-automation",
+      "usage_doc": "docs/skills/gradle-build-automation.md",
+      "status": "official",
+      "aliases": ["gradle-build-review", "gradle-ci-automation"]
+    },
+    {
+      "slug": "poetry-python-dependency-management",
+      "name": "poetry-python-dependency-management",
+      "category": "productivity-automation",
+      "tags": ["poetry", "python", "dependencies", "lockfile", "packaging", "virtualenv", "publishing"],
+      "source_url": "https://github.com/python-poetry/poetry",
+      "evidence_url": "https://api.github.com/repos/python-poetry/poetry",
+      "stars": 34304,
+      "stars_checked_at": "2026-09-18T17:34:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/poetry-python-dependency-management",
+        "claude-code": "~/.claude/skills/poetry-python-dependency-management"
+      },
+      "skill_path": "skills/productivity-automation/poetry-python-dependency-management",
+      "usage_doc": "docs/skills/poetry-python-dependency-management.md",
+      "status": "official",
+      "aliases": ["poetry-dependency-management", "poetry-python-packaging"]
+    },
+    {
+      "slug": "apache-arrow-columnar-data-engineering",
+      "name": "apache-arrow-columnar-data-engineering",
+      "category": "data-ai-ml",
+      "tags": ["apache-arrow", "columnar", "schema", "ipc", "parquet", "data-interchange", "zero-copy"],
+      "source_url": "https://github.com/apache/arrow",
+      "evidence_url": "https://api.github.com/repos/apache/arrow",
+      "stars": 17136,
+      "stars_checked_at": "2026-09-18T17:34:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/apache-arrow-columnar-data-engineering",
+        "claude-code": "~/.claude/skills/apache-arrow-columnar-data-engineering"
+      },
+      "skill_path": "skills/data-ai-ml/apache-arrow-columnar-data-engineering",
+      "usage_doc": "docs/skills/apache-arrow-columnar-data-engineering.md",
+      "status": "official",
+      "aliases": ["arrow-columnar-data", "arrow-data-interchange"]
+    },
+    {
+      "slug": "mongodb-document-data-model-review",
+      "name": "mongodb-document-data-model-review",
+      "category": "domain-specific",
+      "tags": ["mongodb", "nosql", "document-model", "indexes", "aggregation", "transactions", "replication"],
+      "source_url": "https://github.com/mongodb/mongo",
+      "evidence_url": "https://api.github.com/repos/mongodb/mongo",
+      "stars": 28566,
+      "stars_checked_at": "2026-09-18T17:34:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mongodb-document-data-model-review",
+        "claude-code": "~/.claude/skills/mongodb-document-data-model-review"
+      },
+      "skill_path": "skills/domain-specific/mongodb-document-data-model-review",
+      "usage_doc": "docs/skills/mongodb-document-data-model-review.md",
+      "status": "official",
+      "aliases": ["mongodb-schema-review", "mongodb-index-and-query-review"]
+    },
+    {
+      "slug": "gitlab-ci-cd-workflow-review",
+      "name": "gitlab-ci-cd-workflow-review",
+      "category": "devops-cloud-sre",
+      "tags": ["gitlab", "ci-cd", "pipelines", "runners", "artifacts", "deployments", "release"],
+      "source_url": "https://github.com/gitlabhq/gitlabhq",
+      "evidence_url": "https://api.github.com/repos/gitlabhq/gitlabhq",
+      "stars": 24544,
+      "stars_checked_at": "2026-09-18T17:34:58+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/gitlab-ci-cd-workflow-review",
+        "claude-code": "~/.claude/skills/gitlab-ci-cd-workflow-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/gitlab-ci-cd-workflow-review",
+      "usage_doc": "docs/skills/gitlab-ci-cd-workflow-review.md",
+      "status": "official",
+      "aliases": ["gitlab-ci-review", "gitlab-pipeline-operations"]
     }
   ]
 }

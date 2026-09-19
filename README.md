@@ -312,8 +312,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `apache-arrow-columnar-data-engineering` | `data-ai-ml` | 17136 | [中文/English](docs/skills/apache-arrow-columnar-data-engineering.md) |
 | `mongodb-document-data-model-review` | `domain-specific` | 28566 | [中文/English](docs/skills/mongodb-document-data-model-review.md) |
 | `gitlab-ci-cd-workflow-review` | `devops-cloud-sre` | 24544 | [中文/English](docs/skills/gitlab-ci-cd-workflow-review.md) |
+| `hoppscotch-api-development` | `testing-qa` | 80353 | [中文/English](docs/skills/hoppscotch-api-development.md) |
+| `gitea-code-hosting-operations` | `domain-specific` | 58069 | [中文/English](docs/skills/gitea-code-hosting-operations.md) |
+| `kestra-workflow-orchestration` | `devops-cloud-sre` | 28167 | [中文/English](docs/skills/kestra-workflow-orchestration.md) |
+| `catch2-cpp-testing` | `testing-qa` | 21487 | [中文/English](docs/skills/catch2-cpp-testing.md) |
+| `tesseract-ocr-document-processing` | `data-ai-ml` | 76569 | [中文/English](docs/skills/tesseract-ocr-document-processing.md) |
+| `openbb-financial-data-analysis` | `domain-specific` | 73229 | [中文/English](docs/skills/openbb-financial-data-analysis.md) |
 
-Latest star snapshot time: `2026-09-18T17:34:58+08:00`.
+Latest star snapshot time: `2026-09-19T17:38:03+08:00`.
 
 ## 安装 / Install
 
@@ -333,6 +339,6 @@ The machine-readable index lives in [registry.json](registry.json).
 
 未达 10K stars 门槛的候选仅记录在观察区，不能作为正式可安装 skill。
 
-Candidates below the 10K-star threshold are recorded only for observation and are not installable skills.
+Candidates below the 10K-star threshold or otherwise unsuitable as active sources are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), and [2026-09-18 candidate observation](candidates/2026-09-18.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), and [2026-09-19 candidate observation](candidates/2026-09-19.md).

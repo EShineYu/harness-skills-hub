@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-18T17:34:58+08:00",
+  "generated_at": "2026-09-19T17:38:03+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8429,6 +8429,120 @@
       "usage_doc": "docs/skills/gitlab-ci-cd-workflow-review.md",
       "status": "official",
       "aliases": ["gitlab-ci-review", "gitlab-pipeline-operations"]
+    },
+    {
+      "slug": "hoppscotch-api-development",
+      "name": "hoppscotch-api-development",
+      "category": "testing-qa",
+      "tags": ["hoppscotch", "api", "rest", "graphql", "websocket", "collections", "contract-testing"],
+      "source_url": "https://github.com/hoppscotch/hoppscotch",
+      "evidence_url": "https://api.github.com/repos/hoppscotch/hoppscotch",
+      "stars": 80353,
+      "stars_checked_at": "2026-09-19T17:34:08+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/hoppscotch-api-development",
+        "claude-code": "~/.claude/skills/hoppscotch-api-development"
+      },
+      "skill_path": "skills/testing-qa/hoppscotch-api-development",
+      "usage_doc": "docs/skills/hoppscotch-api-development.md",
+      "status": "official",
+      "aliases": ["hoppscotch-api-testing", "hoppscotch-collections"]
+    },
+    {
+      "slug": "gitea-code-hosting-operations",
+      "name": "gitea-code-hosting-operations",
+      "category": "domain-specific",
+      "tags": ["gitea", "git", "self-hosted", "actions", "runners", "packages", "webhooks"],
+      "source_url": "https://github.com/go-gitea/gitea",
+      "evidence_url": "https://api.github.com/repos/go-gitea/gitea",
+      "stars": 58069,
+      "stars_checked_at": "2026-09-19T17:34:08+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/gitea-code-hosting-operations",
+        "claude-code": "~/.claude/skills/gitea-code-hosting-operations"
+      },
+      "skill_path": "skills/domain-specific/gitea-code-hosting-operations",
+      "usage_doc": "docs/skills/gitea-code-hosting-operations.md",
+      "status": "official",
+      "aliases": ["gitea-git-hosting", "gitea-actions-operations"]
+    },
+    {
+      "slug": "kestra-workflow-orchestration",
+      "name": "kestra-workflow-orchestration",
+      "category": "devops-cloud-sre",
+      "tags": ["kestra", "workflow", "orchestration", "event-driven", "scheduling", "retries", "workers"],
+      "source_url": "https://github.com/kestra-io/kestra",
+      "evidence_url": "https://api.github.com/repos/kestra-io/kestra",
+      "stars": 28167,
+      "stars_checked_at": "2026-09-19T17:38:03+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kestra-workflow-orchestration",
+        "claude-code": "~/.claude/skills/kestra-workflow-orchestration"
+      },
+      "skill_path": "skills/devops-cloud-sre/kestra-workflow-orchestration",
+      "usage_doc": "docs/skills/kestra-workflow-orchestration.md",
+      "status": "official",
+      "aliases": ["kestra-workflow-review", "kestra-event-orchestration"]
+    },
+    {
+      "slug": "catch2-cpp-testing",
+      "name": "catch2-cpp-testing",
+      "category": "testing-qa",
+      "tags": ["catch2", "cpp", "c++", "unit-testing", "bdd", "property-testing", "benchmark"],
+      "source_url": "https://github.com/catchorg/Catch2",
+      "evidence_url": "https://api.github.com/repos/catchorg/Catch2",
+      "stars": 21487,
+      "stars_checked_at": "2026-09-19T17:34:08+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/catch2-cpp-testing",
+        "claude-code": "~/.claude/skills/catch2-cpp-testing"
+      },
+      "skill_path": "skills/testing-qa/catch2-cpp-testing",
+      "usage_doc": "docs/skills/catch2-cpp-testing.md",
+      "status": "official",
+      "aliases": ["catch2-testing", "catch2-unit-testing"]
+    },
+    {
+      "slug": "tesseract-ocr-document-processing",
+      "name": "tesseract-ocr-document-processing",
+      "category": "data-ai-ml",
+      "tags": ["tesseract", "ocr", "document-processing", "computer-vision", "text-extraction", "layout"],
+      "source_url": "https://github.com/tesseract-ocr/tesseract",
+      "evidence_url": "https://api.github.com/repos/tesseract-ocr/tesseract",
+      "stars": 76569,
+      "stars_checked_at": "2026-09-19T17:34:08+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tesseract-ocr-document-processing",
+        "claude-code": "~/.claude/skills/tesseract-ocr-document-processing"
+      },
+      "skill_path": "skills/data-ai-ml/tesseract-ocr-document-processing",
+      "usage_doc": "docs/skills/tesseract-ocr-document-processing.md",
+      "status": "official",
+      "aliases": ["tesseract-ocr-pipeline", "ocr-document-extraction"]
+    },
+    {
+      "slug": "openbb-financial-data-analysis",
+      "name": "openbb-financial-data-analysis",
+      "category": "domain-specific",
+      "tags": ["openbb", "finance", "market-data", "time-series", "research", "providers", "backtesting"],
+      "source_url": "https://github.com/OpenBB-finance/OpenBB",
+      "evidence_url": "https://api.github.com/repos/OpenBB-finance/OpenBB",
+      "stars": 73229,
+      "stars_checked_at": "2026-09-19T17:34:08+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openbb-financial-data-analysis",
+        "claude-code": "~/.claude/skills/openbb-financial-data-analysis"
+      },
+      "skill_path": "skills/domain-specific/openbb-financial-data-analysis",
+      "usage_doc": "docs/skills/openbb-financial-data-analysis.md",
+      "status": "official",
+      "aliases": ["openbb-market-data", "openbb-research-workflow"]
     }
   ]
 }

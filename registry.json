@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-19T17:38:03+08:00",
+  "generated_at": "2026-09-20T17:34:25+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8543,6 +8543,139 @@
       "usage_doc": "docs/skills/openbb-financial-data-analysis.md",
       "status": "official",
       "aliases": ["openbb-market-data", "openbb-research-workflow"]
+    },
+    {
+      "slug": "traefik-edge-routing-operations",
+      "name": "traefik-edge-routing-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["traefik", "reverse-proxy", "routing", "middleware", "tls", "ingress", "observability"],
+      "source_url": "https://github.com/traefik/traefik",
+      "evidence_url": "https://api.github.com/repos/traefik/traefik",
+      "stars": 64904,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/traefik-edge-routing-operations",
+        "claude-code": "~/.claude/skills/traefik-edge-routing-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/traefik-edge-routing-operations",
+      "usage_doc": "docs/skills/traefik-edge-routing-operations.md",
+      "status": "official",
+      "aliases": ["traefik-routing-review", "traefik-proxy-operations"]
+    },
+    {
+      "slug": "etcd-distributed-key-value-operations",
+      "name": "etcd-distributed-key-value-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["etcd", "distributed-systems", "consensus", "leases", "watches", "backup", "raft"],
+      "source_url": "https://github.com/etcd-io/etcd",
+      "evidence_url": "https://api.github.com/repos/etcd-io/etcd",
+      "stars": 52282,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/etcd-distributed-key-value-operations",
+        "claude-code": "~/.claude/skills/etcd-distributed-key-value-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/etcd-distributed-key-value-operations",
+      "usage_doc": "docs/skills/etcd-distributed-key-value-operations.md",
+      "status": "official",
+      "aliases": ["etcd-cluster-operations", "etcd-consistency-review"]
+    },
+    {
+      "slug": "rclone-cloud-data-sync",
+      "name": "rclone-cloud-data-sync",
+      "category": "devops-cloud-sre",
+      "tags": ["rclone", "cloud-storage", "sync", "backup", "encryption", "transfers", "mounts"],
+      "source_url": "https://github.com/rclone/rclone",
+      "evidence_url": "https://api.github.com/repos/rclone/rclone",
+      "stars": 59853,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/rclone-cloud-data-sync",
+        "claude-code": "~/.claude/skills/rclone-cloud-data-sync"
+      },
+      "skill_path": "skills/devops-cloud-sre/rclone-cloud-data-sync",
+      "usage_doc": "docs/skills/rclone-cloud-data-sync.md",
+      "status": "official",
+      "aliases": ["rclone-backup-operations", "cloud-storage-sync"]
+    },
+    {
+      "slug": "podman-container-operations",
+      "name": "podman-container-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["podman", "containers", "rootless", "oci", "pods", "quadlet", "systemd"],
+      "source_url": "https://github.com/podman-container-tools/podman",
+      "evidence_url": "https://api.github.com/repos/podman-container-tools/podman",
+      "stars": 32898,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/podman-container-operations",
+        "claude-code": "~/.claude/skills/podman-container-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/podman-container-operations",
+      "usage_doc": "docs/skills/podman-container-operations.md",
+      "status": "official",
+      "aliases": ["podman-rootless-containers", "podman-ops"]
+    },
+    {
+      "slug": "influxdb-timeseries-engineering",
+      "name": "influxdb-timeseries-engineering",
+      "category": "data-ai-ml",
+      "tags": ["influxdb", "time-series", "metrics", "schema", "flux", "sql", "retention"],
+      "source_url": "https://github.com/influxdata/influxdb",
+      "evidence_url": "https://api.github.com/repos/influxdata/influxdb",
+      "stars": 31747,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/influxdb-timeseries-engineering",
+        "claude-code": "~/.claude/skills/influxdb-timeseries-engineering"
+      },
+      "skill_path": "skills/data-ai-ml/influxdb-timeseries-engineering",
+      "usage_doc": "docs/skills/influxdb-timeseries-engineering.md",
+      "status": "official",
+      "aliases": ["influxdb-schema-review", "influxdb-observability"]
+    },
+    {
+      "slug": "cockroachdb-distributed-sql-design",
+      "name": "cockroachdb-distributed-sql-design",
+      "category": "domain-specific",
+      "tags": ["cockroachdb", "distributed-sql", "transactions", "multi-region", "schema", "migrations", "failover"],
+      "source_url": "https://github.com/cockroachdb/cockroach",
+      "evidence_url": "https://api.github.com/repos/cockroachdb/cockroach",
+      "stars": 32476,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/cockroachdb-distributed-sql-design",
+        "claude-code": "~/.claude/skills/cockroachdb-distributed-sql-design"
+      },
+      "skill_path": "skills/domain-specific/cockroachdb-distributed-sql-design",
+      "usage_doc": "docs/skills/cockroachdb-distributed-sql-design.md",
+      "status": "official",
+      "aliases": ["cockroachdb-schema-review", "distributed-sql-design"]
+    },
+    {
+      "slug": "metabase-analytics-dashboard-development",
+      "name": "metabase-analytics-dashboard-development",
+      "category": "data-ai-ml",
+      "tags": ["metabase", "analytics", "dashboards", "sql", "metrics", "permissions", "embedding"],
+      "source_url": "https://github.com/metabase/metabase",
+      "evidence_url": "https://api.github.com/repos/metabase/metabase",
+      "stars": 49340,
+      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/metabase-analytics-dashboard-development",
+        "claude-code": "~/.claude/skills/metabase-analytics-dashboard-development"
+      },
+      "skill_path": "skills/data-ai-ml/metabase-analytics-dashboard-development",
+      "usage_doc": "docs/skills/metabase-analytics-dashboard-development.md",
+      "status": "official",
+      "aliases": ["metabase-dashboard-review", "metabase-analytics-workflow"]
     }
   ]
 }

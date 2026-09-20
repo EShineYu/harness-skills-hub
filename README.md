@@ -318,8 +318,15 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `catch2-cpp-testing` | `testing-qa` | 21487 | [中文/English](docs/skills/catch2-cpp-testing.md) |
 | `tesseract-ocr-document-processing` | `data-ai-ml` | 76569 | [中文/English](docs/skills/tesseract-ocr-document-processing.md) |
 | `openbb-financial-data-analysis` | `domain-specific` | 73229 | [中文/English](docs/skills/openbb-financial-data-analysis.md) |
+| `traefik-edge-routing-operations` | `devops-cloud-sre` | 64904 | [中文/English](docs/skills/traefik-edge-routing-operations.md) |
+| `etcd-distributed-key-value-operations` | `devops-cloud-sre` | 52282 | [中文/English](docs/skills/etcd-distributed-key-value-operations.md) |
+| `rclone-cloud-data-sync` | `devops-cloud-sre` | 59853 | [中文/English](docs/skills/rclone-cloud-data-sync.md) |
+| `podman-container-operations` | `devops-cloud-sre` | 32898 | [中文/English](docs/skills/podman-container-operations.md) |
+| `influxdb-timeseries-engineering` | `data-ai-ml` | 31747 | [中文/English](docs/skills/influxdb-timeseries-engineering.md) |
+| `cockroachdb-distributed-sql-design` | `domain-specific` | 32476 | [中文/English](docs/skills/cockroachdb-distributed-sql-design.md) |
+| `metabase-analytics-dashboard-development` | `data-ai-ml` | 49340 | [中文/English](docs/skills/metabase-analytics-dashboard-development.md) |
 
-Latest star snapshot time: `2026-09-19T17:38:03+08:00`.
+Latest star snapshot time: `2026-09-20T17:34:25+08:00`.
 
 ## 安装 / Install
 

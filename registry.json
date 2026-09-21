@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-20T17:34:25+08:00",
+  "generated_at": "2026-09-21T17:35:47+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8676,6 +8676,101 @@
       "usage_doc": "docs/skills/metabase-analytics-dashboard-development.md",
       "status": "official",
       "aliases": ["metabase-dashboard-review", "metabase-analytics-workflow"]
+    },
+    {
+      "slug": "milvus-vector-database-operations",
+      "name": "milvus-vector-database-operations",
+      "category": "data-ai-ml",
+      "tags": ["milvus", "vector-database", "ann", "hybrid-search", "indexes", "ingestion", "tenancy"],
+      "source_url": "https://github.com/milvus-io/milvus",
+      "evidence_url": "https://api.github.com/repos/milvus-io/milvus",
+      "stars": 46187,
+      "stars_checked_at": "2026-09-21T17:35:47+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/milvus-vector-database-operations",
+        "claude-code": "~/.claude/skills/milvus-vector-database-operations"
+      },
+      "skill_path": "skills/data-ai-ml/milvus-vector-database-operations",
+      "usage_doc": "docs/skills/milvus-vector-database-operations.md",
+      "status": "official",
+      "aliases": ["milvus-index-review", "milvus-hybrid-search"]
+    },
+    {
+      "slug": "infisical-secret-management",
+      "name": "infisical-secret-management",
+      "category": "security",
+      "tags": ["infisical", "secrets", "machine-identities", "access-control", "rotation", "secret-sync", "audit"],
+      "source_url": "https://github.com/Infisical/infisical",
+      "evidence_url": "https://api.github.com/repos/Infisical/infisical",
+      "stars": 29350,
+      "stars_checked_at": "2026-09-21T17:35:47+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/infisical-secret-management",
+        "claude-code": "~/.claude/skills/infisical-secret-management"
+      },
+      "skill_path": "skills/security/infisical-secret-management",
+      "usage_doc": "docs/skills/infisical-secret-management.md",
+      "status": "official",
+      "aliases": ["infisical-secrets-operations", "infisical-machine-identity"]
+    },
+    {
+      "slug": "nomad-workload-orchestration",
+      "name": "nomad-workload-orchestration",
+      "category": "devops-cloud-sre",
+      "tags": ["nomad", "orchestration", "scheduling", "task-groups", "deployments", "consul", "multi-region"],
+      "source_url": "https://github.com/hashicorp/nomad",
+      "evidence_url": "https://api.github.com/repos/hashicorp/nomad",
+      "stars": 16959,
+      "stars_checked_at": "2026-09-21T17:35:47+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nomad-workload-orchestration",
+        "claude-code": "~/.claude/skills/nomad-workload-orchestration"
+      },
+      "skill_path": "skills/devops-cloud-sre/nomad-workload-orchestration",
+      "usage_doc": "docs/skills/nomad-workload-orchestration.md",
+      "status": "official",
+      "aliases": ["nomad-job-review", "nomad-deployment-operations"]
+    },
+    {
+      "slug": "jq-json-data-transformation",
+      "name": "jq-json-data-transformation",
+      "category": "productivity-automation",
+      "tags": ["jq", "json", "cli", "data-transformation", "automation", "api", "ci"],
+      "source_url": "https://github.com/jqlang/jq",
+      "evidence_url": "https://api.github.com/repos/jqlang/jq",
+      "stars": 35651,
+      "stars_checked_at": "2026-09-21T17:35:47+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/jq-json-data-transformation",
+        "claude-code": "~/.claude/skills/jq-json-data-transformation"
+      },
+      "skill_path": "skills/productivity-automation/jq-json-data-transformation",
+      "usage_doc": "docs/skills/jq-json-data-transformation.md",
+      "status": "official",
+      "aliases": ["jq-json-review", "jq-automation-workflow"]
+    },
+    {
+      "slug": "payload-nextjs-cms-development",
+      "name": "payload-nextjs-cms-development",
+      "category": "domain-specific",
+      "tags": ["payload", "nextjs", "cms", "collections", "access-control", "hooks", "migrations"],
+      "source_url": "https://github.com/payloadcms/payload",
+      "evidence_url": "https://api.github.com/repos/payloadcms/payload",
+      "stars": 44854,
+      "stars_checked_at": "2026-09-21T17:35:47+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/payload-nextjs-cms-development",
+        "claude-code": "~/.claude/skills/payload-nextjs-cms-development"
+      },
+      "skill_path": "skills/domain-specific/payload-nextjs-cms-development",
+      "usage_doc": "docs/skills/payload-nextjs-cms-development.md",
+      "status": "official",
+      "aliases": ["payload-cms-development", "payload-access-control-review"]
     }
   ]
 }

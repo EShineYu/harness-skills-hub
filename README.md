@@ -325,8 +325,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `influxdb-timeseries-engineering` | `data-ai-ml` | 31747 | [中文/English](docs/skills/influxdb-timeseries-engineering.md) |
 | `cockroachdb-distributed-sql-design` | `domain-specific` | 32476 | [中文/English](docs/skills/cockroachdb-distributed-sql-design.md) |
 | `metabase-analytics-dashboard-development` | `data-ai-ml` | 49340 | [中文/English](docs/skills/metabase-analytics-dashboard-development.md) |
+| `milvus-vector-database-operations` | `data-ai-ml` | 46187 | [中文/English](docs/skills/milvus-vector-database-operations.md) |
+| `infisical-secret-management` | `security` | 29350 | [中文/English](docs/skills/infisical-secret-management.md) |
+| `nomad-workload-orchestration` | `devops-cloud-sre` | 16959 | [中文/English](docs/skills/nomad-workload-orchestration.md) |
+| `jq-json-data-transformation` | `productivity-automation` | 35651 | [中文/English](docs/skills/jq-json-data-transformation.md) |
+| `payload-nextjs-cms-development` | `domain-specific` | 44854 | [中文/English](docs/skills/payload-nextjs-cms-development.md) |
 
-Latest star snapshot time: `2026-09-20T17:34:25+08:00`.
+Latest star snapshot time: `2026-09-21T17:35:47+08:00`.
 
 ## 安装 / Install
 

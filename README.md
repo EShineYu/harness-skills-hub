@@ -330,8 +330,16 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `nomad-workload-orchestration` | `devops-cloud-sre` | 16959 | [中文/English](docs/skills/nomad-workload-orchestration.md) |
 | `jq-json-data-transformation` | `productivity-automation` | 35651 | [中文/English](docs/skills/jq-json-data-transformation.md) |
 | `payload-nextjs-cms-development` | `domain-specific` | 44854 | [中文/English](docs/skills/payload-nextjs-cms-development.md) |
+| `argo-workflows-pipeline-orchestration` | `devops-cloud-sre` | 17000 | [中文/English](docs/skills/argo-workflows-pipeline-orchestration.md) |
+| `mkdocs-material-documentation` | `docs-knowledge` | 27494 | [中文/English](docs/skills/mkdocs-material-documentation.md) |
+| `yq-yaml-data-transformation` | `productivity-automation` | 16000 | [中文/English](docs/skills/yq-yaml-data-transformation.md) |
+| `mocha-javascript-testing` | `testing-qa` | 22897 | [中文/English](docs/skills/mocha-javascript-testing.md) |
+| `llama-cpp-local-inference` | `data-ai-ml` | 129317 | [中文/English](docs/skills/llama-cpp-local-inference.md) |
+| `cline-agent-workflow` | `software-engineering-development` | 69154 | [中文/English](docs/skills/cline-agent-workflow.md) |
+| `kind-kubernetes-cluster-testing` | `devops-cloud-sre` | 15502 | [中文/English](docs/skills/kind-kubernetes-cluster-testing.md) |
+| `nushell-shell-automation` | `productivity-automation` | 40556 | [中文/English](docs/skills/nushell-shell-automation.md) |
 
-Latest star snapshot time: `2026-09-21T17:35:47+08:00`.
+Latest star snapshot time: `2026-09-24T01:02:56+08:00`.
 
 ## 安装 / Install
 
@@ -353,4 +361,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold or otherwise unsuitable as active sources are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), and [2026-09-19 candidate observation](candidates/2026-09-19.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), and [2026-09-24 candidate observation](candidates/2026-09-24.md).

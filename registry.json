@@ -8771,6 +8771,158 @@
       "usage_doc": "docs/skills/payload-nextjs-cms-development.md",
       "status": "official",
       "aliases": ["payload-cms-development", "payload-access-control-review"]
+    },
+    {
+      "slug": "argo-workflows-pipeline-orchestration",
+      "name": "argo-workflows-pipeline-orchestration",
+      "category": "devops-cloud-sre",
+      "tags": ["argo-workflows", "kubernetes", "workflow", "dag", "pipelines", "artifacts", "ci-cd"],
+      "source_url": "https://github.com/argoproj/argo-workflows",
+      "evidence_url": "https://api.github.com/repos/argoproj/argo-workflows",
+      "stars": 17000,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/argo-workflows-pipeline-orchestration",
+        "claude-code": "~/.claude/skills/argo-workflows-pipeline-orchestration"
+      },
+      "skill_path": "skills/devops-cloud-sre/argo-workflows-pipeline-orchestration",
+      "usage_doc": "docs/skills/argo-workflows-pipeline-orchestration.md",
+      "status": "official",
+      "aliases": ["argo-workflows-review", "argo-kubernetes-pipelines"]
+    },
+    {
+      "slug": "mkdocs-material-documentation",
+      "name": "mkdocs-material-documentation",
+      "category": "docs-knowledge",
+      "tags": ["mkdocs", "material", "documentation", "markdown", "static-site", "search", "publishing"],
+      "source_url": "https://github.com/squidfunk/mkdocs-material",
+      "evidence_url": "https://api.github.com/repos/squidfunk/mkdocs-material",
+      "stars": 27494,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mkdocs-material-documentation",
+        "claude-code": "~/.claude/skills/mkdocs-material-documentation"
+      },
+      "skill_path": "skills/docs-knowledge/mkdocs-material-documentation",
+      "usage_doc": "docs/skills/mkdocs-material-documentation.md",
+      "status": "official",
+      "aliases": ["mkdocs-material-site", "material-docs-publishing"]
+    },
+    {
+      "slug": "yq-yaml-data-transformation",
+      "name": "yq-yaml-data-transformation",
+      "category": "productivity-automation",
+      "tags": ["yq", "yaml", "json", "xml", "cli", "data-transformation", "ci"],
+      "source_url": "https://github.com/mikefarah/yq",
+      "evidence_url": "https://api.github.com/repos/mikefarah/yq",
+      "stars": 16000,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/yq-yaml-data-transformation",
+        "claude-code": "~/.claude/skills/yq-yaml-data-transformation"
+      },
+      "skill_path": "skills/productivity-automation/yq-yaml-data-transformation",
+      "usage_doc": "docs/skills/yq-yaml-data-transformation.md",
+      "status": "official",
+      "aliases": ["yq-config-transformation", "yq-yaml-review"]
+    },
+    {
+      "slug": "mocha-javascript-testing",
+      "name": "mocha-javascript-testing",
+      "category": "testing-qa",
+      "tags": ["mocha", "javascript", "nodejs", "browser-testing", "async", "fixtures", "coverage"],
+      "source_url": "https://github.com/mochajs/mocha",
+      "evidence_url": "https://api.github.com/repos/mochajs/mocha",
+      "stars": 22897,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mocha-javascript-testing",
+        "claude-code": "~/.claude/skills/mocha-javascript-testing"
+      },
+      "skill_path": "skills/testing-qa/mocha-javascript-testing",
+      "usage_doc": "docs/skills/mocha-javascript-testing.md",
+      "status": "official",
+      "aliases": ["mocha-test-review", "mocha-async-testing"]
+    },
+    {
+      "slug": "llama-cpp-local-inference",
+      "name": "llama-cpp-local-inference",
+      "category": "data-ai-ml",
+      "tags": ["llama-cpp", "gguf", "llm", "vlm", "quantization", "inference", "llama-server"],
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "evidence_url": "https://api.github.com/repos/ggml-org/llama.cpp",
+      "stars": 129317,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/llama-cpp-local-inference",
+        "claude-code": "~/.claude/skills/llama-cpp-local-inference"
+      },
+      "skill_path": "skills/data-ai-ml/llama-cpp-local-inference",
+      "usage_doc": "docs/skills/llama-cpp-local-inference.md",
+      "status": "official",
+      "aliases": ["llama-cpp-inference", "gguf-local-serving"]
+    },
+    {
+      "slug": "cline-agent-workflow",
+      "name": "cline-agent-workflow",
+      "category": "software-engineering-development",
+      "tags": ["cline", "coding-agent", "ide", "cli", "mcp", "headless", "project-rules"],
+      "source_url": "https://github.com/cline/cline",
+      "evidence_url": "https://api.github.com/repos/cline/cline",
+      "stars": 69154,
+      "stars_checked_at": "2026-09-24T01:02:56+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/cline-agent-workflow",
+        "claude-code": "~/.claude/skills/cline-agent-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/cline-agent-workflow",
+      "usage_doc": "docs/skills/cline-agent-workflow.md",
+      "status": "official",
+      "aliases": ["cline-coding-agent", "cline-mcp-workflow"]
+    },
+    {
+      "slug": "kind-kubernetes-cluster-testing",
+      "name": "kind-kubernetes-cluster-testing",
+      "category": "devops-cloud-sre",
+      "tags": ["kind", "kubernetes", "docker", "ci", "integration-testing", "clusters", "containers"],
+      "source_url": "https://github.com/kubernetes-sigs/kind",
+      "evidence_url": "https://api.github.com/repos/kubernetes-sigs/kind",
+      "stars": 15502,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kind-kubernetes-cluster-testing",
+        "claude-code": "~/.claude/skills/kind-kubernetes-cluster-testing"
+      },
+      "skill_path": "skills/devops-cloud-sre/kind-kubernetes-cluster-testing",
+      "usage_doc": "docs/skills/kind-kubernetes-cluster-testing.md",
+      "status": "official",
+      "aliases": ["kind-ci-clusters", "kind-integration-testing"]
+    },
+    {
+      "slug": "nushell-shell-automation",
+      "name": "nushell-shell-automation",
+      "category": "productivity-automation",
+      "tags": ["nushell", "shell", "pipelines", "structured-data", "cross-platform", "modules", "automation"],
+      "source_url": "https://github.com/nushell/nushell",
+      "evidence_url": "https://api.github.com/repos/nushell/nushell",
+      "stars": 40556,
+      "stars_checked_at": "2026-09-24T01:00:59+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/nushell-shell-automation",
+        "claude-code": "~/.claude/skills/nushell-shell-automation"
+      },
+      "skill_path": "skills/productivity-automation/nushell-shell-automation",
+      "usage_doc": "docs/skills/nushell-shell-automation.md",
+      "status": "official",
+      "aliases": ["nushell-data-pipelines", "nu-shell-scripting"]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-21T17:35:47+08:00",
+  "generated_at": "2026-09-25T17:36:36+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8923,6 +8923,63 @@
       "usage_doc": "docs/skills/nushell-shell-automation.md",
       "status": "official",
       "aliases": ["nushell-data-pipelines", "nu-shell-scripting"]
+    },
+    {
+      "slug": "tokio-async-rust-development",
+      "name": "tokio-async-rust-development",
+      "category": "software-engineering-development",
+      "tags": ["rust", "tokio", "async", "concurrency", "tasks", "cancellation", "backpressure"],
+      "source_url": "https://github.com/tokio-rs/tokio",
+      "evidence_url": "https://api.github.com/repos/tokio-rs/tokio",
+      "stars": 33232,
+      "stars_checked_at": "2026-09-25T17:36:36+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tokio-async-rust-development",
+        "claude-code": "~/.claude/skills/tokio-async-rust-development"
+      },
+      "skill_path": "skills/software-engineering-development/tokio-async-rust-development",
+      "usage_doc": "docs/skills/tokio-async-rust-development.md",
+      "status": "official",
+      "aliases": ["tokio-rust-async", "tokio-concurrency-review"]
+    },
+    {
+      "slug": "actix-web-service-development",
+      "name": "actix-web-service-development",
+      "category": "software-engineering-development",
+      "tags": ["rust", "actix-web", "http", "api", "middleware", "extractors", "routing"],
+      "source_url": "https://github.com/actix/actix-web",
+      "evidence_url": "https://api.github.com/repos/actix/actix-web",
+      "stars": 24843,
+      "stars_checked_at": "2026-09-25T17:36:36+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/actix-web-service-development",
+        "claude-code": "~/.claude/skills/actix-web-service-development"
+      },
+      "skill_path": "skills/software-engineering-development/actix-web-service-development",
+      "usage_doc": "docs/skills/actix-web-service-development.md",
+      "status": "official",
+      "aliases": ["actix-web-api-development", "actix-http-service-review"]
+    },
+    {
+      "slug": "kotlin-application-development",
+      "name": "kotlin-application-development",
+      "category": "software-engineering-development",
+      "tags": ["kotlin", "jvm", "coroutines", "null-safety", "gradle", "java-interop", "testing"],
+      "source_url": "https://github.com/JetBrains/kotlin",
+      "evidence_url": "https://api.github.com/repos/JetBrains/kotlin",
+      "stars": 53456,
+      "stars_checked_at": "2026-09-25T17:36:36+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kotlin-application-development",
+        "claude-code": "~/.claude/skills/kotlin-application-development"
+      },
+      "skill_path": "skills/software-engineering-development/kotlin-application-development",
+      "usage_doc": "docs/skills/kotlin-application-development.md",
+      "status": "official",
+      "aliases": ["kotlin-service-development", "kotlin-coroutines-review"]
     }
   ]
 }

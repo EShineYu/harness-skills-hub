@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-25T17:36:36+08:00",
+  "generated_at": "2026-09-26T17:37:09+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -8980,6 +8980,63 @@
       "usage_doc": "docs/skills/kotlin-application-development.md",
       "status": "official",
       "aliases": ["kotlin-service-development", "kotlin-coroutines-review"]
+    },
+    {
+      "slug": "ray-distributed-computing",
+      "name": "ray-distributed-computing",
+      "category": "data-ai-ml",
+      "tags": ["ray", "distributed-computing", "python", "tasks", "actors", "scheduling", "data-pipelines"],
+      "source_url": "https://github.com/ray-project/ray",
+      "evidence_url": "https://api.github.com/repos/ray-project/ray",
+      "stars": 43928,
+      "stars_checked_at": "2026-09-26T17:37:09+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ray-distributed-computing",
+        "claude-code": "~/.claude/skills/ray-distributed-computing"
+      },
+      "skill_path": "skills/data-ai-ml/ray-distributed-computing",
+      "usage_doc": "docs/skills/ray-distributed-computing.md",
+      "status": "official",
+      "aliases": ["ray-python-distributed", "ray-task-actor-review"]
+    },
+    {
+      "slug": "protobuf-schema-evolution-review",
+      "name": "protobuf-schema-evolution-review",
+      "category": "software-engineering-development",
+      "tags": ["protobuf", "protocol-buffers", "schema", "compatibility", "rpc", "api-evolution", "generated-code"],
+      "source_url": "https://github.com/protocolbuffers/protobuf",
+      "evidence_url": "https://api.github.com/repos/protocolbuffers/protobuf",
+      "stars": 72066,
+      "stars_checked_at": "2026-09-26T17:37:09+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/protobuf-schema-evolution-review",
+        "claude-code": "~/.claude/skills/protobuf-schema-evolution-review"
+      },
+      "skill_path": "skills/software-engineering-development/protobuf-schema-evolution-review",
+      "usage_doc": "docs/skills/protobuf-schema-evolution-review.md",
+      "status": "official",
+      "aliases": ["protobuf-compatibility-review", "proto-schema-migration"]
+    },
+    {
+      "slug": "webpack-bundler-configuration",
+      "name": "webpack-bundler-configuration",
+      "category": "software-engineering-development",
+      "tags": ["webpack", "bundler", "javascript", "typescript", "code-splitting", "loaders", "plugins"],
+      "source_url": "https://github.com/webpack/webpack",
+      "evidence_url": "https://api.github.com/repos/webpack/webpack",
+      "stars": 65951,
+      "stars_checked_at": "2026-09-26T17:37:09+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/webpack-bundler-configuration",
+        "claude-code": "~/.claude/skills/webpack-bundler-configuration"
+      },
+      "skill_path": "skills/software-engineering-development/webpack-bundler-configuration",
+      "usage_doc": "docs/skills/webpack-bundler-configuration.md",
+      "status": "official",
+      "aliases": ["webpack-build-review", "webpack-production-bundles"]
     }
   ]
 }

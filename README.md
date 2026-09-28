@@ -344,8 +344,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ray-distributed-computing` | `data-ai-ml` | 43928 | [中文/English](docs/skills/ray-distributed-computing.md) |
 | `protobuf-schema-evolution-review` | `software-engineering-development` | 72066 | [中文/English](docs/skills/protobuf-schema-evolution-review.md) |
 | `webpack-bundler-configuration` | `software-engineering-development` | 65951 | [中文/English](docs/skills/webpack-bundler-configuration.md) |
+| `godot-game-development` | `domain-specific` | 117879 | [中文/English](docs/skills/godot-game-development.md) |
+| `elixir-functional-service-development` | `software-engineering-development` | 26676 | [中文/English](docs/skills/elixir-functional-service-development.md) |
+| `sveltekit-full-stack-development` | `software-engineering-development` | 20829 | [中文/English](docs/skills/sveltekit-full-stack-development.md) |
+| `shellcheck-shell-quality` | `testing-qa` | 40090 | [中文/English](docs/skills/shellcheck-shell-quality.md) |
 
-Latest star snapshot time: `2026-09-26T17:37:09+08:00`.
+Latest star snapshot time: `2026-09-28T14:07:56+08:00`.
 
 ## 安装 / Install
 

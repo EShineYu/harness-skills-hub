@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-26T17:37:09+08:00",
+  "generated_at": "2026-09-28T14:07:56+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9037,6 +9037,82 @@
       "usage_doc": "docs/skills/webpack-bundler-configuration.md",
       "status": "official",
       "aliases": ["webpack-build-review", "webpack-production-bundles"]
+    },
+    {
+      "slug": "godot-game-development",
+      "name": "godot-game-development",
+      "category": "domain-specific",
+      "tags": ["godot", "game-development", "scenes", "nodes", "gdscript", "physics", "export"],
+      "source_url": "https://github.com/godotengine/godot",
+      "evidence_url": "https://api.github.com/repos/godotengine/godot",
+      "stars": 117879,
+      "stars_checked_at": "2026-09-28T14:07:56+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/godot-game-development",
+        "claude-code": "~/.claude/skills/godot-game-development"
+      },
+      "skill_path": "skills/domain-specific/godot-game-development",
+      "usage_doc": "docs/skills/godot-game-development.md",
+      "status": "official",
+      "aliases": ["godot-game-engine-development", "godot-scene-development"]
+    },
+    {
+      "slug": "elixir-functional-service-development",
+      "name": "elixir-functional-service-development",
+      "category": "software-engineering-development",
+      "tags": ["elixir", "otp", "supervision", "genserver", "beam", "functional-programming", "mix"],
+      "source_url": "https://github.com/elixir-lang/elixir",
+      "evidence_url": "https://api.github.com/repos/elixir-lang/elixir",
+      "stars": 26676,
+      "stars_checked_at": "2026-09-28T14:07:56+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/elixir-functional-service-development",
+        "claude-code": "~/.claude/skills/elixir-functional-service-development"
+      },
+      "skill_path": "skills/software-engineering-development/elixir-functional-service-development",
+      "usage_doc": "docs/skills/elixir-functional-service-development.md",
+      "status": "official",
+      "aliases": ["elixir-otp-service-development", "elixir-beam-concurrency"]
+    },
+    {
+      "slug": "sveltekit-full-stack-development",
+      "name": "sveltekit-full-stack-development",
+      "category": "software-engineering-development",
+      "tags": ["sveltekit", "svelte", "ssr", "routing", "load-functions", "form-actions", "adapters"],
+      "source_url": "https://github.com/sveltejs/kit",
+      "evidence_url": "https://api.github.com/repos/sveltejs/kit",
+      "stars": 20829,
+      "stars_checked_at": "2026-09-28T14:07:56+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/sveltekit-full-stack-development",
+        "claude-code": "~/.claude/skills/sveltekit-full-stack-development"
+      },
+      "skill_path": "skills/software-engineering-development/sveltekit-full-stack-development",
+      "usage_doc": "docs/skills/sveltekit-full-stack-development.md",
+      "status": "official",
+      "aliases": ["sveltekit-app-development", "sveltekit-ssr-review"]
+    },
+    {
+      "slug": "shellcheck-shell-quality",
+      "name": "shellcheck-shell-quality",
+      "category": "testing-qa",
+      "tags": ["shellcheck", "bash", "posix-shell", "static-analysis", "quoting", "portability", "security"],
+      "source_url": "https://github.com/koalaman/shellcheck",
+      "evidence_url": "https://api.github.com/repos/koalaman/shellcheck",
+      "stars": 40090,
+      "stars_checked_at": "2026-09-28T14:07:56+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/shellcheck-shell-quality",
+        "claude-code": "~/.claude/skills/shellcheck-shell-quality"
+      },
+      "skill_path": "skills/testing-qa/shellcheck-shell-quality",
+      "usage_doc": "docs/skills/shellcheck-shell-quality.md",
+      "status": "official",
+      "aliases": ["shell-script-quality", "bash-static-analysis"]
     }
   ]
 }

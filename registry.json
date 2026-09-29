@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-28T14:07:56+08:00",
+  "generated_at": "2026-09-29T17:42:21+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9113,6 +9113,63 @@
       "usage_doc": "docs/skills/shellcheck-shell-quality.md",
       "status": "official",
       "aliases": ["shell-script-quality", "bash-static-analysis"]
+    },
+    {
+      "slug": "pyright-type-checking",
+      "name": "pyright-type-checking",
+      "category": "software-engineering-development",
+      "tags": ["python", "pyright", "type-checking", "static-analysis", "ci"],
+      "source_url": "https://github.com/microsoft/pyright",
+      "evidence_url": "https://api.github.com/repos/microsoft/pyright",
+      "stars": 15666,
+      "stars_checked_at": "2026-09-29T17:42:21+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pyright-type-checking",
+        "claude-code": "~/.claude/skills/pyright-type-checking"
+      },
+      "skill_path": "skills/software-engineering-development/pyright-type-checking",
+      "usage_doc": "docs/skills/pyright-type-checking.md",
+      "status": "official",
+      "aliases": ["python-pyright", "python-type-checking"]
+    },
+    {
+      "slug": "pulsar-event-streaming-operations",
+      "name": "pulsar-event-streaming-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["apache-pulsar", "messaging", "event-streaming", "subscriptions", "schemas", "operations"],
+      "source_url": "https://github.com/apache/pulsar",
+      "evidence_url": "https://api.github.com/repos/apache/pulsar",
+      "stars": 15341,
+      "stars_checked_at": "2026-09-29T17:42:21+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pulsar-event-streaming-operations",
+        "claude-code": "~/.claude/skills/pulsar-event-streaming-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/pulsar-event-streaming-operations",
+      "usage_doc": "docs/skills/pulsar-event-streaming-operations.md",
+      "status": "official",
+      "aliases": ["pulsar-operations", "pulsar-topic-subscription-review"]
+    },
+    {
+      "slug": "pino-nodejs-logging",
+      "name": "pino-nodejs-logging",
+      "category": "software-engineering-development",
+      "tags": ["nodejs", "pino", "logging", "observability", "redaction", "structured-logging"],
+      "source_url": "https://github.com/pinojs/pino",
+      "evidence_url": "https://api.github.com/repos/pinojs/pino",
+      "stars": 18230,
+      "stars_checked_at": "2026-09-29T17:42:21+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pino-nodejs-logging",
+        "claude-code": "~/.claude/skills/pino-nodejs-logging"
+      },
+      "skill_path": "skills/software-engineering-development/pino-nodejs-logging",
+      "usage_doc": "docs/skills/pino-nodejs-logging.md",
+      "status": "official",
+      "aliases": ["pino-logging", "nodejs-structured-logging"]
     }
   ]
 }

@@ -348,8 +348,11 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `elixir-functional-service-development` | `software-engineering-development` | 26676 | [中文/English](docs/skills/elixir-functional-service-development.md) |
 | `sveltekit-full-stack-development` | `software-engineering-development` | 20829 | [中文/English](docs/skills/sveltekit-full-stack-development.md) |
 | `shellcheck-shell-quality` | `testing-qa` | 40090 | [中文/English](docs/skills/shellcheck-shell-quality.md) |
+| `pyright-type-checking` | `software-engineering-development` | 15666 | [中文/English](docs/skills/pyright-type-checking.md) |
+| `pulsar-event-streaming-operations` | `devops-cloud-sre` | 15341 | [中文/English](docs/skills/pulsar-event-streaming-operations.md) |
+| `pino-nodejs-logging` | `software-engineering-development` | 18230 | [中文/English](docs/skills/pino-nodejs-logging.md) |
 
-Latest star snapshot time: `2026-09-28T14:07:56+08:00`.
+Latest star snapshot time: `2026-09-29T17:42:21+08:00`.
 
 ## 安装 / Install
 

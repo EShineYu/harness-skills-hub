@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-29T17:42:21+08:00",
+  "generated_at": "2026-10-03T17:33:49+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9170,6 +9170,82 @@
       "usage_doc": "docs/skills/pino-nodejs-logging.md",
       "status": "official",
       "aliases": ["pino-logging", "nodejs-structured-logging"]
+    },
+    {
+      "slug": "ty-python-type-checking",
+      "name": "ty-python-type-checking",
+      "category": "software-engineering-development",
+      "tags": ["python", "ty", "type-checking", "language-server", "static-analysis", "ci"],
+      "source_url": "https://github.com/astral-sh/ty",
+      "evidence_url": "https://api.github.com/repos/astral-sh/ty",
+      "stars": 19792,
+      "stars_checked_at": "2026-10-03T17:33:49+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/ty-python-type-checking",
+        "claude-code": "~/.claude/skills/ty-python-type-checking"
+      },
+      "skill_path": "skills/software-engineering-development/ty-python-type-checking",
+      "usage_doc": "docs/skills/ty-python-type-checking.md",
+      "status": "official",
+      "aliases": ["astral-ty", "python-ty-checking"]
+    },
+    {
+      "slug": "pydantic-ai-agent-development",
+      "name": "pydantic-ai-agent-development",
+      "category": "data-ai-ml",
+      "tags": ["python", "pydantic-ai", "agents", "typed-output", "llm", "testing"],
+      "source_url": "https://github.com/pydantic/pydantic-ai",
+      "evidence_url": "https://api.github.com/repos/pydantic/pydantic-ai",
+      "stars": 20378,
+      "stars_checked_at": "2026-10-03T17:33:49+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pydantic-ai-agent-development",
+        "claude-code": "~/.claude/skills/pydantic-ai-agent-development"
+      },
+      "skill_path": "skills/data-ai-ml/pydantic-ai-agent-development",
+      "usage_doc": "docs/skills/pydantic-ai-agent-development.md",
+      "status": "official",
+      "aliases": ["pydantic-ai-agents", "typed-python-agent-development"]
+    },
+    {
+      "slug": "mcp-server-integration",
+      "name": "mcp-server-integration",
+      "category": "devops-cloud-sre",
+      "tags": ["mcp", "model-context-protocol", "client-integration", "tooling", "security", "transport"],
+      "source_url": "https://github.com/modelcontextprotocol/servers",
+      "evidence_url": "https://api.github.com/repos/modelcontextprotocol/servers",
+      "stars": 90964,
+      "stars_checked_at": "2026-10-03T17:33:49+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/mcp-server-integration",
+        "claude-code": "~/.claude/skills/mcp-server-integration"
+      },
+      "skill_path": "skills/devops-cloud-sre/mcp-server-integration",
+      "usage_doc": "docs/skills/mcp-server-integration.md",
+      "status": "official",
+      "aliases": ["mcp-client-integration", "mcp-server-operations"]
+    },
+    {
+      "slug": "consul-service-discovery-operations",
+      "name": "consul-service-discovery-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["consul", "service-discovery", "health-checks", "acl", "multi-datacenter", "operations"],
+      "source_url": "https://github.com/hashicorp/consul",
+      "evidence_url": "https://api.github.com/repos/hashicorp/consul",
+      "stars": 30090,
+      "stars_checked_at": "2026-10-03T17:33:49+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/consul-service-discovery-operations",
+        "claude-code": "~/.claude/skills/consul-service-discovery-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/consul-service-discovery-operations",
+      "usage_doc": "docs/skills/consul-service-discovery-operations.md",
+      "status": "official",
+      "aliases": ["consul-operations", "consul-service-discovery"]
     }
   ]
 }

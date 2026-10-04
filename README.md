@@ -355,8 +355,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pydantic-ai-agent-development` | `data-ai-ml` | 20378 | [中文/English](docs/skills/pydantic-ai-agent-development.md) |
 | `mcp-server-integration` | `devops-cloud-sre` | 90964 | [中文/English](docs/skills/mcp-server-integration.md) |
 | `consul-service-discovery-operations` | `devops-cloud-sre` | 30090 | [中文/English](docs/skills/consul-service-discovery-operations.md) |
+| `aider-pair-programming-workflow` | `software-engineering-development` | 49368 | [中文/English](docs/skills/aider-pair-programming-workflow.md) |
+| `browser-use-agent-browser-automation` | `testing-qa` | 117099 | [中文/English](docs/skills/browser-use-agent-browser-automation.md) |
+| `httpie-api-debugging` | `testing-qa` | 38674 | [中文/English](docs/skills/httpie-api-debugging.md) |
+| `apisix-api-gateway-operations` | `devops-cloud-sre` | 17188 | [中文/English](docs/skills/apisix-api-gateway-operations.md) |
+| `kubeshark-kubernetes-network-observability` | `devops-cloud-sre` | 12094 | [中文/English](docs/skills/kubeshark-kubernetes-network-observability.md) |
 
-Latest star snapshot time: `2026-10-03T17:33:49+08:00`.
+Latest star snapshot time: `2026-10-04T17:37:44+08:00`.
 
 ## 安装 / Install
 
@@ -378,4 +383,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold or otherwise unsuitable as active sources are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), [2026-09-24 candidate observation](candidates/2026-09-24.md), [2026-09-25 candidate observation](candidates/2026-09-25.md), [2026-09-26 candidate observation](candidates/2026-09-26.md), and [2026-10-03 candidate observation](candidates/2026-10-03.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), [2026-09-24 candidate observation](candidates/2026-09-24.md), [2026-09-25 candidate observation](candidates/2026-09-25.md), [2026-09-26 candidate observation](candidates/2026-09-26.md), [2026-10-03 candidate observation](candidates/2026-10-03.md), and [2026-10-04 candidate observation](candidates/2026-10-04.md).

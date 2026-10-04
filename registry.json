@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-03T17:33:49+08:00",
+  "generated_at": "2026-10-04T17:37:44+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9246,6 +9246,101 @@
       "usage_doc": "docs/skills/consul-service-discovery-operations.md",
       "status": "official",
       "aliases": ["consul-operations", "consul-service-discovery"]
+    },
+    {
+      "slug": "aider-pair-programming-workflow",
+      "name": "aider-pair-programming-workflow",
+      "category": "software-engineering-development",
+      "tags": ["aider", "pair-programming", "repository-map", "code-review", "testing", "git"],
+      "source_url": "https://github.com/Aider-AI/aider",
+      "evidence_url": "https://api.github.com/repos/Aider-AI/aider",
+      "stars": 49368,
+      "stars_checked_at": "2026-10-04T17:37:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/aider-pair-programming-workflow",
+        "claude-code": "~/.claude/skills/aider-pair-programming-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/aider-pair-programming-workflow",
+      "usage_doc": "docs/skills/aider-pair-programming-workflow.md",
+      "status": "official",
+      "aliases": ["aider-pair-programming", "aider-repository-workflow"]
+    },
+    {
+      "slug": "browser-use-agent-browser-automation",
+      "name": "browser-use-agent-browser-automation",
+      "category": "testing-qa",
+      "tags": ["browser-use", "browser-automation", "ai-agent", "web-testing", "extraction", "verification"],
+      "source_url": "https://github.com/browser-use/browser-use",
+      "evidence_url": "https://api.github.com/repos/browser-use/browser-use",
+      "stars": 117099,
+      "stars_checked_at": "2026-10-04T17:37:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/browser-use-agent-browser-automation",
+        "claude-code": "~/.claude/skills/browser-use-agent-browser-automation"
+      },
+      "skill_path": "skills/testing-qa/browser-use-agent-browser-automation",
+      "usage_doc": "docs/skills/browser-use-agent-browser-automation.md",
+      "status": "official",
+      "aliases": ["browser-use-automation", "ai-browser-agent"]
+    },
+    {
+      "slug": "httpie-api-debugging",
+      "name": "httpie-api-debugging",
+      "category": "testing-qa",
+      "tags": ["httpie", "http", "api", "debugging", "request-replay", "contract-testing"],
+      "source_url": "https://github.com/httpie/cli",
+      "evidence_url": "https://api.github.com/repos/httpie/cli",
+      "stars": 38674,
+      "stars_checked_at": "2026-10-04T17:37:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/httpie-api-debugging",
+        "claude-code": "~/.claude/skills/httpie-api-debugging"
+      },
+      "skill_path": "skills/testing-qa/httpie-api-debugging",
+      "usage_doc": "docs/skills/httpie-api-debugging.md",
+      "status": "official",
+      "aliases": ["httpie-http-debugging", "http-api-reproduction"]
+    },
+    {
+      "slug": "apisix-api-gateway-operations",
+      "name": "apisix-api-gateway-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["apisix", "api-gateway", "routing", "plugins", "upstreams", "etcd", "tls"],
+      "source_url": "https://github.com/apache/apisix",
+      "evidence_url": "https://api.github.com/repos/apache/apisix",
+      "stars": 17188,
+      "stars_checked_at": "2026-10-04T17:37:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/apisix-api-gateway-operations",
+        "claude-code": "~/.claude/skills/apisix-api-gateway-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/apisix-api-gateway-operations",
+      "usage_doc": "docs/skills/apisix-api-gateway-operations.md",
+      "status": "official",
+      "aliases": ["apisix-gateway-operations", "apache-apisix-routing"]
+    },
+    {
+      "slug": "kubeshark-kubernetes-network-observability",
+      "name": "kubeshark-kubernetes-network-observability",
+      "category": "devops-cloud-sre",
+      "tags": ["kubeshark", "kubernetes", "network-observability", "ebpf", "kfl", "mcp", "incident-response"],
+      "source_url": "https://github.com/kubeshark/kubeshark",
+      "evidence_url": "https://api.github.com/repos/kubeshark/kubeshark",
+      "stars": 12094,
+      "stars_checked_at": "2026-10-04T17:37:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kubeshark-kubernetes-network-observability",
+        "claude-code": "~/.claude/skills/kubeshark-kubernetes-network-observability"
+      },
+      "skill_path": "skills/devops-cloud-sre/kubeshark-kubernetes-network-observability",
+      "usage_doc": "docs/skills/kubeshark-kubernetes-network-observability.md",
+      "status": "official",
+      "aliases": ["kubeshark-network-observability", "kubernetes-traffic-investigation"]
     }
   ]
 }

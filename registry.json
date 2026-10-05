@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-04T17:37:44+08:00",
+  "generated_at": "2026-10-05T17:38:07+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9341,6 +9341,101 @@
       "usage_doc": "docs/skills/kubeshark-kubernetes-network-observability.md",
       "status": "official",
       "aliases": ["kubeshark-network-observability", "kubernetes-traffic-investigation"]
+    },
+    {
+      "slug": "llamaindex-rag-application-development",
+      "name": "llamaindex-rag-application-development",
+      "category": "data-ai-ml",
+      "tags": ["llamaindex", "rag", "retrieval", "embeddings", "evaluation", "provenance"],
+      "source_url": "https://github.com/run-llama/llama_index",
+      "evidence_url": "https://api.github.com/repos/run-llama/llama_index",
+      "stars": 52410,
+      "stars_checked_at": "2026-10-05T17:38:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/llamaindex-rag-application-development",
+        "claude-code": "~/.claude/skills/llamaindex-rag-application-development"
+      },
+      "skill_path": "skills/data-ai-ml/llamaindex-rag-application-development",
+      "usage_doc": "docs/skills/llamaindex-rag-application-development.md",
+      "status": "official",
+      "aliases": ["llamaindex-rag", "llamaindex-retrieval-application"]
+    },
+    {
+      "slug": "crewai-multi-agent-workflow-development",
+      "name": "crewai-multi-agent-workflow-development",
+      "category": "data-ai-ml",
+      "tags": ["crewai", "multi-agent", "agents", "crews", "flows", "orchestration"],
+      "source_url": "https://github.com/crewAIInc/crewAI",
+      "evidence_url": "https://api.github.com/repos/crewAIInc/crewAI",
+      "stars": 59353,
+      "stars_checked_at": "2026-10-05T17:38:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/crewai-multi-agent-workflow-development",
+        "claude-code": "~/.claude/skills/crewai-multi-agent-workflow-development"
+      },
+      "skill_path": "skills/data-ai-ml/crewai-multi-agent-workflow-development",
+      "usage_doc": "docs/skills/crewai-multi-agent-workflow-development.md",
+      "status": "official",
+      "aliases": ["crewai-agent-workflow", "crewai-multi-agent"]
+    },
+    {
+      "slug": "autogen-multi-agent-orchestration",
+      "name": "autogen-multi-agent-orchestration",
+      "category": "data-ai-ml",
+      "tags": ["autogen", "multi-agent", "event-driven", "messages", "tools", "runtime"],
+      "source_url": "https://github.com/microsoft/autogen",
+      "evidence_url": "https://api.github.com/repos/microsoft/autogen",
+      "stars": 61257,
+      "stars_checked_at": "2026-10-05T17:38:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/autogen-multi-agent-orchestration",
+        "claude-code": "~/.claude/skills/autogen-multi-agent-orchestration"
+      },
+      "skill_path": "skills/data-ai-ml/autogen-multi-agent-orchestration",
+      "usage_doc": "docs/skills/autogen-multi-agent-orchestration.md",
+      "status": "official",
+      "aliases": ["microsoft-autogen", "autogen-agent-runtime"]
+    },
+    {
+      "slug": "valkey-cache-operations",
+      "name": "valkey-cache-operations",
+      "category": "devops-cloud-sre",
+      "tags": ["valkey", "cache", "redis-compatible", "replication", "sentinel", "cluster", "operations"],
+      "source_url": "https://github.com/valkey-io/valkey",
+      "evidence_url": "https://api.github.com/repos/valkey-io/valkey",
+      "stars": 27368,
+      "stars_checked_at": "2026-10-05T17:38:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/valkey-cache-operations",
+        "claude-code": "~/.claude/skills/valkey-cache-operations"
+      },
+      "skill_path": "skills/devops-cloud-sre/valkey-cache-operations",
+      "usage_doc": "docs/skills/valkey-cache-operations.md",
+      "status": "official",
+      "aliases": ["valkey-operations", "valkey-cache-review"]
+    },
+    {
+      "slug": "opensearch-search-observability",
+      "name": "opensearch-search-observability",
+      "category": "data-ai-ml",
+      "tags": ["opensearch", "search", "indexing", "relevance", "observability", "security"],
+      "source_url": "https://github.com/opensearch-project/OpenSearch",
+      "evidence_url": "https://api.github.com/repos/opensearch-project/OpenSearch",
+      "stars": 13811,
+      "stars_checked_at": "2026-10-05T17:38:07+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/opensearch-search-observability",
+        "claude-code": "~/.claude/skills/opensearch-search-observability"
+      },
+      "skill_path": "skills/data-ai-ml/opensearch-search-observability",
+      "usage_doc": "docs/skills/opensearch-search-observability.md",
+      "status": "official",
+      "aliases": ["opensearch-search", "opensearch-observability"]
     }
   ]
 }

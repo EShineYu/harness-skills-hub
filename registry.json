@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-05T17:38:07+08:00",
+  "generated_at": "2026-10-06T17:36:50+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9436,6 +9436,101 @@
       "usage_doc": "docs/skills/opensearch-search-observability.md",
       "status": "official",
       "aliases": ["opensearch-search", "opensearch-observability"]
+    },
+    {
+      "slug": "swe-agent-issue-resolution",
+      "name": "swe-agent-issue-resolution",
+      "category": "software-engineering-development",
+      "tags": ["swe-agent", "issue-resolution", "coding-agent", "patching", "testing", "code-review"],
+      "source_url": "https://github.com/SWE-agent/SWE-agent",
+      "evidence_url": "https://api.github.com/repos/SWE-agent/SWE-agent",
+      "stars": 20494,
+      "stars_checked_at": "2026-10-06T17:36:50+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/swe-agent-issue-resolution",
+        "claude-code": "~/.claude/skills/swe-agent-issue-resolution"
+      },
+      "skill_path": "skills/software-engineering-development/swe-agent-issue-resolution",
+      "usage_doc": "docs/skills/swe-agent-issue-resolution.md",
+      "status": "official",
+      "aliases": ["swe-agent-issue-fix", "repository-issue-agent"]
+    },
+    {
+      "slug": "langflow-agent-workflow-development",
+      "name": "langflow-agent-workflow-development",
+      "category": "data-ai-ml",
+      "tags": ["langflow", "agents", "workflows", "components", "retrieval", "deployment"],
+      "source_url": "https://github.com/langflow-ai/langflow",
+      "evidence_url": "https://api.github.com/repos/langflow-ai/langflow",
+      "stars": 155535,
+      "stars_checked_at": "2026-10-06T17:36:50+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/langflow-agent-workflow-development",
+        "claude-code": "~/.claude/skills/langflow-agent-workflow-development"
+      },
+      "skill_path": "skills/data-ai-ml/langflow-agent-workflow-development",
+      "usage_doc": "docs/skills/langflow-agent-workflow-development.md",
+      "status": "official",
+      "aliases": ["langflow-agent-development", "langflow-workflow-review"]
+    },
+    {
+      "slug": "composio-tool-integration",
+      "name": "composio-tool-integration",
+      "category": "data-ai-ml",
+      "tags": ["composio", "toolkits", "agent-tools", "authentication", "least-privilege", "integrations"],
+      "source_url": "https://github.com/ComposioHQ/composio",
+      "evidence_url": "https://api.github.com/repos/ComposioHQ/composio",
+      "stars": 30450,
+      "stars_checked_at": "2026-10-06T17:36:50+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/composio-tool-integration",
+        "claude-code": "~/.claude/skills/composio-tool-integration"
+      },
+      "skill_path": "skills/data-ai-ml/composio-tool-integration",
+      "usage_doc": "docs/skills/composio-tool-integration.md",
+      "status": "official",
+      "aliases": ["composio-agent-tools", "composio-action-integration"]
+    },
+    {
+      "slug": "goose-agent-workflow",
+      "name": "goose-agent-workflow",
+      "category": "software-engineering-development",
+      "tags": ["goose", "coding-agent", "extensions", "permissions", "terminal", "verification"],
+      "source_url": "https://github.com/aaif-goose/goose",
+      "evidence_url": "https://api.github.com/repos/aaif-goose/goose",
+      "stars": 54987,
+      "stars_checked_at": "2026-10-06T17:36:50+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/goose-agent-workflow",
+        "claude-code": "~/.claude/skills/goose-agent-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/goose-agent-workflow",
+      "usage_doc": "docs/skills/goose-agent-workflow.md",
+      "status": "official",
+      "aliases": ["goose-coding-agent", "goose-extension-workflow"]
+    },
+    {
+      "slug": "openai-agents-sdk-development",
+      "name": "openai-agents-sdk-development",
+      "category": "data-ai-ml",
+      "tags": ["openai", "agents-sdk", "multi-agent", "handoffs", "guardrails", "tracing", "python"],
+      "source_url": "https://github.com/openai/openai-agents-python",
+      "evidence_url": "https://api.github.com/repos/openai/openai-agents-python",
+      "stars": 29853,
+      "stars_checked_at": "2026-10-06T17:36:50+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/openai-agents-sdk-development",
+        "claude-code": "~/.claude/skills/openai-agents-sdk-development"
+      },
+      "skill_path": "skills/data-ai-ml/openai-agents-sdk-development",
+      "usage_doc": "docs/skills/openai-agents-sdk-development.md",
+      "status": "official",
+      "aliases": ["openai-agents-python", "openai-multi-agent-workflow"]
     }
   ]
 }

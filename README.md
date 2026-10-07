@@ -191,7 +191,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `uv-python-environment-management` | `productivity-automation` | 88190 | [中文/English](docs/skills/uv-python-environment-management.md) |
 | `uv-python-workspace-management` | `productivity-automation` | 87696 | [中文/English](docs/skills/uv-python-workspace-management.md) |
 | `taskfile-build-automation` | `productivity-automation` | 16018 | [中文/English](docs/skills/taskfile-build-automation.md) |
-| `mise-development-environment-management` | `productivity-automation` | 32851 | [中文/English](docs/skills/mise-development-environment-management.md) |
+| `mise-development-environment-management` | `productivity-automation` | 34683 | [中文/English](docs/skills/mise-development-environment-management.md) |
 | `authjs-authentication-flow-review` | `domain-specific` | 28307 | [中文/English](docs/skills/authjs-authentication-flow-review.md) |
 | `celery-task-reliability-review` | `domain-specific` | 28763 | [中文/English](docs/skills/celery-task-reliability-review.md) |
 | `django-app-architecture-review` | `domain-specific` | 88185 | [中文/English](docs/skills/django-app-architecture-review.md) |
@@ -370,8 +370,15 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `composio-tool-integration` | `data-ai-ml` | 30450 | [中文/English](docs/skills/composio-tool-integration.md) |
 | `goose-agent-workflow` | `software-engineering-development` | 54987 | [中文/English](docs/skills/goose-agent-workflow.md) |
 | `openai-agents-sdk-development` | `data-ai-ml` | 29853 | [中文/English](docs/skills/openai-agents-sdk-development.md) |
+| `lighthouse-performance-audit` | `testing-qa` | 30865 | [中文/English](docs/skills/lighthouse-performance-audit.md) |
+| `robot-framework-test-automation` | `testing-qa` | 11925 | [中文/English](docs/skills/robot-framework-test-automation.md) |
+| `promptfoo-llm-evaluation` | `testing-qa` | 25775 | [中文/English](docs/skills/promptfoo-llm-evaluation.md) |
+| `dagger-ci-pipeline-development` | `devops-cloud-sre` | 16321 | [中文/English](docs/skills/dagger-ci-pipeline-development.md) |
+| `kubescape-kubernetes-security-posture` | `security` | 11781 | [中文/English](docs/skills/kubescape-kubernetes-security-posture.md) |
+| `vllm-model-serving-operations` | `data-ai-ml` | 93312 | [中文/English](docs/skills/vllm-model-serving-operations.md) |
+| `penpot-design-handoff` | `product-design` | 60774 | [中文/English](docs/skills/penpot-design-handoff.md) |
 
-Latest star snapshot time: `2026-10-06T17:36:50+08:00`.
+Latest star snapshot time: `2026-10-07T17:35:32+08:00`.
 
 ## 安装 / Install
 

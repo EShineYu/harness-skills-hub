@@ -6629,11 +6629,11 @@
       "slug": "mise-development-environment-management",
       "name": "mise-development-environment-management",
       "category": "productivity-automation",
-      "tags": ["mise", "tool-versions", "environment", "tasks", "automation"],
+      "tags": ["mise", "tool-versions", "task-runner", "development-environment", "reproducibility", "secrets", "monorepo"],
       "source_url": "https://github.com/jdx/mise",
       "evidence_url": "https://api.github.com/repos/jdx/mise",
-      "stars": 32851,
-      "stars_checked_at": "2026-08-23T17:36:25+08:00",
+      "stars": 34683,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/mise-development-environment-management",
@@ -6642,7 +6642,7 @@
       "skill_path": "skills/productivity-automation/mise-development-environment-management",
       "usage_doc": "docs/skills/mise-development-environment-management.md",
       "status": "official",
-      "aliases": ["mise-tool-version-management", "mise-dev-environment"]
+      "aliases": ["mise-tool-version-management", "mise-dev-environment", "mise-task-runner"]
     },
     {
       "slug": "qdrant-vector-search-review",
@@ -9531,6 +9531,139 @@
       "usage_doc": "docs/skills/openai-agents-sdk-development.md",
       "status": "official",
       "aliases": ["openai-agents-python", "openai-multi-agent-workflow"]
+    },
+    {
+      "slug": "lighthouse-performance-audit",
+      "name": "lighthouse-performance-audit",
+      "category": "testing-qa",
+      "tags": ["lighthouse", "web-performance", "accessibility", "seo", "best-practices", "ci"],
+      "source_url": "https://github.com/GoogleChrome/lighthouse",
+      "evidence_url": "https://api.github.com/repos/GoogleChrome/lighthouse",
+      "stars": 30865,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/lighthouse-performance-audit",
+        "claude-code": "~/.claude/skills/lighthouse-performance-audit"
+      },
+      "skill_path": "skills/testing-qa/lighthouse-performance-audit",
+      "usage_doc": "docs/skills/lighthouse-performance-audit.md",
+      "status": "official",
+      "aliases": ["lighthouse-web-audit", "web-performance-audit"]
+    },
+    {
+      "slug": "robot-framework-test-automation",
+      "name": "robot-framework-test-automation",
+      "category": "testing-qa",
+      "tags": ["robot-framework", "acceptance-testing", "keyword-driven", "test-automation", "libraries", "fixtures"],
+      "source_url": "https://github.com/robotframework/robotframework",
+      "evidence_url": "https://api.github.com/repos/robotframework/robotframework",
+      "stars": 11925,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/robot-framework-test-automation",
+        "claude-code": "~/.claude/skills/robot-framework-test-automation"
+      },
+      "skill_path": "skills/testing-qa/robot-framework-test-automation",
+      "usage_doc": "docs/skills/robot-framework-test-automation.md",
+      "status": "official",
+      "aliases": ["robotframework-acceptance-testing", "keyword-driven-test-automation"]
+    },
+    {
+      "slug": "promptfoo-llm-evaluation",
+      "name": "promptfoo-llm-evaluation",
+      "category": "testing-qa",
+      "tags": ["promptfoo", "llm-evaluation", "prompt-testing", "red-teaming", "assertions", "regression-testing"],
+      "source_url": "https://github.com/promptfoo/promptfoo",
+      "evidence_url": "https://api.github.com/repos/promptfoo/promptfoo",
+      "stars": 25775,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/promptfoo-llm-evaluation",
+        "claude-code": "~/.claude/skills/promptfoo-llm-evaluation"
+      },
+      "skill_path": "skills/testing-qa/promptfoo-llm-evaluation",
+      "usage_doc": "docs/skills/promptfoo-llm-evaluation.md",
+      "status": "official",
+      "aliases": ["promptfoo-prompt-testing", "llm-regression-evaluation"]
+    },
+    {
+      "slug": "dagger-ci-pipeline-development",
+      "name": "dagger-ci-pipeline-development",
+      "category": "devops-cloud-sre",
+      "tags": ["dagger", "ci", "pipelines", "containers", "caching", "secrets", "supply-chain"],
+      "source_url": "https://github.com/dagger/dagger",
+      "evidence_url": "https://api.github.com/repos/dagger/dagger",
+      "stars": 16321,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/dagger-ci-pipeline-development",
+        "claude-code": "~/.claude/skills/dagger-ci-pipeline-development"
+      },
+      "skill_path": "skills/devops-cloud-sre/dagger-ci-pipeline-development",
+      "usage_doc": "docs/skills/dagger-ci-pipeline-development.md",
+      "status": "official",
+      "aliases": ["dagger-container-pipeline", "dagger-ci-workflow"]
+    },
+    {
+      "slug": "kubescape-kubernetes-security-posture",
+      "name": "kubescape-kubernetes-security-posture",
+      "category": "security",
+      "tags": ["kubescape", "kubernetes", "security-posture", "misconfiguration", "rbac", "supply-chain", "compliance"],
+      "source_url": "https://github.com/kubescape/kubescape",
+      "evidence_url": "https://api.github.com/repos/kubescape/kubescape",
+      "stars": 11781,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/kubescape-kubernetes-security-posture",
+        "claude-code": "~/.claude/skills/kubescape-kubernetes-security-posture"
+      },
+      "skill_path": "skills/security/kubescape-kubernetes-security-posture",
+      "usage_doc": "docs/skills/kubescape-kubernetes-security-posture.md",
+      "status": "official",
+      "aliases": ["kubescape-kubernetes-security", "kubernetes-posture-review"]
+    },
+    {
+      "slug": "vllm-model-serving-operations",
+      "name": "vllm-model-serving-operations",
+      "category": "data-ai-ml",
+      "tags": ["vllm", "llm-serving", "inference", "gpu", "throughput", "openai-compatible", "observability"],
+      "source_url": "https://github.com/vllm-project/vllm",
+      "evidence_url": "https://api.github.com/repos/vllm-project/vllm",
+      "stars": 93312,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/vllm-model-serving-operations",
+        "claude-code": "~/.claude/skills/vllm-model-serving-operations"
+      },
+      "skill_path": "skills/data-ai-ml/vllm-model-serving-operations",
+      "usage_doc": "docs/skills/vllm-model-serving-operations.md",
+      "status": "official",
+      "aliases": ["vllm-inference-serving", "vllm-operations"]
+    },
+    {
+      "slug": "penpot-design-handoff",
+      "name": "penpot-design-handoff",
+      "category": "product-design",
+      "tags": ["penpot", "design-handoff", "design-system", "components", "tokens", "accessibility", "prototyping"],
+      "source_url": "https://github.com/penpot/penpot",
+      "evidence_url": "https://api.github.com/repos/penpot/penpot",
+      "stars": 60774,
+      "stars_checked_at": "2026-10-07T17:35:32+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/penpot-design-handoff",
+        "claude-code": "~/.claude/skills/penpot-design-handoff"
+      },
+      "skill_path": "skills/product-design/penpot-design-handoff",
+      "usage_doc": "docs/skills/penpot-design-handoff.md",
+      "status": "official",
+      "aliases": ["penpot-design-system", "open-source-design-handoff"]
     }
   ]
 }

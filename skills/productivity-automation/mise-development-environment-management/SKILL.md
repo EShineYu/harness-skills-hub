@@ -1,17 +1,14 @@
 ---
 name: mise-development-environment-management
-description: Use when configuring, reviewing, or troubleshooting mise tool versions, environment variables, tasks, plugins, activation, or reproducible developer environments.
+description: Use when standardizing project tool versions, environment activation, and repeatable developer tasks with mise.
 ---
 
 # Mise Development Environment Management
 
-Use this workflow for mise changes:
+1. Inspect existing version-manager, task-runner, CI, and lockfile conventions before introducing or changing mise configuration.
+2. Declare project-scoped tool versions and tasks in reviewed configuration; pin versions when reproducibility matters and explain intentional floating versions.
+3. Keep tasks small, deterministic, and composable, with explicit inputs, outputs, working directories, and non-zero failure behavior.
+4. Use approved secret and environment-loading mechanisms; never commit credentials or silently trust unreviewed configuration.
+5. Verify activation and the affected tasks in a clean shell or disposable environment, then document migration or rollback steps.
 
-1. Identify existing version managers, shell activation, repository configuration files, CI images, and the required tools and environment variables.
-2. Keep tool versions, plugins, task definitions, and environment values scoped to the repository and compatible with supported developer platforms.
-3. Check configuration precedence across global, project, and environment-specific files before changing a version or variable.
-4. Treat secrets as externally supplied inputs; do not place credentials in committed mise configuration or task output.
-5. Validate installation, activation, task execution, cache behavior, and CI parity with representative commands.
-6. Report affected tools, version changes, shell or operating-system assumptions, and rollback steps for failed upgrades.
-
-Do not replace an existing package manager or version manager unless the migration scope, lockfiles, and CI impact are explicit.
+Do not replace an existing toolchain manager wholesale without a compatibility and CI migration plan.

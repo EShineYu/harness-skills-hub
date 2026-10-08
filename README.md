@@ -216,7 +216,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
 | `strapi-content-platform-development` | `domain-specific` | 72849 | [中文/English](docs/skills/strapi-content-platform-development.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
-| `temporal-workflow-durability-review` | `domain-specific` | 21997 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
+| `temporal-workflow-durability-review` | `domain-specific` | 23532 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
@@ -352,7 +352,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pulsar-event-streaming-operations` | `devops-cloud-sre` | 15341 | [中文/English](docs/skills/pulsar-event-streaming-operations.md) |
 | `pino-nodejs-logging` | `software-engineering-development` | 18230 | [中文/English](docs/skills/pino-nodejs-logging.md) |
 | `ty-python-type-checking` | `software-engineering-development` | 19792 | [中文/English](docs/skills/ty-python-type-checking.md) |
-| `pydantic-ai-agent-development` | `data-ai-ml` | 20378 | [中文/English](docs/skills/pydantic-ai-agent-development.md) |
+| `pydantic-ai-agent-development` | `data-ai-ml` | 20485 | [中文/English](docs/skills/pydantic-ai-agent-development.md) |
 | `mcp-server-integration` | `devops-cloud-sre` | 90964 | [中文/English](docs/skills/mcp-server-integration.md) |
 | `consul-service-discovery-operations` | `devops-cloud-sre` | 30090 | [中文/English](docs/skills/consul-service-discovery-operations.md) |
 | `aider-pair-programming-workflow` | `software-engineering-development` | 49368 | [中文/English](docs/skills/aider-pair-programming-workflow.md) |
@@ -377,8 +377,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `kubescape-kubernetes-security-posture` | `security` | 11781 | [中文/English](docs/skills/kubescape-kubernetes-security-posture.md) |
 | `vllm-model-serving-operations` | `data-ai-ml` | 93312 | [中文/English](docs/skills/vllm-model-serving-operations.md) |
 | `penpot-design-handoff` | `product-design` | 60774 | [中文/English](docs/skills/penpot-design-handoff.md) |
+| `docling-document-intelligence` | `docs-knowledge` | 68522 | [中文/English](docs/skills/docling-document-intelligence.md) |
+| `microsoft-agent-framework-orchestration` | `data-ai-ml` | 14001 | [中文/English](docs/skills/microsoft-agent-framework-orchestration.md) |
+| `activepieces-workflow-automation` | `productivity-automation` | 24944 | [中文/English](docs/skills/activepieces-workflow-automation.md) |
+| `better-auth-application-authentication` | `security` | 30215 | [中文/English](docs/skills/better-auth-application-authentication.md) |
+| `plane-project-work-management` | `productivity-automation` | 60529 | [中文/English](docs/skills/plane-project-work-management.md) |
 
-Latest star snapshot time: `2026-10-07T17:35:32+08:00`.
+Latest star snapshot time: `2026-10-08T17:38:46+08:00`.
 
 ## 安装 / Install
 
@@ -400,4 +405,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold or otherwise unsuitable as active sources are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), [2026-09-24 candidate observation](candidates/2026-09-24.md), [2026-09-25 candidate observation](candidates/2026-09-25.md), [2026-09-26 candidate observation](candidates/2026-09-26.md), [2026-10-03 candidate observation](candidates/2026-10-03.md), [2026-10-04 candidate observation](candidates/2026-10-04.md), [2026-10-05 candidate observation](candidates/2026-10-05.md), and [2026-10-06 candidate observation](candidates/2026-10-06.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), [2026-09-24 candidate observation](candidates/2026-09-24.md), [2026-09-25 candidate observation](candidates/2026-09-25.md), [2026-09-26 candidate observation](candidates/2026-09-26.md), [2026-10-03 candidate observation](candidates/2026-10-03.md), [2026-10-04 candidate observation](candidates/2026-10-04.md), [2026-10-05 candidate observation](candidates/2026-10-05.md), [2026-10-06 candidate observation](candidates/2026-10-06.md), [2026-10-07 candidate observation](candidates/2026-10-07.md), and [2026-10-08 candidate observation](candidates/2026-10-08.md).

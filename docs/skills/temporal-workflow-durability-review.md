@@ -12,7 +12,9 @@
 cp -R skills/domain-specific/temporal-workflow-durability-review ~/.codex/skills/temporal-workflow-durability-review
 ```
 
-来源证据：`temporalio/temporal`，检查时 stars 为 `21997`，时间 `2026-07-31T19:49:55+08:00`。
+来源证据：[temporalio/temporal](https://github.com/temporalio/temporal)，检查时 stars 为 `23532`，时间 `2026-10-08T17:38:46+08:00`；实时证据见 [GitHub API](https://api.github.com/repos/temporalio/temporal)。
+
+官方文档：[Temporal Documentation](https://docs.temporal.io/)（HTTP 200）。
 
 ## English
 
@@ -26,4 +28,6 @@ Install example:
 cp -R skills/domain-specific/temporal-workflow-durability-review ~/.codex/skills/temporal-workflow-durability-review
 ```
 
-Source evidence: `temporalio/temporal`, `21997` stars at `2026-07-31T19:49:55+08:00`.
+Source evidence: [temporalio/temporal](https://github.com/temporalio/temporal), with `23532` stars at `2026-10-08T17:38:46+08:00`; live evidence is available from the [GitHub API](https://api.github.com/repos/temporalio/temporal).
+
+Official documentation: [Temporal Documentation](https://docs.temporal.io/) (HTTP 200).

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-06T17:36:50+08:00",
+  "generated_at": "2026-10-08T17:38:46+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -4423,8 +4423,8 @@
       ],
       "source_url": "https://github.com/temporalio/temporal",
       "evidence_url": "https://api.github.com/repos/temporalio/temporal",
-      "stars": 21997,
-      "stars_checked_at": "2026-07-31T19:49:55+08:00",
+      "stars": 23532,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
       "clients": [
         "codex",
         "claude-code",
@@ -9197,8 +9197,8 @@
       "tags": ["python", "pydantic-ai", "agents", "typed-output", "llm", "testing"],
       "source_url": "https://github.com/pydantic/pydantic-ai",
       "evidence_url": "https://api.github.com/repos/pydantic/pydantic-ai",
-      "stars": 20378,
-      "stars_checked_at": "2026-10-03T17:33:49+08:00",
+      "stars": 20485,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/pydantic-ai-agent-development",
@@ -9664,6 +9664,101 @@
       "usage_doc": "docs/skills/penpot-design-handoff.md",
       "status": "official",
       "aliases": ["penpot-design-system", "open-source-design-handoff"]
+    },
+    {
+      "slug": "docling-document-intelligence",
+      "name": "docling-document-intelligence",
+      "category": "docs-knowledge",
+      "tags": ["docling", "document-ai", "ocr", "parsing", "provenance", "rag"],
+      "source_url": "https://github.com/docling-project/docling",
+      "evidence_url": "https://api.github.com/repos/docling-project/docling",
+      "stars": 68522,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/docling-document-intelligence",
+        "claude-code": "~/.claude/skills/docling-document-intelligence"
+      },
+      "skill_path": "skills/docs-knowledge/docling-document-intelligence",
+      "usage_doc": "docs/skills/docling-document-intelligence.md",
+      "status": "official",
+      "aliases": ["docling-document-parsing", "document-ai-provenance"]
+    },
+    {
+      "slug": "microsoft-agent-framework-orchestration",
+      "name": "microsoft-agent-framework-orchestration",
+      "category": "data-ai-ml",
+      "tags": ["microsoft-agent-framework", "agents", "multi-agent", "orchestration", "python", "dotnet"],
+      "source_url": "https://github.com/microsoft/agent-framework",
+      "evidence_url": "https://api.github.com/repos/microsoft/agent-framework",
+      "stars": 14001,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/microsoft-agent-framework-orchestration",
+        "claude-code": "~/.claude/skills/microsoft-agent-framework-orchestration"
+      },
+      "skill_path": "skills/data-ai-ml/microsoft-agent-framework-orchestration",
+      "usage_doc": "docs/skills/microsoft-agent-framework-orchestration.md",
+      "status": "official",
+      "aliases": ["microsoft-agent-framework", "agent-framework-multi-agent"]
+    },
+    {
+      "slug": "activepieces-workflow-automation",
+      "name": "activepieces-workflow-automation",
+      "category": "productivity-automation",
+      "tags": ["activepieces", "automation", "workflows", "ai-agents", "mcp", "triggers"],
+      "source_url": "https://github.com/activepieces/activepieces",
+      "evidence_url": "https://api.github.com/repos/activepieces/activepieces",
+      "stars": 24944,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/activepieces-workflow-automation",
+        "claude-code": "~/.claude/skills/activepieces-workflow-automation"
+      },
+      "skill_path": "skills/productivity-automation/activepieces-workflow-automation",
+      "usage_doc": "docs/skills/activepieces-workflow-automation.md",
+      "status": "official",
+      "aliases": ["activepieces-ai-automation", "activepieces-mcp-workflows"]
+    },
+    {
+      "slug": "better-auth-application-authentication",
+      "name": "better-auth-application-authentication",
+      "category": "security",
+      "tags": ["better-auth", "authentication", "sessions", "authorization", "identity", "security"],
+      "source_url": "https://github.com/better-auth/better-auth",
+      "evidence_url": "https://api.github.com/repos/better-auth/better-auth",
+      "stars": 30215,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/better-auth-application-authentication",
+        "claude-code": "~/.claude/skills/better-auth-application-authentication"
+      },
+      "skill_path": "skills/security/better-auth-application-authentication",
+      "usage_doc": "docs/skills/better-auth-application-authentication.md",
+      "status": "official",
+      "aliases": ["better-auth-sessions", "better-auth-security-review"]
+    },
+    {
+      "slug": "plane-project-work-management",
+      "name": "plane-project-work-management",
+      "category": "productivity-automation",
+      "tags": ["plane", "project-management", "work-items", "cycles", "triage", "automation"],
+      "source_url": "https://github.com/makeplane/plane",
+      "evidence_url": "https://api.github.com/repos/makeplane/plane",
+      "stars": 60529,
+      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/plane-project-work-management",
+        "claude-code": "~/.claude/skills/plane-project-work-management"
+      },
+      "skill_path": "skills/productivity-automation/plane-project-work-management",
+      "usage_doc": "docs/skills/plane-project-work-management.md",
+      "status": "official",
+      "aliases": ["plane-work-item-automation", "plane-project-operations"]
     }
   ]
 }

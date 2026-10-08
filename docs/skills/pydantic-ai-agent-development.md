@@ -12,7 +12,7 @@
 cp -R skills/data-ai-ml/pydantic-ai-agent-development ~/.codex/skills/pydantic-ai-agent-development
 ```
 
-来源证据：[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)，检查时 stars 为 `20378`，时间 `2026-10-03T17:33:49+08:00`；实时证据见 [GitHub API](https://api.github.com/repos/pydantic/pydantic-ai)。
+来源证据：[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)，检查时 stars 为 `20485`，时间 `2026-10-08T17:38:46+08:00`；实时证据见 [GitHub API](https://api.github.com/repos/pydantic/pydantic-ai)。
 
 官方文档：[Pydantic AI Documentation](https://ai.pydantic.dev/)。
 
@@ -28,6 +28,6 @@ Install example:
 cp -R skills/data-ai-ml/pydantic-ai-agent-development ~/.codex/skills/pydantic-ai-agent-development
 ```
 
-Source evidence: [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai), with `20378` stars at `2026-10-03T17:33:49+08:00`; live evidence is available from the [GitHub API](https://api.github.com/repos/pydantic/pydantic-ai).
+Source evidence: [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai), with `20485` stars at `2026-10-08T17:38:46+08:00`; live evidence is available from the [GitHub API](https://api.github.com/repos/pydantic/pydantic-ai).
 
 Official documentation: [Pydantic AI Documentation](https://ai.pydantic.dev/).

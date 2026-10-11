@@ -382,8 +382,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `activepieces-workflow-automation` | `productivity-automation` | 24944 | [中文/English](docs/skills/activepieces-workflow-automation.md) |
 | `better-auth-application-authentication` | `security` | 30215 | [中文/English](docs/skills/better-auth-application-authentication.md) |
 | `plane-project-work-management` | `productivity-automation` | 60529 | [中文/English](docs/skills/plane-project-work-management.md) |
+| `qwen-code-agent-workflow` | `software-engineering-development` | 28410 | [中文/English](docs/skills/qwen-code-agent-workflow.md) |
+| `repomix-repository-context-packaging` | `productivity-automation` | 28791 | [中文/English](docs/skills/repomix-repository-context-packaging.md) |
+| `tldr-command-reference` | `docs-knowledge` | 63907 | [中文/English](docs/skills/tldr-command-reference.md) |
+| `authelia-sso-access-management` | `security` | 29234 | [中文/English](docs/skills/authelia-sso-access-management.md) |
+| `infracost-cloud-cost-review` | `devops-cloud-sre` | 12560 | [中文/English](docs/skills/infracost-cloud-cost-review.md) |
+| `pyroscope-continuous-profiling` | `devops-cloud-sre` | 11697 | [中文/English](docs/skills/pyroscope-continuous-profiling.md) |
 
-Latest star snapshot time: `2026-10-08T17:38:46+08:00`.
+Latest star snapshot time: `2026-10-11T17:34:44+08:00`.
 
 ## 安装 / Install
 
@@ -405,4 +411,4 @@ The machine-readable index lives in [registry.json](registry.json).
 
 Candidates below the 10K-star threshold or otherwise unsuitable as active sources are recorded only for observation and are not installable skills.
 
-See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), [2026-09-24 candidate observation](candidates/2026-09-24.md), [2026-09-25 candidate observation](candidates/2026-09-25.md), [2026-09-26 candidate observation](candidates/2026-09-26.md), [2026-10-03 candidate observation](candidates/2026-10-03.md), [2026-10-04 candidate observation](candidates/2026-10-04.md), [2026-10-05 candidate observation](candidates/2026-10-05.md), [2026-10-06 candidate observation](candidates/2026-10-06.md), [2026-10-07 candidate observation](candidates/2026-10-07.md), and [2026-10-08 candidate observation](candidates/2026-10-08.md).
+See [2026-08-12 candidate observation](candidates/2026-08-12.md), [2026-08-16 candidate observation](candidates/2026-08-16.md), [2026-08-23 candidate observation](candidates/2026-08-23.md), [2026-08-28 candidate observation](candidates/2026-08-28.md), [2026-08-29 candidate observation](candidates/2026-08-29.md), [2026-08-31 candidate observation](candidates/2026-08-31.md), [2026-09-03 candidate observation](candidates/2026-09-03.md), [2026-09-04 candidate observation](candidates/2026-09-04.md), [2026-09-13 candidate observation](candidates/2026-09-13.md), [2026-09-14 candidate observation](candidates/2026-09-14.md), [2026-09-18 candidate observation](candidates/2026-09-18.md), [2026-09-19 candidate observation](candidates/2026-09-19.md), [2026-09-24 candidate observation](candidates/2026-09-24.md), [2026-09-25 candidate observation](candidates/2026-09-25.md), [2026-09-26 candidate observation](candidates/2026-09-26.md), [2026-10-03 candidate observation](candidates/2026-10-03.md), [2026-10-04 candidate observation](candidates/2026-10-04.md), [2026-10-05 candidate observation](candidates/2026-10-05.md), [2026-10-06 candidate observation](candidates/2026-10-06.md), [2026-10-07 candidate observation](candidates/2026-10-07.md), [2026-10-08 candidate observation](candidates/2026-10-08.md), and [2026-10-11 candidate observation](candidates/2026-10-11.md).

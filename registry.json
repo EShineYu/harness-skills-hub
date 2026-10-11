@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-08T17:38:46+08:00",
+  "generated_at": "2026-10-11T17:34:44+08:00",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9759,6 +9759,120 @@
       "usage_doc": "docs/skills/plane-project-work-management.md",
       "status": "official",
       "aliases": ["plane-work-item-automation", "plane-project-operations"]
+    },
+    {
+      "slug": "qwen-code-agent-workflow",
+      "name": "qwen-code-agent-workflow",
+      "category": "software-engineering-development",
+      "tags": ["qwen-code", "coding-agent", "terminal", "mcp", "approvals", "automation"],
+      "source_url": "https://github.com/QwenLM/qwen-code",
+      "evidence_url": "https://api.github.com/repos/QwenLM/qwen-code",
+      "stars": 28410,
+      "stars_checked_at": "2026-10-11T17:34:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/qwen-code-agent-workflow",
+        "claude-code": "~/.claude/skills/qwen-code-agent-workflow"
+      },
+      "skill_path": "skills/software-engineering-development/qwen-code-agent-workflow",
+      "usage_doc": "docs/skills/qwen-code-agent-workflow.md",
+      "status": "official",
+      "aliases": ["qwen-code-workflow", "qwen-terminal-agent"]
+    },
+    {
+      "slug": "repomix-repository-context-packaging",
+      "name": "repomix-repository-context-packaging",
+      "category": "productivity-automation",
+      "tags": ["repomix", "repository-context", "llm", "codebase", "prompt-engineering", "secrets"],
+      "source_url": "https://github.com/yamadashy/repomix",
+      "evidence_url": "https://api.github.com/repos/yamadashy/repomix",
+      "stars": 28791,
+      "stars_checked_at": "2026-10-11T17:34:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/repomix-repository-context-packaging",
+        "claude-code": "~/.claude/skills/repomix-repository-context-packaging"
+      },
+      "skill_path": "skills/productivity-automation/repomix-repository-context-packaging",
+      "usage_doc": "docs/skills/repomix-repository-context-packaging.md",
+      "status": "official",
+      "aliases": ["repomix-context-packaging", "ai-repository-bundle"]
+    },
+    {
+      "slug": "tldr-command-reference",
+      "name": "tldr-command-reference",
+      "category": "docs-knowledge",
+      "tags": ["tldr", "cli", "command-reference", "shell", "documentation", "cross-platform"],
+      "source_url": "https://github.com/tldr-pages/tldr",
+      "evidence_url": "https://api.github.com/repos/tldr-pages/tldr",
+      "stars": 63907,
+      "stars_checked_at": "2026-10-11T17:34:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/tldr-command-reference",
+        "claude-code": "~/.claude/skills/tldr-command-reference"
+      },
+      "skill_path": "skills/docs-knowledge/tldr-command-reference",
+      "usage_doc": "docs/skills/tldr-command-reference.md",
+      "status": "official",
+      "aliases": ["tldr-cli-reference", "concise-command-docs"]
+    },
+    {
+      "slug": "authelia-sso-access-management",
+      "name": "authelia-sso-access-management",
+      "category": "security",
+      "tags": ["authelia", "sso", "mfa", "oidc", "access-control", "reverse-proxy", "iam"],
+      "source_url": "https://github.com/authelia/authelia",
+      "evidence_url": "https://api.github.com/repos/authelia/authelia",
+      "stars": 29234,
+      "stars_checked_at": "2026-10-11T17:34:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/authelia-sso-access-management",
+        "claude-code": "~/.claude/skills/authelia-sso-access-management"
+      },
+      "skill_path": "skills/security/authelia-sso-access-management",
+      "usage_doc": "docs/skills/authelia-sso-access-management.md",
+      "status": "official",
+      "aliases": ["authelia-sso-review", "authelia-mfa-access-control"]
+    },
+    {
+      "slug": "infracost-cloud-cost-review",
+      "name": "infracost-cloud-cost-review",
+      "category": "devops-cloud-sre",
+      "tags": ["infracost", "cloud-cost", "finops", "terraform", "budgets", "ci-policy"],
+      "source_url": "https://github.com/infracost/infracost",
+      "evidence_url": "https://api.github.com/repos/infracost/infracost",
+      "stars": 12560,
+      "stars_checked_at": "2026-10-11T17:34:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/infracost-cloud-cost-review",
+        "claude-code": "~/.claude/skills/infracost-cloud-cost-review"
+      },
+      "skill_path": "skills/devops-cloud-sre/infracost-cloud-cost-review",
+      "usage_doc": "docs/skills/infracost-cloud-cost-review.md",
+      "status": "official",
+      "aliases": ["infracost-finops-review", "terraform-cost-estimation"]
+    },
+    {
+      "slug": "pyroscope-continuous-profiling",
+      "name": "pyroscope-continuous-profiling",
+      "category": "devops-cloud-sre",
+      "tags": ["pyroscope", "continuous-profiling", "performance", "flamegraph", "observability", "grafana"],
+      "source_url": "https://github.com/grafana/pyroscope",
+      "evidence_url": "https://api.github.com/repos/grafana/pyroscope",
+      "stars": 11697,
+      "stars_checked_at": "2026-10-11T17:34:44+08:00",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/pyroscope-continuous-profiling",
+        "claude-code": "~/.claude/skills/pyroscope-continuous-profiling"
+      },
+      "skill_path": "skills/devops-cloud-sre/pyroscope-continuous-profiling",
+      "usage_doc": "docs/skills/pyroscope-continuous-profiling.md",
+      "status": "official",
+      "aliases": ["grafana-pyroscope", "continuous-profile-investigation"]
     }
   ]
 }

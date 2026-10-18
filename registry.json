@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-11T17:34:44+08:00",
+  "generated_at": "2026-10-18T11:58:02Z",
   "minimum_source_stars": 10000,
   "skills": [
     {
@@ -9873,6 +9873,25 @@
       "usage_doc": "docs/skills/pyroscope-continuous-profiling.md",
       "status": "official",
       "aliases": ["grafana-pyroscope", "continuous-profile-investigation"]
+    },
+    {
+      "slug": "github-mcp-server-integration",
+      "name": "github-mcp-server-integration",
+      "category": "devops-cloud-sre",
+      "tags": ["github", "mcp", "model-context-protocol", "repository-automation", "pull-requests", "issues", "code-search"],
+      "source_url": "https://github.com/github/github-mcp-server",
+      "evidence_url": "https://api.github.com/repos/github/github-mcp-server",
+      "stars": 33716,
+      "stars_checked_at": "2026-10-18T11:58:02Z",
+      "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
+      "install_paths": {
+        "codex": "~/.codex/skills/github-mcp-server-integration",
+        "claude-code": "~/.claude/skills/github-mcp-server-integration"
+      },
+      "skill_path": "skills/devops-cloud-sre/github-mcp-server-integration",
+      "usage_doc": "docs/skills/github-mcp-server-integration.md",
+      "status": "official",
+      "aliases": ["github-mcp-integration", "github-tools-mcp"]
     }
   ]
 }

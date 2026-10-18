@@ -87,6 +87,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
 | `github-actions-workflow-review` | `devops-cloud-sre` | 71334 | [中文/English](docs/skills/github-actions-workflow-review.md) |
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
+| `github-mcp-server-integration` | `devops-cloud-sre` | 33716 | [中文/English](docs/skills/github-mcp-server-integration.md) |
 | `jaeger-trace-investigation` | `devops-cloud-sre` | 23089 | [中文/English](docs/skills/jaeger-trace-investigation.md) |
 | `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |

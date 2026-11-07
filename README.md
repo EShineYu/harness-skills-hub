@@ -40,11 +40,13 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `eslint-javascript-quality` | `software-engineering-development` | 27508 | [中文/English](docs/skills/eslint-javascript-quality.md) |
 | `eslint-static-analysis` | `software-engineering-development` | 27505 | [中文/English](docs/skills/eslint-static-analysis.md) |
 | `fastapi-service-development` | `software-engineering-development` | 100351 | [中文/English](docs/skills/fastapi-service-development.md) |
+| `deno-runtime-development` | `software-engineering-development` | 108360 | [中文/English](docs/skills/deno-runtime-development.md) |
 | `github-ci-repair` | `software-engineering-development` | 23799 | [中文/English](docs/skills/github-ci-repair.md) |
 | `go-code-quality-review` | `software-engineering-development` | 135317 | [中文/English](docs/skills/go-code-quality-review.md) |
 | `nextjs-app-router-review` | `software-engineering-development` | 141016 | [中文/English](docs/skills/nextjs-app-router-review.md) |
 | `pydantic-model-validation` | `software-engineering-development` | 28473 | [中文/English](docs/skills/pydantic-model-validation.md) |
 | `react-application-development` | `software-engineering-development` | 247085 | [中文/English](docs/skills/react-application-development.md) |
+
 | `react-hook-form-review` | `software-engineering-development` | 44792 | [中文/English](docs/skills/react-hook-form-review.md) |
 | `ruff-python-quality` | `software-engineering-development` | 48483 | [中文/English](docs/skills/ruff-python-quality.md) |
 | `ruff-python-quality-review` | `software-engineering-development` | 48750 | [中文/English](docs/skills/ruff-python-quality-review.md) |
@@ -86,6 +88,8 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docker-container-build-review` | `devops-cloud-sre` | 71895 | [中文/English](docs/skills/docker-container-build-review.md) |
 | `docker-container-troubleshooting` | `devops-cloud-sre` | 71881 | [中文/English](docs/skills/docker-container-troubleshooting.md) |
 | `github-actions-workflow-review` | `devops-cloud-sre` | 71334 | [中文/English](docs/skills/github-actions-workflow-review.md) |
+| `github-actions-workflow-authoring` | `devops-cloud-sre` | 12007 | [中文/English](docs/skills/github-actions-workflow-authoring.md) |
+
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `github-mcp-server-integration` | `devops-cloud-sre` | 33716 | [中文/English](docs/skills/github-mcp-server-integration.md) |
 | `jaeger-trace-investigation` | `devops-cloud-sre` | 23089 | [中文/English](docs/skills/jaeger-trace-investigation.md) |
@@ -235,6 +239,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `effect-typescript-application-development` | `software-engineering-development` | 15500 | [中文/English](docs/skills/effect-typescript-application-development.md) |
 | `spec-driven-development` | `software-engineering-development` | 131780 | [中文/English](docs/skills/spec-driven-development.md) |
 | `nodejs-best-practices-review` | `software-engineering-development` | 105601 | [中文/English](docs/skills/nodejs-best-practices-review.md) |
+| `nodejs-runtime-maintenance` | `software-engineering-development` | 120242 | [中文/English](docs/skills/nodejs-runtime-maintenance.md) |
 | `testify-go-testing` | `testing-qa` | 26184 | [中文/English](docs/skills/testify-go-testing.md) |
 | `promptfoo-llm-evaluation-testing` | `testing-qa` | 24611 | [中文/English](docs/skills/promptfoo-llm-evaluation-testing.md) |
 | `vector-observability-pipeline` | `devops-cloud-sre` | 22463 | [中文/English](docs/skills/vector-observability-pipeline.md) |
@@ -391,6 +396,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pyroscope-continuous-profiling` | `devops-cloud-sre` | 11697 | [中文/English](docs/skills/pyroscope-continuous-profiling.md) |
 
 Latest star snapshot time: `2026-10-11T17:34:44+08:00`.
+
 
 ## 安装 / Install
 

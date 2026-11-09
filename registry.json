@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-10-18T11:58:02Z",
+  "generated_at": "2026-11-09T09:35:36Z",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -9952,6 +9952,99 @@
       "status": "official",
       "aliases": ["github-mcp-integration", "github-tools-mcp"]
 
+    },
+    {
+      "slug": "lit-web-component-development",
+      "name": "lit-web-component-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "lit",
+        "frontend"
+      ],
+      "source_url": "https://github.com/lit/lit",
+      "evidence_url": "https://api.github.com/repos/lit/lit",
+      "stars": 21892,
+      "stars_checked_at": "2026-11-09T09:35:36Z",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/lit-web-component-development",
+        "claude-code": "~/.claude/skills/lit-web-component-development"
+      },
+      "skill_path": "skills/software-engineering-development/lit-web-component-development",
+      "usage_doc": "docs/skills/lit-web-component-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "solidjs-reactive-ui-development",
+      "name": "solidjs-reactive-ui-development",
+      "category": "software-engineering-development",
+      "tags": [
+        "solidjs",
+        "frontend"
+      ],
+      "source_url": "https://github.com/solidjs/solid",
+      "evidence_url": "https://api.github.com/repos/solidjs/solid",
+      "stars": 36353,
+      "stars_checked_at": "2026-11-09T09:35:36Z",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/solidjs-reactive-ui-development",
+        "claude-code": "~/.claude/skills/solidjs-reactive-ui-development"
+      },
+      "skill_path": "skills/software-engineering-development/solidjs-reactive-ui-development",
+      "usage_doc": "docs/skills/solidjs-reactive-ui-development.md",
+      "status": "official"
+    },
+    {
+      "slug": "echarts-data-visualization",
+      "name": "echarts-data-visualization",
+      "category": "product-design",
+      "tags": [
+        "apache",
+        "charts"
+      ],
+      "source_url": "https://github.com/apache/echarts",
+      "evidence_url": "https://api.github.com/repos/apache/echarts",
+      "stars": 67696,
+      "stars_checked_at": "2026-11-09T09:35:36Z",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/echarts-data-visualization",
+        "claude-code": "~/.claude/skills/echarts-data-visualization"
+      },
+      "skill_path": "skills/product-design/echarts-data-visualization",
+      "usage_doc": "docs/skills/echarts-data-visualization.md",
+      "status": "official"
     }
   ]
 }

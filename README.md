@@ -33,6 +33,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
+| `lit-web-component-development` | `software-engineering-development` | 21892 | [中文/English](docs/skills/lit-web-component-development.md) |
+| `solidjs-reactive-ui-development` | `software-engineering-development` | 36353 | [中文/English](docs/skills/solidjs-reactive-ui-development.md) |
+| `echarts-data-visualization` | `product-design` | 67696 | [中文/English](docs/skills/echarts-data-visualization.md) |
 | `angular-frontend-development` | `software-engineering-development` | 100704 | [中文/English](docs/skills/angular-frontend-development.md) |
 | `backstage-developer-portal` | `software-engineering-development` | 34138 | [中文/English](docs/skills/backstage-developer-portal.md) |
 | `biome-web-toolchain-review` | `software-engineering-development` | 25348 | [中文/English](docs/skills/biome-web-toolchain-review.md) |

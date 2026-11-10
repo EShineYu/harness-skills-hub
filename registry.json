@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-09T09:35:36Z",
+  "generated_at": "2026-11-10T09:36:54.489409+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -2477,12 +2477,12 @@
       ],
       "source_url": "https://github.com/hadolint/hadolint",
       "evidence_url": "https://api.github.com/repos/hadolint/hadolint",
-      "stars": 12296,
+      "stars": 12522,
       "aliases": [
         "dockerfile-hardening",
         "container-security-review"
       ],
-      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "stars_checked_at": "2026-11-10T09:36:56.398317+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -4641,8 +4641,8 @@
       ],
       "source_url": "https://github.com/duckdb/duckdb",
       "evidence_url": "https://api.github.com/repos/duckdb/duckdb",
-      "stars": 39961,
-      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "stars": 42954,
+      "stars_checked_at": "2026-11-10T09:36:55.559729+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -10044,6 +10044,39 @@
       },
       "skill_path": "skills/product-design/echarts-data-visualization",
       "usage_doc": "docs/skills/echarts-data-visualization.md",
+      "status": "official"
+    },
+    {
+      "slug": "sqlfluff-sql-linting",
+      "name": "sqlfluff-sql-linting",
+      "category": "testing-qa",
+      "tags": [
+        "sql",
+        "lint",
+        "sqlfluff",
+        "dbt"
+      ],
+      "source_url": "https://github.com/sqlfluff/sqlfluff",
+      "evidence_url": "https://api.github.com/repos/sqlfluff/sqlfluff",
+      "stars": 10018,
+      "stars_checked_at": "2026-11-10T09:36:54.489409+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/sqlfluff-sql-linting",
+        "claude-code": "~/.claude/skills/sqlfluff-sql-linting"
+      },
+      "skill_path": "skills/testing-qa/sqlfluff-sql-linting",
+      "usage_doc": "docs/skills/sqlfluff-sql-linting.md",
       "status": "official"
     }
   ]

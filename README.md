@@ -33,6 +33,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
+| `sqlfluff-sql-linting` | `testing-qa` | 10018 | [中文/English](docs/skills/sqlfluff-sql-linting.md) |
 | `lit-web-component-development` | `software-engineering-development` | 21892 | [中文/English](docs/skills/lit-web-component-development.md) |
 | `solidjs-reactive-ui-development` | `software-engineering-development` | 36353 | [中文/English](docs/skills/solidjs-reactive-ui-development.md) |
 | `echarts-data-visualization` | `product-design` | 67696 | [中文/English](docs/skills/echarts-data-visualization.md) |
@@ -120,7 +121,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 13544 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
-| `duckdb-analytics-review` | `data-ai-ml` | 39961 | [中文/English](docs/skills/duckdb-analytics-review.md) |
+| `duckdb-analytics-review` | `data-ai-ml` | 42954 | [中文/English](docs/skills/duckdb-analytics-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 | `flink-stream-processing-review` | `data-ai-ml` | 26256 | [中文/English](docs/skills/flink-stream-processing-review.md) |
 | `great-expectations-data-quality` | `data-ai-ml` | 11711 | [中文/English](docs/skills/great-expectations-data-quality.md) |
@@ -144,7 +145,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ollama-local-inference` | `data-ai-ml` | 178544 | [中文/English](docs/skills/ollama-local-inference.md) |
 | `litellm-llm-gateway-operations` | `data-ai-ml` | 56982 | [中文/English](docs/skills/litellm-llm-gateway-operations.md) |
 | `qdrant-vector-search-review` | `data-ai-ml` | 34135 | [中文/English](docs/skills/qdrant-vector-search-review.md) |
-| `dockerfile-container-hardening` | `security` | 12296 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
+| `dockerfile-container-hardening` | `security` | 12522 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
 | `gitleaks-secret-scanning` | `security` | 28231 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
 | `keycloak-identity-access-management` | `security` | 36177 | [中文/English](docs/skills/keycloak-identity-access-management.md) |
 | `owasp-secure-code-review` | `security` | 32811 | [中文/English](docs/skills/owasp-secure-code-review.md) |
@@ -398,7 +399,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `infracost-cloud-cost-review` | `devops-cloud-sre` | 12560 | [中文/English](docs/skills/infracost-cloud-cost-review.md) |
 | `pyroscope-continuous-profiling` | `devops-cloud-sre` | 11697 | [中文/English](docs/skills/pyroscope-continuous-profiling.md) |
 
-Latest star snapshot time: `2026-10-11T17:34:44+08:00`.
+最新部分来源复核 / Latest partial source review: `2026-11-10T09:36:54.489409+00:00`. 各条目时间以 registry 为准 / See registry for per-entry timestamps.
 
 
 ## 安装 / Install
@@ -416,6 +417,8 @@ See [installers/client-install.md](installers/client-install.md).
 The machine-readable index lives in [registry.json](registry.json).
 
 ## 候选观察 / Candidate Observations
+
+最新观察 / Latest observation: [2026-11-10](candidates/2026-11-10.md).
 
 未达 10K stars 门槛的候选仅记录在观察区，不能作为正式可安装 skill。
 

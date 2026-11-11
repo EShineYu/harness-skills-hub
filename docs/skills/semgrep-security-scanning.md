@@ -2,28 +2,36 @@
 
 ## 中文
 
-用途：添加、运行、审查或分诊 Semgrep 静态分析规则，覆盖安全、供应链、代码质量、CI gate、误报和自定义规则开发。
+用途：配置与运行扫描、测试自定义规则并处理误报和 CI 门禁。
 
-适合安装到：Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Continue、Cline、Roo Code、Aider。
-
-安装示例：
+安装单个 skill（先创建父目录；目标已存在时先比较内容，避免覆盖本地定制）：
 
 ```bash
+mkdir -p ~/.codex/skills ~/.claude/skills
 cp -R skills/security/semgrep-security-scanning ~/.codex/skills/semgrep-security-scanning
+# Claude Code 可替换目标为 ~/.claude/skills/semgrep-security-scanning
 ```
 
-来源证据：`semgrep/semgrep`，检查时 stars 为 `15845`，时间 `2026-07-12T17:33:58+08:00`。
+Codex、Claude Code 可按各自配置加载 skill；其他客户端按[客户端安装指南](../../installers/client-install.md)引用所选 `SKILL.md`，不承诺原生发现。实际发现行为需在所用客户端验证。
+
+使用时提供扫描范围、现有配置和 CI 命令；输出应包含发现证据、误报依据和未扫描范围。不要公开密钥值，不以扩大忽略范围代替修复。
+
+来源：[上游仓库](https://github.com/semgrep/semgrep)；[GitHub API 证据](https://api.github.com/repos/semgrep/semgrep)。检查时间 `2026-11-11T09:35:02.350220+00:00`，stars `17604`。本包是本仓库维护的适配流程，不是上游官方发布的 skill。
 
 ## English
 
-Purpose: use this skill to add, run, review, or triage Semgrep static-analysis rules for security, supply-chain, code-quality, CI gating, false positives, and custom rule development.
+Purpose: Configure scans, test custom rules, and triage false positives and CI gates.
 
-Recommended clients: Codex, Claude Code, Cursor, Gemini CLI, Windsurf, Continue, Cline, Roo Code, Aider.
-
-Install example:
+Install one skill (create parent folders first; compare an existing destination before copying to preserve local customizations):
 
 ```bash
+mkdir -p ~/.codex/skills ~/.claude/skills
 cp -R skills/security/semgrep-security-scanning ~/.codex/skills/semgrep-security-scanning
+# For Claude Code use ~/.claude/skills/semgrep-security-scanning as the destination.
 ```
 
-Source evidence: `semgrep/semgrep`, `15845` stars at `2026-07-12T17:33:58+08:00`.
+Codex and Claude Code can load skills according to their configuration. For other clients, reference the selected `SKILL.md` through the [client guide](../../installers/client-install.md); native discovery is not promised and must be verified in the actual client.
+
+Provide scan scope, existing configuration and CI commands. Report finding evidence, false-positive rationale and unscanned scope. Never expose secret values or substitute broader ignores for fixes.
+
+Source: [upstream repository](https://github.com/semgrep/semgrep); [GitHub API evidence](https://api.github.com/repos/semgrep/semgrep). Checked `2026-11-11T09:35:02.350220+00:00`, stars `17604`. This package is a locally maintained workflow adapter, not an upstream-published skill.

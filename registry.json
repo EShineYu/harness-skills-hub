@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-10T09:36:54.489409+00:00",
+  "generated_at": "2026-11-11T09:35:02.352554+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -2516,8 +2516,8 @@
       ],
       "source_url": "https://github.com/gitleaks/gitleaks",
       "evidence_url": "https://api.github.com/repos/gitleaks/gitleaks",
-      "stars": 28231,
-      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "stars": 30896,
+      "stars_checked_at": "2026-11-11T09:35:02.327788+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2624,8 +2624,8 @@
       ],
       "source_url": "https://github.com/semgrep/semgrep",
       "evidence_url": "https://api.github.com/repos/semgrep/semgrep",
-      "stars": 15900,
-      "stars_checked_at": "2026-07-16T17:36:22+08:00",
+      "stars": 17604,
+      "stars_checked_at": "2026-11-11T09:35:02.350220+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2662,8 +2662,8 @@
       ],
       "source_url": "https://github.com/semgrep/semgrep",
       "evidence_url": "https://api.github.com/repos/semgrep/semgrep",
-      "stars": 15845,
-      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "stars": 17604,
+      "stars_checked_at": "2026-11-11T09:35:02.350220+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2765,8 +2765,8 @@
       ],
       "source_url": "https://github.com/aquasecurity/trivy",
       "evidence_url": "https://api.github.com/repos/aquasecurity/trivy",
-      "stars": 36921,
-      "stars_checked_at": "2026-07-15T17:32:10+08:00",
+      "stars": 39227,
+      "stars_checked_at": "2026-11-11T09:35:02.352554+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2799,12 +2799,12 @@
       ],
       "source_url": "https://github.com/aquasecurity/trivy",
       "evidence_url": "https://api.github.com/repos/aquasecurity/trivy",
-      "stars": 36965,
+      "stars": 39227,
       "aliases": [
         "trivy-security-scan",
         "container-vulnerability-scanning"
       ],
-      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "stars_checked_at": "2026-11-11T09:35:02.352554+00:00",
       "clients": [
         "codex",
         "claude-code",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-11T09:35:02.352554+00:00",
+  "generated_at": "2026-11-12T09:31:58.588165+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -2910,14 +2910,14 @@
         "mdx",
         "versioning"
       ],
-      "source_url": "https://github.com/facebook/docusaurus",
-      "evidence_url": "https://api.github.com/repos/facebook/docusaurus",
-      "stars": 65653,
+      "source_url": "https://github.com/meta/docusaurus",
+      "evidence_url": "https://api.github.com/repos/meta/docusaurus",
+      "stars": 66716,
       "aliases": [
         "docusaurus-docs-review",
         "docs-site-maintenance"
       ],
-      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "stars_checked_at": "2026-11-12T09:31:58.588165+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -3022,8 +3022,8 @@
       ],
       "source_url": "https://github.com/mkdocs/mkdocs",
       "evidence_url": "https://api.github.com/repos/mkdocs/mkdocs",
-      "stars": 22255,
-      "stars_checked_at": "2026-07-14T17:34:52+08:00",
+      "stars": 22544,
+      "stars_checked_at": "2026-11-12T09:31:57.694857+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -3057,8 +3057,8 @@
       ],
       "source_url": "https://github.com/mkdocs/mkdocs",
       "evidence_url": "https://api.github.com/repos/mkdocs/mkdocs",
-      "stars": 22271,
-      "stars_checked_at": "2026-07-22T17:33:11+08:00",
+      "stars": 22544,
+      "stars_checked_at": "2026-11-12T09:31:57.694857+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -6348,8 +6348,8 @@
       ],
       "source_url": "https://github.com/vuejs/vitepress",
       "evidence_url": "https://api.github.com/repos/vuejs/vitepress",
-      "stars": 18207,
-      "stars_checked_at": "2026-08-20T17:33:45+08:00",
+      "stars": 18488,
+      "stars_checked_at": "2026-11-12T09:31:58.012885+00:00",
       "clients": [
         "codex",
         "claude-code",

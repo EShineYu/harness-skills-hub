@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-12T09:31:58.588165+00:00",
+  "generated_at": "2026-11-13T09:35:45.648579+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -3601,8 +3601,8 @@
       ],
       "source_url": "https://github.com/n8n-io/n8n",
       "evidence_url": "https://api.github.com/repos/n8n-io/n8n",
-      "stars": 196628,
-      "stars_checked_at": "2026-07-16T17:36:22+08:00",
+      "stars": 210361,
+      "stars_checked_at": "2026-11-13T09:35:44.164401+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -4424,8 +4424,8 @@
       ],
       "source_url": "https://github.com/temporalio/temporal",
       "evidence_url": "https://api.github.com/repos/temporalio/temporal",
-      "stars": 23532,
-      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "stars": 24375,
+      "stars_checked_at": "2026-11-13T09:35:45.648579+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -9769,8 +9769,8 @@
       "tags": ["activepieces", "automation", "workflows", "ai-agents", "mcp", "triggers"],
       "source_url": "https://github.com/activepieces/activepieces",
       "evidence_url": "https://api.github.com/repos/activepieces/activepieces",
-      "stars": 24944,
-      "stars_checked_at": "2026-10-08T17:38:46+08:00",
+      "stars": 25511,
+      "stars_checked_at": "2026-11-13T09:35:44.875732+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/activepieces-workflow-automation",

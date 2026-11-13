@@ -2,28 +2,32 @@
 
 ## 中文
 
-用途：设计、审查、调试或交接 n8n 风格自动化工作流，包括 trigger、node、凭据、重试、webhook、定时任务、分支、幂等和运维监控。
+用途：设计、审查或调试 n8n 触发器、节点、凭据、重试及幂等工作流。
 
-适合安装到：Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Continue、Cline、Roo Code、Aider。
-
-安装示例：
+安装：先确认目标目录不存在，再从仓库根目录执行所需客户端的命令；更新已有安装前先比较文件，避免嵌套复制或覆盖自定义内容。
 
 ```bash
-cp -R skills/productivity-automation/n8n-workflow-automation ~/.codex/skills/n8n-workflow-automation
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/productivity-automation/n8n-workflow-automation "$HOME/.codex/skills/n8n-workflow-automation"
+cp -R skills/productivity-automation/n8n-workflow-automation "$HOME/.claude/skills/n8n-workflow-automation"
 ```
 
-来源证据：`n8n-io/n8n`，检查时 stars 为 `196628`，时间 `2026-07-16T17:36:22+08:00`。
+Codex / Claude Code 使用单目录安装。Cursor、Gemini CLI、Cline/Roo Code、Continue、Windsurf 按客户端支持的规则或上下文方式引用所选 `SKILL.md`；Aider 可用 `/read`。未核验这些客户端的原生 skills 自动发现。详见[客户端安装说明](../../installers/client-install.md)。
+
+来源：[上游仓库](https://github.com/n8n-io/n8n)；[GitHub API 证据](https://api.github.com/repos/n8n-io/n8n)。在 `2026-11-13T09:35:44.164401+00:00` 检查为 **210361 stars**，未归档。本仓库维护精选适配版，并非上游官方 skill。
 
 ## English
 
-Purpose: use this skill to design, review, debug, or hand off n8n-style automation workflows, including triggers, nodes, credentials, retries, webhooks, schedules, branching, idempotency, and operations.
+Purpose: Design, review, or debug n8n triggers, nodes, credentials, retries, and idempotent workflows.
 
-Recommended clients: Codex, Claude Code, Cursor, Gemini CLI, Windsurf, Continue, Cline, Roo Code, Aider.
-
-Install example:
+Install: confirm the destination does not exist, then run the command for your chosen client from the repository root. Compare existing installations before updating to avoid nested copies or overwriting custom content.
 
 ```bash
-cp -R skills/productivity-automation/n8n-workflow-automation ~/.codex/skills/n8n-workflow-automation
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/productivity-automation/n8n-workflow-automation "$HOME/.codex/skills/n8n-workflow-automation"
+cp -R skills/productivity-automation/n8n-workflow-automation "$HOME/.claude/skills/n8n-workflow-automation"
 ```
 
-Source evidence: `n8n-io/n8n`, `196628` stars at `2026-07-16T17:36:22+08:00`.
+Codex / Claude Code use single-folder installation. Reference the selected `SKILL.md` through supported rules or context in Cursor, Gemini CLI, Cline/Roo Code, Continue, and Windsurf; Aider can use `/read`. Native skill discovery has not been verified. See the [client installation guide](../../installers/client-install.md).
+
+Source: [upstream repository](https://github.com/n8n-io/n8n); [GitHub API evidence](https://api.github.com/repos/n8n-io/n8n). Checked at `2026-11-13T09:35:44.164401+00:00`: **210361 stars**, not archived. This hub maintains a curated adapter, not an upstream official skill.

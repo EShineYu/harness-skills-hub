@@ -2,32 +2,36 @@
 
 ## 中文
 
-用途：设计或审查 Temporal workflow、activity、signal、query、retry、timeout、确定性、版本演进和 durable execution 恢复行为。
+用途：审查 Temporal workflow 和 activity 的重试、确定性、版本演进、回放与恢复行为。
 
-适合安装到：Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Continue、Cline、Roo Code、Aider。
-
-安装示例：
+安装：先确认目标目录不存在，再从仓库根目录执行所需客户端的命令；更新已有安装前先比较文件，避免嵌套复制或覆盖自定义内容。
 
 ```bash
-cp -R skills/domain-specific/temporal-workflow-durability-review ~/.codex/skills/temporal-workflow-durability-review
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/domain-specific/temporal-workflow-durability-review "$HOME/.codex/skills/temporal-workflow-durability-review"
+cp -R skills/domain-specific/temporal-workflow-durability-review "$HOME/.claude/skills/temporal-workflow-durability-review"
 ```
 
-来源证据：[temporalio/temporal](https://github.com/temporalio/temporal)，检查时 stars 为 `23532`，时间 `2026-10-08T17:38:46+08:00`；实时证据见 [GitHub API](https://api.github.com/repos/temporalio/temporal)。
+Codex / Claude Code 使用单目录安装。Cursor、Gemini CLI、Cline/Roo Code、Continue、Windsurf 按客户端支持的规则或上下文方式引用所选 `SKILL.md`；Aider 可用 `/read`。未核验这些客户端的原生 skills 自动发现。详见[客户端安装说明](../../installers/client-install.md)。
 
-官方文档：[Temporal Documentation](https://docs.temporal.io/)（HTTP 200）。
+来源：[上游仓库](https://github.com/temporalio/temporal)；[GitHub API 证据](https://api.github.com/repos/temporalio/temporal)。在 `2026-11-13T09:35:45.648579+00:00` 检查为 **24375 stars**，未归档。本仓库维护精选适配版，并非上游官方 skill。
+
+官方文档：[Temporal Documentation](https://docs.temporal.io/)（本轮未重新检查可达性）。
 
 ## English
 
-Purpose: use this skill to design or review Temporal workflows, activities, signals, queries, retries, timeouts, determinism, versioning, and durable execution recovery.
+Purpose: Review Temporal workflows and activities for retries, determinism, versioning, replay, and recovery.
 
-Recommended clients: Codex, Claude Code, Cursor, Gemini CLI, Windsurf, Continue, Cline, Roo Code, Aider.
-
-Install example:
+Install: confirm the destination does not exist, then run the command for your chosen client from the repository root. Compare existing installations before updating to avoid nested copies or overwriting custom content.
 
 ```bash
-cp -R skills/domain-specific/temporal-workflow-durability-review ~/.codex/skills/temporal-workflow-durability-review
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/domain-specific/temporal-workflow-durability-review "$HOME/.codex/skills/temporal-workflow-durability-review"
+cp -R skills/domain-specific/temporal-workflow-durability-review "$HOME/.claude/skills/temporal-workflow-durability-review"
 ```
 
-Source evidence: [temporalio/temporal](https://github.com/temporalio/temporal), with `23532` stars at `2026-10-08T17:38:46+08:00`; live evidence is available from the [GitHub API](https://api.github.com/repos/temporalio/temporal).
+Codex / Claude Code use single-folder installation. Reference the selected `SKILL.md` through supported rules or context in Cursor, Gemini CLI, Cline/Roo Code, Continue, and Windsurf; Aider can use `/read`. Native skill discovery has not been verified. See the [client installation guide](../../installers/client-install.md).
 
-Official documentation: [Temporal Documentation](https://docs.temporal.io/) (HTTP 200).
+Source: [upstream repository](https://github.com/temporalio/temporal); [GitHub API evidence](https://api.github.com/repos/temporalio/temporal). Checked at `2026-11-13T09:35:45.648579+00:00`: **24375 stars**, not archived. This hub maintains a curated adapter, not an upstream official skill.
+
+Official documentation: [Temporal Documentation](https://docs.temporal.io/) (reachability was not rechecked in this run).

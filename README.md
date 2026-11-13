@@ -191,7 +191,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |
 | `deno-runtime-tooling` | `productivity-automation` | 108221 | [中文/English](docs/skills/deno-runtime-tooling.md) |
 | `github-cli-workflow` | `productivity-automation` | 45824 | [中文/English](docs/skills/github-cli-workflow.md) |
-| `n8n-workflow-automation` | `productivity-automation` | 196628 | [中文/English](docs/skills/n8n-workflow-automation.md) |
+| `n8n-workflow-automation` | `productivity-automation` | 210361 | [中文/English](docs/skills/n8n-workflow-automation.md) |
 | `nx-monorepo-task-graph` | `productivity-automation` | 29164 | [中文/English](docs/skills/nx-monorepo-task-graph.md) |
 | `pnpm-workspace-dependency-management` | `productivity-automation` | 35858 | [中文/English](docs/skills/pnpm-workspace-dependency-management.md) |
 | `pnpm-workspace-maintenance` | `productivity-automation` | 35926 | [中文/English](docs/skills/pnpm-workspace-maintenance.md) |
@@ -225,7 +225,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `spring-boot-service-maintenance` | `domain-specific` | 81213 | [中文/English](docs/skills/spring-boot-service-maintenance.md) |
 | `strapi-content-platform-development` | `domain-specific` | 72849 | [中文/English](docs/skills/strapi-content-platform-development.md) |
 | `supabase-app-integration-review` | `domain-specific` | 106704 | [中文/English](docs/skills/supabase-app-integration-review.md) |
-| `temporal-workflow-durability-review` | `domain-specific` | 23532 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
+| `temporal-workflow-durability-review` | `domain-specific` | 24375 | [中文/English](docs/skills/temporal-workflow-durability-review.md) |
 | `trpc-end-to-end-api-design` | `domain-specific` | 40503 | [中文/English](docs/skills/trpc-end-to-end-api-design.md) |
 | `zod-schema-validation-review` | `domain-specific` | 43287 | [中文/English](docs/skills/zod-schema-validation-review.md) |
 | `dapr-distributed-app-review` | `domain-specific` | 26020 | [中文/English](docs/skills/dapr-distributed-app-review.md) |
@@ -389,7 +389,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `penpot-design-handoff` | `product-design` | 60774 | [中文/English](docs/skills/penpot-design-handoff.md) |
 | `docling-document-intelligence` | `docs-knowledge` | 68522 | [中文/English](docs/skills/docling-document-intelligence.md) |
 | `microsoft-agent-framework-orchestration` | `data-ai-ml` | 14001 | [中文/English](docs/skills/microsoft-agent-framework-orchestration.md) |
-| `activepieces-workflow-automation` | `productivity-automation` | 24944 | [中文/English](docs/skills/activepieces-workflow-automation.md) |
+| `activepieces-workflow-automation` | `productivity-automation` | 25511 | [中文/English](docs/skills/activepieces-workflow-automation.md) |
 | `better-auth-application-authentication` | `security` | 30215 | [中文/English](docs/skills/better-auth-application-authentication.md) |
 | `plane-project-work-management` | `productivity-automation` | 60529 | [中文/English](docs/skills/plane-project-work-management.md) |
 | `qwen-code-agent-workflow` | `software-engineering-development` | 28410 | [中文/English](docs/skills/qwen-code-agent-workflow.md) |

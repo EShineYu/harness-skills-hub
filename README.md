@@ -76,12 +76,12 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `locust-load-testing` | `testing-qa` | 28041 | [中文/English](docs/skills/locust-load-testing.md) |
 | `msw-api-mocking` | `testing-qa` | 18111 | [中文/English](docs/skills/msw-api-mocking.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
-| `pytest-python-testing` | `testing-qa` | 14339 | [中文/English](docs/skills/pytest-python-testing.md) |
-| `pytest-test-suite-design` | `testing-qa` | 14325 | [中文/English](docs/skills/pytest-test-suite-design.md) |
-| `pytest-test-suite-maintenance` | `testing-qa` | 14345 | [中文/English](docs/skills/pytest-test-suite-maintenance.md) |
+| `pytest-python-testing` | `testing-qa` | 14683 | [中文/English](docs/skills/pytest-python-testing.md) |
+| `pytest-test-suite-design` | `testing-qa` | 14683 | [中文/English](docs/skills/pytest-test-suite-design.md) |
+| `pytest-test-suite-maintenance` | `testing-qa` | 14683 | [中文/English](docs/skills/pytest-test-suite-maintenance.md) |
 | `react-component-testing` | `testing-qa` | 19633 | [中文/English](docs/skills/react-component-testing.md) |
 | `sonarqube-code-quality-analysis` | `testing-qa` | 10885 | [中文/English](docs/skills/sonarqube-code-quality-analysis.md) |
-| `vitest-unit-testing` | `testing-qa` | 16851 | [中文/English](docs/skills/vitest-unit-testing.md) |
+| `vitest-unit-testing` | `testing-qa` | 17375 | [中文/English](docs/skills/vitest-unit-testing.md) |
 | `webapp-testing` | `testing-qa` | 161564 | [中文/English](docs/skills/webapp-testing.md) |
 | `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
 | `argo-cd-gitops-release-review` | `devops-cloud-sre` | 23726 | [中文/English](docs/skills/argo-cd-gitops-release-review.md) |

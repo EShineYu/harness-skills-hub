@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-13T09:35:45.648579+00:00",
+  "generated_at": "2026-11-14T09:36:14.255455+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -928,8 +928,8 @@
       ],
       "source_url": "https://github.com/pytest-dev/pytest",
       "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
-      "stars": 14339,
-      "stars_checked_at": "2026-07-12T17:33:58+08:00",
+      "stars": 14683,
+      "stars_checked_at": "2026-11-14T09:36:14.200651+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -962,8 +962,8 @@
       ],
       "source_url": "https://github.com/pytest-dev/pytest",
       "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
-      "stars": 14325,
-      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "stars": 14683,
+      "stars_checked_at": "2026-11-14T09:36:14.200651+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -996,12 +996,12 @@
       ],
       "source_url": "https://github.com/pytest-dev/pytest",
       "evidence_url": "https://api.github.com/repos/pytest-dev/pytest",
-      "stars": 14345,
+      "stars": 14683,
       "aliases": [
         "pytest-testing",
         "pytest-maintenance"
       ],
-      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "stars_checked_at": "2026-11-14T09:36:14.200651+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1034,12 +1034,12 @@
       ],
       "source_url": "https://github.com/vitest-dev/vitest",
       "evidence_url": "https://api.github.com/repos/vitest-dev/vitest",
-      "stars": 16851,
+      "stars": 17375,
       "aliases": [
         "vitest-testing",
         "typescript-unit-testing"
       ],
-      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "stars_checked_at": "2026-11-14T09:36:14.255455+00:00",
       "clients": [
         "codex",
         "claude-code",

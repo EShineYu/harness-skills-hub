@@ -12,7 +12,7 @@
 cp -R skills/testing-qa/vitest-unit-testing ~/.codex/skills/vitest-unit-testing
 ```
 
-来源证据：`vitest-dev/vitest`，检查时 stars 为 `16851`，时间 `2026-07-17T17:36:54+08:00`。
+来源证据：`vitest-dev/vitest`，检查时 stars 为 `17375`，时间 `2026-11-14T09:36:14.255455+00:00`。
 
 ## English
 
@@ -26,4 +26,19 @@ Install example:
 cp -R skills/testing-qa/vitest-unit-testing ~/.codex/skills/vitest-unit-testing
 ```
 
-Source evidence: `vitest-dev/vitest`, `16851` stars at `2026-07-17T17:36:54+08:00`.
+Source evidence: `vitest-dev/vitest`, `17375` stars at `2026-11-14T09:36:14.255455+00:00`.
+
+## 安装与证据 / Installation and evidence
+
+```bash
+mkdir -p ~/.codex/skills ~/.claude/skills
+cp -R skills/testing-qa/vitest-unit-testing ~/.codex/skills/vitest-unit-testing
+cp -R skills/testing-qa/vitest-unit-testing ~/.claude/skills/vitest-unit-testing
+```
+
+来源 / Source: https://github.com/vitest-dev/vitest
+
+核验 / Evidence: https://api.github.com/repos/vitest-dev/vitest
+
+其他客户端按[客户端安装说明](../../installers/client-install.md)引用规则或上下文；未验证原生发现。
+For other clients, follow the [client install guide](../../installers/client-install.md) for rules/context loading; native discovery is unverified.

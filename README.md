@@ -97,10 +97,10 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `grafana-dashboard-observability-review` | `devops-cloud-sre` | 75882 | [中文/English](docs/skills/grafana-dashboard-observability-review.md) |
 | `github-mcp-server-integration` | `devops-cloud-sre` | 33716 | [中文/English](docs/skills/github-mcp-server-integration.md) |
 | `jaeger-trace-investigation` | `devops-cloud-sre` | 23089 | [中文/English](docs/skills/jaeger-trace-investigation.md) |
-| `helm-chart-release-review` | `devops-cloud-sre` | 30017 | [中文/English](docs/skills/helm-chart-release-review.md) |
+| `helm-chart-release-review` | `devops-cloud-sre` | 30426 | [中文/English](docs/skills/helm-chart-release-review.md) |
 | `jenkins-pipeline-ci-review` | `devops-cloud-sre` | 26387 | [中文/English](docs/skills/jenkins-pipeline-ci-review.md) |
 | `kafka-event-streaming-review` | `devops-cloud-sre` | 33435 | [中文/English](docs/skills/kafka-event-streaming-review.md) |
-| `kubernetes-deployment-review` | `devops-cloud-sre` | 123825 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
+| `kubernetes-deployment-review` | `devops-cloud-sre` | 129079 | [中文/English](docs/skills/kubernetes-deployment-review.md) |
 | `kustomize-manifest-review` | `devops-cloud-sre` | 12130 | [中文/English](docs/skills/kustomize-manifest-review.md) |
 | `loki-log-investigation` | `devops-cloud-sre` | 28642 | [中文/English](docs/skills/loki-log-investigation.md) |
 | `mcp-builder` | `devops-cloud-sre` | 161564 | [中文/English](docs/skills/mcp-builder.md) |
@@ -110,8 +110,8 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pulumi-infrastructure-review` | `devops-cloud-sre` | 25509 | [中文/English](docs/skills/pulumi-infrastructure-review.md) |
 | `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
 | `signoz-observability-investigation` | `devops-cloud-sre` | 31886 | [中文/English](docs/skills/signoz-observability-investigation.md) |
-| `terraform-infrastructure-review` | `devops-cloud-sre` | 49473 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
-| `terraform-plan-review` | `devops-cloud-sre` | 48879 | [中文/English](docs/skills/terraform-plan-review.md) |
+| `terraform-infrastructure-review` | `devops-cloud-sre` | 50238 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
+| `terraform-plan-review` | `devops-cloud-sre` | 50238 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
 | `istio-service-mesh-review` | `devops-cloud-sre` | 38352 | [中文/English](docs/skills/istio-service-mesh-review.md) |
 | `minio-object-storage-review` | `devops-cloud-sre` | 61395 | [中文/English](docs/skills/minio-object-storage-review.md) |

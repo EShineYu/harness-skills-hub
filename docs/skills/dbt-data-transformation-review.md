@@ -12,7 +12,7 @@
 cp -R skills/data-ai-ml/dbt-data-transformation-review ~/.codex/skills/dbt-data-transformation-review
 ```
 
-来源证据：[`dbt-labs/dbt-core`](https://github.com/dbt-labs/dbt-core)，检查时 stars 为 `13544`，时间 `2026-07-30T17:34:54+08:00`；实时证据见 [GitHub API](https://api.github.com/repos/dbt-labs/dbt-core)。
+来源证据：[`dbt-labs/dbt`](https://github.com/dbt-labs/dbt)，检查时 stars 为 `14175`，时间 `2026-11-16T09:31:50.771732+00:00`；实时证据见 [GitHub API](https://api.github.com/repos/dbt-labs/dbt)。
 
 ## English
 
@@ -26,4 +26,6 @@ Install example:
 cp -R skills/data-ai-ml/dbt-data-transformation-review ~/.codex/skills/dbt-data-transformation-review
 ```
 
-Source evidence: [`dbt-labs/dbt-core`](https://github.com/dbt-labs/dbt-core), `13544` stars at `2026-07-30T17:34:54+08:00`; see the [GitHub API](https://api.github.com/repos/dbt-labs/dbt-core) for live evidence.
+Source evidence: [`dbt-labs/dbt`](https://github.com/dbt-labs/dbt), `14175` stars at `2026-11-16T09:31:50.771732+00:00`; see the [GitHub API](https://api.github.com/repos/dbt-labs/dbt) for live evidence.
+
+安装与客户端边界 / Installation and client support: [中文 / English](../../installers/client-install.md)。Codex/Claude Code 使用单目录复制；其他客户端按指南加载规则或上下文，不代表已验证原生发现。 / Copy one folder for Codex/Claude Code; other clients load rules or context as described in the guide, without verified native discovery.

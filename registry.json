@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-15T09:29:10.049786+00:00",
+  "generated_at": "2026-11-16T09:31:50.771732+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -2011,14 +2011,14 @@
         "data-tests",
         "lineage"
       ],
-      "source_url": "https://github.com/dbt-labs/dbt-core",
-      "evidence_url": "https://api.github.com/repos/dbt-labs/dbt-core",
-      "stars": 13544,
+      "source_url": "https://github.com/dbt-labs/dbt",
+      "evidence_url": "https://api.github.com/repos/dbt-labs/dbt",
+      "stars": 14175,
       "aliases": [
         "dbt-project-review",
         "dbt-transformation-review"
       ],
-      "stars_checked_at": "2026-07-30T17:34:54+08:00",
+      "stars_checked_at": "2026-11-16T09:31:50.771732+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2158,8 +2158,8 @@
       ],
       "source_url": "https://github.com/pandas-dev/pandas",
       "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
-      "stars": 49231,
-      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "stars": 50536,
+      "stars_checked_at": "2026-11-16T09:31:50.004542+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2192,12 +2192,12 @@
       ],
       "source_url": "https://github.com/pandas-dev/pandas",
       "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
-      "stars": 49211,
+      "stars": 50536,
       "aliases": [
         "pandas-review",
         "dataframe-analysis-review"
       ],
-      "stars_checked_at": "2026-07-17T17:36:54+08:00",
+      "stars_checked_at": "2026-11-16T09:31:50.004542+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2230,8 +2230,8 @@
       ],
       "source_url": "https://github.com/pandas-dev/pandas",
       "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
-      "stars": 49168,
-      "stars_checked_at": "2026-07-11T17:34:55+08:00",
+      "stars": 50536,
+      "stars_checked_at": "2026-11-16T09:31:50.004542+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2264,12 +2264,12 @@
       ],
       "source_url": "https://github.com/pola-rs/polars",
       "evidence_url": "https://api.github.com/repos/pola-rs/polars",
-      "stars": 39037,
+      "stars": 40346,
       "aliases": [
         "polars-review",
         "polars-performance-review"
       ],
-      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "stars_checked_at": "2026-11-16T09:31:50.011753+00:00",
       "clients": [
         "codex",
         "claude-code",

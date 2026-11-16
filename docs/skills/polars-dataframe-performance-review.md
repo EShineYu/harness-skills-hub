@@ -12,7 +12,7 @@
 cp -R skills/data-ai-ml/polars-dataframe-performance-review ~/.codex/skills/polars-dataframe-performance-review
 ```
 
-来源证据：`pola-rs/polars`，检查时 stars 为 `39037`，时间 `2026-07-18T17:33:04+08:00`。
+来源证据：[`pola-rs/polars`](https://github.com/pola-rs/polars)，检查时 stars 为 `40346`，时间 `2026-11-16T09:31:50.011753+00:00`；实时证据见 [GitHub API](https://api.github.com/repos/pola-rs/polars)。
 
 ## English
 
@@ -26,4 +26,6 @@ Install example:
 cp -R skills/data-ai-ml/polars-dataframe-performance-review ~/.codex/skills/polars-dataframe-performance-review
 ```
 
-Source evidence: `pola-rs/polars`, `39037` stars at `2026-07-18T17:33:04+08:00`.
+Source evidence: [`pola-rs/polars`](https://github.com/pola-rs/polars), `40346` stars at `2026-11-16T09:31:50.011753+00:00`; see the [GitHub API](https://api.github.com/repos/pola-rs/polars) for live evidence.
+
+安装与客户端边界 / Installation and client support: [中文 / English](../../installers/client-install.md)。Codex/Claude Code 使用单目录复制；其他客户端按指南加载规则或上下文，不代表已验证原生发现。 / Copy one folder for Codex/Claude Code; other clients load rules or context as described in the guide, without verified native discovery.

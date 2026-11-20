@@ -1,9 +1,108 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-19T09:36:20.509962+00:00",
+  "generated_at": "2026-11-20T09:31:02.992464+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
+    {
+      "slug": "ripgrep-repository-search",
+      "name": "ripgrep-repository-search",
+      "category": "productivity-automation",
+      "tags": [
+        "ripgrep",
+        "search",
+        "ignore",
+        "cli"
+      ],
+      "source_url": "https://github.com/BurntSushi/ripgrep",
+      "evidence_url": "https://api.github.com/repos/BurntSushi/ripgrep",
+      "stars": 70085,
+      "stars_checked_at": "2026-11-20T09:27:26.700108+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/ripgrep-repository-search",
+        "claude-code": "~/.claude/skills/ripgrep-repository-search"
+      },
+      "skill_path": "skills/productivity-automation/ripgrep-repository-search",
+      "usage_doc": "docs/skills/ripgrep-repository-search.md",
+      "status": "official"
+    },
+    {
+      "slug": "fzf-selection-workflows",
+      "name": "fzf-selection-workflows",
+      "category": "productivity-automation",
+      "tags": [
+        "fzf",
+        "fuzzy-search",
+        "shell",
+        "selection"
+      ],
+      "source_url": "https://github.com/junegunn/fzf",
+      "evidence_url": "https://api.github.com/repos/junegunn/fzf",
+      "stars": 84303,
+      "stars_checked_at": "2026-11-20T09:27:26.409305+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/fzf-selection-workflows",
+        "claude-code": "~/.claude/skills/fzf-selection-workflows"
+      },
+      "skill_path": "skills/productivity-automation/fzf-selection-workflows",
+      "usage_doc": "docs/skills/fzf-selection-workflows.md",
+      "status": "official"
+    },
+    {
+      "slug": "tmux-session-operations",
+      "name": "tmux-session-operations",
+      "category": "productivity-automation",
+      "tags": [
+        "tmux",
+        "terminal",
+        "sessions",
+        "processes"
+      ],
+      "source_url": "https://github.com/tmux/tmux",
+      "evidence_url": "https://api.github.com/repos/tmux/tmux",
+      "stars": 50571,
+      "stars_checked_at": "2026-11-20T09:27:26.576264+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/tmux-session-operations",
+        "claude-code": "~/.claude/skills/tmux-session-operations"
+      },
+      "skill_path": "skills/productivity-automation/tmux-session-operations",
+      "usage_doc": "docs/skills/tmux-session-operations.md",
+      "status": "official"
+    },
     {
       "slug": "oxlint-javascript-linting",
       "name": "oxlint-javascript-linting",

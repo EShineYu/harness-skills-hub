@@ -33,6 +33,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
+| `ripgrep-repository-search` | `productivity-automation` | 70085 | [中文/English](docs/skills/ripgrep-repository-search.md) |
+| `fzf-selection-workflows` | `productivity-automation` | 84303 | [中文/English](docs/skills/fzf-selection-workflows.md) |
+| `tmux-session-operations` | `productivity-automation` | 50571 | [中文/English](docs/skills/tmux-session-operations.md) |
 | `oxlint-javascript-linting` | `software-engineering-development` | 23502 | [中文/English](docs/skills/oxlint-javascript-linting.md) |
 | `tree-sitter-grammar-maintenance` | `software-engineering-development` | 27504 | [中文/English](docs/skills/tree-sitter-grammar-maintenance.md) |
 | `pyo3-python-rust-extension-development` | `software-engineering-development` | 16338 | [中文/English](docs/skills/pyo3-python-rust-extension-development.md) |

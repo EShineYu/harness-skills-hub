@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-20T09:31:02.992464+00:00",
+  "generated_at": "2026-11-21T09:37:00.938766+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -8070,8 +8070,8 @@
       "tags": ["restic", "backup", "recovery", "snapshots", "retention", "disaster-recovery"],
       "source_url": "https://github.com/restic/restic",
       "evidence_url": "https://api.github.com/repos/restic/restic",
-      "stars": 35850,
-      "stars_checked_at": "2026-09-04T17:35:07+08:00",
+      "stars": 37329,
+      "stars_checked_at": "2026-11-21T09:36:07.429907+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/restic-backup-recovery",
@@ -8830,8 +8830,8 @@
       "tags": ["etcd", "distributed-systems", "consensus", "leases", "watches", "backup", "raft"],
       "source_url": "https://github.com/etcd-io/etcd",
       "evidence_url": "https://api.github.com/repos/etcd-io/etcd",
-      "stars": 52282,
-      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "stars": 52644,
+      "stars_checked_at": "2026-11-21T09:36:07.286559+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/etcd-distributed-key-value-operations",
@@ -8849,8 +8849,8 @@
       "tags": ["rclone", "cloud-storage", "sync", "backup", "encryption", "transfers", "mounts"],
       "source_url": "https://github.com/rclone/rclone",
       "evidence_url": "https://api.github.com/repos/rclone/rclone",
-      "stars": 59853,
-      "stars_checked_at": "2026-09-20T17:34:25+08:00",
+      "stars": 61145,
+      "stars_checked_at": "2026-11-21T09:36:07.245152+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/rclone-cloud-data-sync",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-21T09:37:00.938766+00:00",
+  "generated_at": "2026-11-22T09:36:29.362632+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -3296,8 +3296,8 @@
       ],
       "source_url": "https://github.com/OAI/OpenAPI-Specification",
       "evidence_url": "https://api.github.com/repos/OAI/OpenAPI-Specification",
-      "stars": 31098,
-      "stars_checked_at": "2026-07-20T17:34:00+08:00",
+      "stars": 31329,
+      "stars_checked_at": "2026-11-22T09:34:45.394026+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -6032,8 +6032,8 @@
       ],
       "source_url": "https://github.com/swagger-api/swagger-ui",
       "evidence_url": "https://api.github.com/repos/swagger-api/swagger-ui",
-      "stars": 28973,
-      "stars_checked_at": "2026-08-14T17:33:22+08:00",
+      "stars": 29089,
+      "stars_checked_at": "2026-11-22T09:34:45.943338+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -6394,8 +6394,8 @@
       ],
       "source_url": "https://github.com/OpenAPITools/openapi-generator",
       "evidence_url": "https://api.github.com/repos/OpenAPITools/openapi-generator",
-      "stars": 26674,
-      "stars_checked_at": "2026-08-16T17:36:48+08:00",
+      "stars": 26868,
+      "stars_checked_at": "2026-11-22T09:34:45.384811+00:00",
       "clients": [
         "codex",
         "claude-code",

@@ -173,9 +173,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `mermaid-diagram-documentation` | `docs-knowledge` | 89201 | [中文/English](docs/skills/mermaid-diagram-documentation.md) |
 | `mkdocs-documentation-site` | `docs-knowledge` | 22544 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 | `mkdocs-documentation-site-maintenance` | `docs-knowledge` | 22544 | [中文/English](docs/skills/mkdocs-documentation-site-maintenance.md) |
-| `openapi-contract-review` | `docs-knowledge` | 31098 | [中文/English](docs/skills/openapi-contract-review.md) |
-| `openapi-generator-client-development` | `docs-knowledge` | 26674 | [中文/English](docs/skills/openapi-generator-client-development.md) |
-| `swagger-ui-api-documentation` | `docs-knowledge` | 28973 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
+| `openapi-contract-review` | `docs-knowledge` | 31329 | [中文/English](docs/skills/openapi-contract-review.md) |
+| `openapi-generator-client-development` | `docs-knowledge` | 26868 | [中文/English](docs/skills/openapi-generator-client-development.md) |
+| `swagger-ui-api-documentation` | `docs-knowledge` | 29089 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
 | `vitepress-documentation-site` | `docs-knowledge` | 18488 | [中文/English](docs/skills/vitepress-documentation-site.md) |
 | `nextra-documentation-site` | `docs-knowledge` | 13905 | [中文/English](docs/skills/nextra-documentation-site.md) |
 | `chakra-ui-component-implementation` | `product-design` | 40577 | [中文/English](docs/skills/chakra-ui-component-implementation.md) |

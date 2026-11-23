@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-22T09:36:29.362632+00:00",
+  "generated_at": "2026-11-23T09:34:00.647886+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -1055,12 +1055,12 @@
       ],
       "source_url": "https://github.com/grafana/k6",
       "evidence_url": "https://api.github.com/repos/grafana/k6",
-      "stars": 31143,
+      "stars": 32382,
       "aliases": [
         "k6-load-testing",
         "k6-performance-review"
       ],
-      "stars_checked_at": "2026-07-30T17:34:54+08:00",
+      "stars_checked_at": "2026-11-23T09:33:05.248518+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -4772,8 +4772,8 @@
       ],
       "source_url": "https://github.com/locustio/locust",
       "evidence_url": "https://api.github.com/repos/locustio/locust",
-      "stars": 28041,
-      "stars_checked_at": "2026-08-04T17:41:18+08:00",
+      "stars": 28307,
+      "stars_checked_at": "2026-11-23T09:33:05.950926+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -4948,8 +4948,8 @@
       ],
       "source_url": "https://github.com/mswjs/msw",
       "evidence_url": "https://api.github.com/repos/mswjs/msw",
-      "stars": 18111,
-      "stars_checked_at": "2026-08-05T17:35:59+08:00",
+      "stars": 18359,
+      "stars_checked_at": "2026-11-23T09:33:05.216420+00:00",
       "clients": [
         "codex",
         "claude-code",

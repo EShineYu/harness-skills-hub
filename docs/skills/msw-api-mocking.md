@@ -2,32 +2,36 @@
 
 ## 中文
 
-用途：用于设计、审查或调试 Mock Service Worker 的浏览器或 Node 测试处理器，覆盖 REST、GraphQL、错误场景和单测覆盖。
+用途：设计、审查或调试 MSW 浏览器和 Node 测试处理器，覆盖 REST、GraphQL、错误场景和单测覆盖。
 
-适合安装到：Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Continue、Cline、Roo Code、Aider。
-
-安装示例：
+安装：在仓库根目录执行下列命令，按需保留目标客户端对应的复制命令。目标同名目录须不存在；已有安装先比较内容并单独决定如何同步，避免目录嵌套。
 
 ```bash
-cp -R skills/testing-qa/msw-api-mocking ~/.codex/skills/msw-api-mocking
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/testing-qa/msw-api-mocking "$HOME/.codex/skills/msw-api-mocking"
+cp -R skills/testing-qa/msw-api-mocking "$HOME/.claude/skills/msw-api-mocking"
 ```
 
-来源证据：`mswjs/msw`，检查时 stars 为 `18111`，时间 `2026-08-05T17:35:59+08:00`。
+Codex 和 Claude Code 提供单目录复制路径；其他客户端按[客户端安装说明](../../installers/client-install.md)加载受支持的规则或只读上下文，是否原生发现须以实际客户端为准。本轮验证目录复制，未验证客户端发现或真实测试运行。
 
-官方文档：<https://mswjs.io/docs/>
+来源证据：[mswjs/msw](https://github.com/mswjs/msw)，`18359` stars，检查时间 `2026-11-23T09:33:05.216420+00:00`；[GitHub API](https://api.github.com/repos/mswjs/msw)。来源未归档且非 fork；star 数仅用于收录门槛。
+
+官方文档：[使用指南](https://mswjs.io/docs/)。
 
 ## English
 
-Purpose: design, review, or debug Mock Service Worker handlers for browser or Node tests, including REST, GraphQL, error cases, and per-test overrides.
+Purpose: Design, review, or debug MSW browser and Node test handlers, covering REST, GraphQL, errors, and per-test overrides.
 
-Recommended clients: Codex, Claude Code, Cursor, Gemini CLI, Windsurf, Continue, Cline, Roo Code, Aider.
-
-Install example:
+Install from the repository root and keep the copy command for the client you need. The destination skill directory must not exist. Compare an existing installation and decide how to synchronize it separately to avoid nested folders.
 
 ```bash
-cp -R skills/testing-qa/msw-api-mocking ~/.codex/skills/msw-api-mocking
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/testing-qa/msw-api-mocking "$HOME/.codex/skills/msw-api-mocking"
+cp -R skills/testing-qa/msw-api-mocking "$HOME/.claude/skills/msw-api-mocking"
 ```
 
-Source evidence: `mswjs/msw`, `18111` stars at `2026-08-05T17:35:59+08:00`.
+Codex and Claude Code have single-folder copy paths. For other clients, use supported rules or read-only context as described in the [client install guide](../../installers/client-install.md); native discovery depends on the actual client. This audit verifies folder copies, not native discovery or real test execution.
 
-Official documentation: <https://mswjs.io/docs/>
+Source evidence: [mswjs/msw](https://github.com/mswjs/msw), `18359` stars checked at `2026-11-23T09:33:05.216420+00:00`; [GitHub API](https://api.github.com/repos/mswjs/msw). The source is unarchived and not a fork; stars establish inclusion eligibility only.
+
+Official documentation: [usage guide](https://mswjs.io/docs/).

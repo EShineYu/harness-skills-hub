@@ -2,32 +2,36 @@
 
 ## 中文
 
-用途：用于设计、审查或调试 Locust 性能/负载测试，覆盖 HTTP 或其他协议、用户模型、工作负载、指标和分布式运行。
+用途：设计、审查或调试 Locust 负载测试，覆盖用户模型、HTTP 或其他协议、指标和分布式运行。
 
-适合安装到：Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Continue、Cline、Roo Code、Aider。
-
-安装示例：
+安装：在仓库根目录执行下列命令，按需保留目标客户端对应的复制命令。目标同名目录须不存在；已有安装先比较内容并单独决定如何同步，避免目录嵌套。
 
 ```bash
-cp -R skills/testing-qa/locust-load-testing ~/.codex/skills/locust-load-testing
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/testing-qa/locust-load-testing "$HOME/.codex/skills/locust-load-testing"
+cp -R skills/testing-qa/locust-load-testing "$HOME/.claude/skills/locust-load-testing"
 ```
 
-来源证据：`locustio/locust`，检查时 stars 为 `28041`，时间 `2026-08-04T17:41:18+08:00`。
+Codex 和 Claude Code 提供单目录复制路径；其他客户端按[客户端安装说明](../../installers/client-install.md)加载受支持的规则或只读上下文，是否原生发现须以实际客户端为准。本轮验证目录复制，未验证客户端发现或真实测试运行。
 
-官方文档：<https://docs.locust.io/en/stable/>
+来源证据：[locustio/locust](https://github.com/locustio/locust)，`28307` stars，检查时间 `2026-11-23T09:33:05.950926+00:00`；[GitHub API](https://api.github.com/repos/locustio/locust)。来源未归档且非 fork；star 数仅用于收录门槛。
+
+官方文档：[使用指南](https://docs.locust.io/en/stable/)。
 
 ## English
 
-Purpose: use this skill to design, review, or debug Locust performance and load tests for HTTP or other protocols, including user models, workloads, metrics, and distributed runs.
+Purpose: Design, review, or debug Locust load tests, covering user models, HTTP or other protocols, metrics, and distributed runs.
 
-Recommended clients: Codex, Claude Code, Cursor, Gemini CLI, Windsurf, Continue, Cline, Roo Code, Aider.
-
-Install example:
+Install from the repository root and keep the copy command for the client you need. The destination skill directory must not exist. Compare an existing installation and decide how to synchronize it separately to avoid nested folders.
 
 ```bash
-cp -R skills/testing-qa/locust-load-testing ~/.codex/skills/locust-load-testing
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+cp -R skills/testing-qa/locust-load-testing "$HOME/.codex/skills/locust-load-testing"
+cp -R skills/testing-qa/locust-load-testing "$HOME/.claude/skills/locust-load-testing"
 ```
 
-Source evidence: `locustio/locust`, `28041` stars at `2026-08-04T17:41:18+08:00`.
+Codex and Claude Code have single-folder copy paths. For other clients, use supported rules or read-only context as described in the [client install guide](../../installers/client-install.md); native discovery depends on the actual client. This audit verifies folder copies, not native discovery or real test execution.
 
-Official documentation: <https://docs.locust.io/en/stable/>
+Source evidence: [locustio/locust](https://github.com/locustio/locust), `28307` stars checked at `2026-11-23T09:33:05.950926+00:00`; [GitHub API](https://api.github.com/repos/locustio/locust). The source is unarchived and not a fork; stars establish inclusion eligibility only.
+
+Official documentation: [usage guide](https://docs.locust.io/en/stable/).

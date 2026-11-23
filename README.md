@@ -78,9 +78,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `cypress-e2e-test-maintenance` | `testing-qa` | 50621 | [中文/English](docs/skills/cypress-e2e-test-maintenance.md) |
 | `cypress-e2e-testing` | `testing-qa` | 50680 | [中文/English](docs/skills/cypress-e2e-testing.md) |
 | `jest-unit-test-maintenance` | `testing-qa` | 45454 | [中文/English](docs/skills/jest-unit-test-maintenance.md) |
-| `k6-performance-testing` | `testing-qa` | 31143 | [中文/English](docs/skills/k6-performance-testing.md) |
-| `locust-load-testing` | `testing-qa` | 28041 | [中文/English](docs/skills/locust-load-testing.md) |
-| `msw-api-mocking` | `testing-qa` | 18111 | [中文/English](docs/skills/msw-api-mocking.md) |
+| `k6-performance-testing` | `testing-qa` | 32382 | [中文/English](docs/skills/k6-performance-testing.md) |
+| `locust-load-testing` | `testing-qa` | 28307 | [中文/English](docs/skills/locust-load-testing.md) |
+| `msw-api-mocking` | `testing-qa` | 18359 | [中文/English](docs/skills/msw-api-mocking.md) |
 | `playwright-e2e-verification` | `testing-qa` | 23799 | [中文/English](docs/skills/playwright-e2e-verification.md) |
 | `pytest-python-testing` | `testing-qa` | 14683 | [中文/English](docs/skills/pytest-python-testing.md) |
 | `pytest-test-suite-design` | `testing-qa` | 14683 | [中文/English](docs/skills/pytest-test-suite-design.md) |

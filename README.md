@@ -127,7 +127,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 14175 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
-| `duckdb-analytics-review` | `data-ai-ml` | 42954 | [中文/English](docs/skills/duckdb-analytics-review.md) |
+| `duckdb-analytics-review` | `data-ai-ml` | 43283 | [中文/English](docs/skills/duckdb-analytics-review.md) |
 | `elasticsearch-query-index-review` | `data-ai-ml` | 77638 | [中文/English](docs/skills/elasticsearch-query-index-review.md) |
 | `flink-stream-processing-review` | `data-ai-ml` | 26256 | [中文/English](docs/skills/flink-stream-processing-review.md) |
 | `great-expectations-data-quality` | `data-ai-ml` | 11711 | [中文/English](docs/skills/great-expectations-data-quality.md) |
@@ -137,10 +137,10 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `langfuse-llm-observability` | `data-ai-ml` | 33447 | [中文/English](docs/skills/langfuse-llm-observability.md) |
 | `meilisearch-index-integration` | `data-ai-ml` | 58980 | [中文/English](docs/skills/meilisearch-index-integration.md) |
 | `mlflow-experiment-lifecycle` | `data-ai-ml` | 27512 | [中文/English](docs/skills/mlflow-experiment-lifecycle.md) |
-| `pandas-data-analysis` | `data-ai-ml` | 50536 | [中文/English](docs/skills/pandas-data-analysis.md) |
-| `pandas-data-analysis-review` | `data-ai-ml` | 50536 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
-| `pandas-dataframe-analysis` | `data-ai-ml` | 50536 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |
-| `polars-dataframe-performance-review` | `data-ai-ml` | 40346 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
+| `pandas-data-analysis` | `data-ai-ml` | 50611 | [中文/English](docs/skills/pandas-data-analysis.md) |
+| `pandas-data-analysis-review` | `data-ai-ml` | 50611 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
+| `pandas-dataframe-analysis` | `data-ai-ml` | 50611 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |
+| `polars-dataframe-performance-review` | `data-ai-ml` | 40467 | [中文/English](docs/skills/polars-dataframe-performance-review.md) |
 | `pytorch-model-engineering` | `data-ai-ml` | 102258 | [中文/English](docs/skills/pytorch-model-engineering.md) |
 | `rag-pipeline-evaluation` | `data-ai-ml` | 141902 | [中文/English](docs/skills/rag-pipeline-evaluation.md) |
 | `scikit-learn-model-evaluation` | `data-ai-ml` | 66742 | [中文/English](docs/skills/scikit-learn-model-evaluation.md) |

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-23T09:34:00.647886+00:00",
+  "generated_at": "2026-11-24T09:34:11.646390+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -2359,8 +2359,8 @@
       ],
       "source_url": "https://github.com/pandas-dev/pandas",
       "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
-      "stars": 50536,
-      "stars_checked_at": "2026-11-16T09:31:50.004542+00:00",
+      "stars": 50611,
+      "stars_checked_at": "2026-11-24T09:33:02.371995+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2393,12 +2393,12 @@
       ],
       "source_url": "https://github.com/pandas-dev/pandas",
       "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
-      "stars": 50536,
+      "stars": 50611,
       "aliases": [
         "pandas-review",
         "dataframe-analysis-review"
       ],
-      "stars_checked_at": "2026-11-16T09:31:50.004542+00:00",
+      "stars_checked_at": "2026-11-24T09:33:02.371995+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2431,8 +2431,8 @@
       ],
       "source_url": "https://github.com/pandas-dev/pandas",
       "evidence_url": "https://api.github.com/repos/pandas-dev/pandas",
-      "stars": 50536,
-      "stars_checked_at": "2026-11-16T09:31:50.004542+00:00",
+      "stars": 50611,
+      "stars_checked_at": "2026-11-24T09:33:02.371995+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2465,12 +2465,12 @@
       ],
       "source_url": "https://github.com/pola-rs/polars",
       "evidence_url": "https://api.github.com/repos/pola-rs/polars",
-      "stars": 40346,
+      "stars": 40467,
       "aliases": [
         "polars-review",
         "polars-performance-review"
       ],
-      "stars_checked_at": "2026-11-16T09:31:50.011753+00:00",
+      "stars_checked_at": "2026-11-24T09:33:01.265006+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -4842,8 +4842,8 @@
       ],
       "source_url": "https://github.com/duckdb/duckdb",
       "evidence_url": "https://api.github.com/repos/duckdb/duckdb",
-      "stars": 42954,
-      "stars_checked_at": "2026-11-10T09:36:55.559729+00:00",
+      "stars": 43283,
+      "stars_checked_at": "2026-11-24T09:33:01.379600+00:00",
       "clients": [
         "codex",
         "claude-code",

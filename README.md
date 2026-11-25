@@ -152,17 +152,17 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `litellm-llm-gateway-operations` | `data-ai-ml` | 56982 | [中文/English](docs/skills/litellm-llm-gateway-operations.md) |
 | `qdrant-vector-search-review` | `data-ai-ml` | 34135 | [中文/English](docs/skills/qdrant-vector-search-review.md) |
 | `dockerfile-container-hardening` | `security` | 12522 | [中文/English](docs/skills/dockerfile-container-hardening.md) |
-| `gitleaks-secret-scanning` | `security` | 31155 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
+| `gitleaks-secret-scanning` | `security` | 31324 | [中文/English](docs/skills/gitleaks-secret-scanning.md) |
 | `keycloak-identity-access-management` | `security` | 36177 | [中文/English](docs/skills/keycloak-identity-access-management.md) |
 | `owasp-secure-code-review` | `security` | 32811 | [中文/English](docs/skills/owasp-secure-code-review.md) |
 | `opa-policy-as-code-review` | `security` | 12023 | [中文/English](docs/skills/opa-policy-as-code-review.md) |
 | `security-threat-modeling` | `security` | 23799 | [中文/English](docs/skills/security-threat-modeling.md) |
-| `semgrep-code-security-review` | `security` | 17794 | [中文/English](docs/skills/semgrep-code-security-review.md) |
-| `semgrep-security-scanning` | `security` | 17794 | [中文/English](docs/skills/semgrep-security-scanning.md) |
+| `semgrep-code-security-review` | `security` | 17934 | [中文/English](docs/skills/semgrep-code-security-review.md) |
+| `semgrep-security-scanning` | `security` | 17934 | [中文/English](docs/skills/semgrep-security-scanning.md) |
 | `supabase-rls-policy-review` | `security` | 106144 | [中文/English](docs/skills/supabase-rls-policy-review.md) |
 | `supabase-rls-security-review` | `security` | 106632 | [中文/English](docs/skills/supabase-rls-security-review.md) |
-| `trivy-security-scan` | `security` | 39495 | [中文/English](docs/skills/trivy-security-scan.md) |
-| `trivy-vulnerability-scanning` | `security` | 39495 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
+| `trivy-security-scan` | `security` | 39716 | [中文/English](docs/skills/trivy-security-scan.md) |
+| `trivy-vulnerability-scanning` | `security` | 39716 | [中文/English](docs/skills/trivy-vulnerability-scanning.md) |
 | `vault-secrets-operations` | `security` | 36108 | [中文/English](docs/skills/vault-secrets-operations.md) |
 | `zaproxy-web-security-scanning` | `security` | 15565 | [中文/English](docs/skills/zaproxy-web-security-scanning.md) |
 | `astro-content-site-maintenance` | `docs-knowledge` | 61436 | [中文/English](docs/skills/astro-content-site-maintenance.md) |
@@ -424,7 +424,7 @@ The machine-readable index lives in [registry.json](registry.json).
 
 ## 候选观察 / Candidate Observations
 
-最新观察 / Latest observation: [2026-11-19](candidates/2026-11-19.md).
+最新观察 / Latest observation: [2026-11-25](candidates/2026-11-25.md).
 
 未达 10K stars 门槛的候选仅记录在观察区，不能作为正式可安装 skill。
 

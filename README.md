@@ -180,11 +180,11 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `nextra-documentation-site` | `docs-knowledge` | 13905 | [中文/English](docs/skills/nextra-documentation-site.md) |
 | `chakra-ui-component-implementation` | `product-design` | 40577 | [中文/English](docs/skills/chakra-ui-component-implementation.md) |
 | `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
-| `radix-ui-accessible-component-review` | `product-design` | 19514 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
+| `radix-ui-accessible-component-review` | `product-design` | 19583 | [中文/English](docs/skills/radix-ui-accessible-component-review.md) |
 | `react-accessibility-performance-review` | `product-design` | 246569 | [中文/English](docs/skills/react-accessibility-performance-review.md) |
-| `shadcn-ui-component-review` | `product-design` | 128382 | [中文/English](docs/skills/shadcn-ui-component-review.md) |
-| `shadcn-ui-component-workflow` | `product-design` | 128382 | [中文/English](docs/skills/shadcn-ui-component-workflow.md) |
-| `storybook-component-workflow` | `product-design` | 91601 | [中文/English](docs/skills/storybook-component-workflow.md) |
+| `shadcn-ui-component-review` | `product-design` | 129129 | [中文/English](docs/skills/shadcn-ui-component-review.md) |
+| `shadcn-ui-component-workflow` | `product-design` | 129129 | [中文/English](docs/skills/shadcn-ui-component-workflow.md) |
+| `storybook-component-workflow` | `product-design` | 91728 | [中文/English](docs/skills/storybook-component-workflow.md) |
 | `tailwind-design-system-review` | `product-design` | 95910 | [中文/English](docs/skills/tailwind-design-system-review.md) |
 | `tailwind-responsive-ui` | `product-design` | 95999 | [中文/English](docs/skills/tailwind-responsive-ui.md) |
 | `tailwind-responsive-ui-review` | `product-design` | 95962 | [中文/English](docs/skills/tailwind-responsive-ui-review.md) |

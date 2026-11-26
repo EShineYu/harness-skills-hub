@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-25T09:31:34.031106+00:00",
+  "generated_at": "2026-11-26T09:37:12.802913+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -3331,8 +3331,8 @@
       ],
       "source_url": "https://github.com/radix-ui/primitives",
       "evidence_url": "https://api.github.com/repos/radix-ui/primitives",
-      "stars": 19514,
-      "stars_checked_at": "2026-11-17T09:28:44.670849+00:00",
+      "stars": 19583,
+      "stars_checked_at": "2026-11-26T09:35:58.381204+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -3407,8 +3407,8 @@
       ],
       "source_url": "https://github.com/shadcn-ui/ui",
       "evidence_url": "https://api.github.com/repos/shadcn-ui/ui",
-      "stars": 128382,
-      "stars_checked_at": "2026-11-17T09:28:44.516085+00:00",
+      "stars": 129129,
+      "stars_checked_at": "2026-11-26T09:35:57.869547+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -3445,8 +3445,8 @@
       ],
       "source_url": "https://github.com/shadcn-ui/ui",
       "evidence_url": "https://api.github.com/repos/shadcn-ui/ui",
-      "stars": 128382,
-      "stars_checked_at": "2026-11-17T09:28:44.516085+00:00",
+      "stars": 129129,
+      "stars_checked_at": "2026-11-26T09:35:57.869547+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -3483,8 +3483,8 @@
       ],
       "source_url": "https://github.com/storybookjs/storybook",
       "evidence_url": "https://api.github.com/repos/storybookjs/storybook",
-      "stars": 91601,
-      "stars_checked_at": "2026-11-17T09:28:45.103472+00:00",
+      "stars": 91728,
+      "stars_checked_at": "2026-11-26T09:35:57.962464+00:00",
       "clients": [
         "codex",
         "claude-code",

@@ -89,7 +89,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `sonarqube-code-quality-analysis` | `testing-qa` | 10885 | [中文/English](docs/skills/sonarqube-code-quality-analysis.md) |
 | `vitest-unit-testing` | `testing-qa` | 17375 | [中文/English](docs/skills/vitest-unit-testing.md) |
 | `webapp-testing` | `testing-qa` | 161564 | [中文/English](docs/skills/webapp-testing.md) |
-| `ansible-playbook-review` | `devops-cloud-sre` | 69626 | [中文/English](docs/skills/ansible-playbook-review.md) |
+| `ansible-playbook-review` | `devops-cloud-sre` | 71666 | [中文/English](docs/skills/ansible-playbook-review.md) |
 | `argo-cd-gitops-release-review` | `devops-cloud-sre` | 23726 | [中文/English](docs/skills/argo-cd-gitops-release-review.md) |
 | `caddy-web-server-configuration` | `devops-cloud-sre` | 74874 | [中文/English](docs/skills/caddy-web-server-configuration.md) |
 | `docker-compose-environment-review` | `devops-cloud-sre` | 37788 | [中文/English](docs/skills/docker-compose-environment-review.md) |
@@ -116,8 +116,8 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `pulumi-infrastructure-review` | `devops-cloud-sre` | 25509 | [中文/English](docs/skills/pulumi-infrastructure-review.md) |
 | `sentry-error-monitoring-triage` | `devops-cloud-sre` | 44373 | [中文/English](docs/skills/sentry-error-monitoring-triage.md) |
 | `signoz-observability-investigation` | `devops-cloud-sre` | 31886 | [中文/English](docs/skills/signoz-observability-investigation.md) |
-| `terraform-infrastructure-review` | `devops-cloud-sre` | 50238 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
-| `terraform-plan-review` | `devops-cloud-sre` | 50238 | [中文/English](docs/skills/terraform-plan-review.md) |
+| `terraform-infrastructure-review` | `devops-cloud-sre` | 50357 | [中文/English](docs/skills/terraform-infrastructure-review.md) |
+| `terraform-plan-review` | `devops-cloud-sre` | 50357 | [中文/English](docs/skills/terraform-plan-review.md) |
 | `turborepo-monorepo-build-review` | `devops-cloud-sre` | 30768 | [中文/English](docs/skills/turborepo-monorepo-build-review.md) |
 | `istio-service-mesh-review` | `devops-cloud-sre` | 38352 | [中文/English](docs/skills/istio-service-mesh-review.md) |
 | `minio-object-storage-review` | `devops-cloud-sre` | 61395 | [中文/English](docs/skills/minio-object-storage-review.md) |
@@ -191,7 +191,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `tailwind-ui-implementation` | `product-design` | 95994 | [中文/English](docs/skills/tailwind-ui-implementation.md) |
 | `tailwindcss-ui-styling` | `product-design` | 95954 | [中文/English](docs/skills/tailwindcss-ui-styling.md) |
 | `ant-design-component-system` | `product-design` | 99141 | [中文/English](docs/skills/ant-design-component-system.md) |
-| `ansible-automation-review` | `productivity-automation` | 69656 | [中文/English](docs/skills/ansible-automation-review.md) |
+| `ansible-automation-review` | `productivity-automation` | 71666 | [中文/English](docs/skills/ansible-automation-review.md) |
 | `bazel-build-system-workflow` | `productivity-automation` | 25731 | [中文/English](docs/skills/bazel-build-system-workflow.md) |
 | `bun-runtime-tooling-review` | `productivity-automation` | 95128 | [中文/English](docs/skills/bun-runtime-tooling-review.md) |
 | `dependency-renovation-review` | `productivity-automation` | 22020 | [中文/English](docs/skills/dependency-renovation-review.md) |

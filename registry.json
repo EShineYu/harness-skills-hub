@@ -1306,12 +1306,12 @@
       ],
       "source_url": "https://github.com/ansible/ansible",
       "evidence_url": "https://api.github.com/repos/ansible/ansible",
-      "stars": 69626,
+      "stars": 71666,
       "aliases": [
         "ansible-review",
         "playbook-review"
       ],
-      "stars_checked_at": "2026-07-18T17:33:04+08:00",
+      "stars_checked_at": "2026-11-27T09:31:06.939926+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -1986,8 +1986,8 @@
       ],
       "source_url": "https://github.com/hashicorp/terraform",
       "evidence_url": "https://api.github.com/repos/hashicorp/terraform",
-      "stars": 50238,
-      "stars_checked_at": "2026-11-15T09:29:10.049786+00:00",
+      "stars": 50357,
+      "stars_checked_at": "2026-11-27T09:31:06.848760+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -2024,8 +2024,8 @@
       ],
       "source_url": "https://github.com/hashicorp/terraform",
       "evidence_url": "https://api.github.com/repos/hashicorp/terraform",
-      "stars": 50238,
-      "stars_checked_at": "2026-11-15T09:29:10.049786+00:00",
+      "stars": 50357,
+      "stars_checked_at": "2026-11-27T09:31:06.848760+00:00",
       "clients": [
         "codex",
         "claude-code",
@@ -3691,8 +3691,8 @@
       ],
       "source_url": "https://github.com/ansible/ansible",
       "evidence_url": "https://api.github.com/repos/ansible/ansible",
-      "stars": 69656,
-      "stars_checked_at": "2026-07-13T17:33:37+08:00",
+      "stars": 71666,
+      "stars_checked_at": "2026-11-27T09:31:06.939926+00:00",
       "clients": [
         "codex",
         "claude-code",

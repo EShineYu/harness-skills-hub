@@ -279,7 +279,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `dify-agentic-workflow-development` | `data-ai-ml` | 153979 | [中文/English](docs/skills/dify-agentic-workflow-development.md) |
 | `sops-secrets-management` | `security` | 22973 | [中文/English](docs/skills/sops-secrets-management.md) |
 | `prowler-cloud-security-audit` | `security` | 14722 | [中文/English](docs/skills/prowler-cloud-security-audit.md) |
-| `hurl-http-integration-testing` | `testing-qa` | 19168 | [中文/English](docs/skills/hurl-http-integration-testing.md) |
+| `hurl-http-integration-testing` | `testing-qa` | 19385 | [中文/English](docs/skills/hurl-http-integration-testing.md) |
 | `appwrite-backend-service-development` | `domain-specific` | 57186 | [中文/English](docs/skills/appwrite-backend-service-development.md) |
 | `redux-state-management` | `software-engineering-development` | 61508 | [中文/English](docs/skills/redux-state-management.md) |
 | `dagster-data-asset-orchestration` | `data-ai-ml` | 16082 | [中文/English](docs/skills/dagster-data-asset-orchestration.md) |
@@ -302,7 +302,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `wazuh-security-operations` | `security` | 16766 | [中文/English](docs/skills/wazuh-security-operations.md) |
 | `crowdsec-runtime-protection` | `security` | 14750 | [中文/English](docs/skills/crowdsec-runtime-protection.md) |
 | `mypy-python-type-checking` | `software-engineering-development` | 20624 | [中文/English](docs/skills/mypy-python-type-checking.md) |
-| `mockito-java-unit-testing` | `testing-qa` | 15451 | [中文/English](docs/skills/mockito-java-unit-testing.md) |
+| `mockito-java-unit-testing` | `testing-qa` | 15455 | [中文/English](docs/skills/mockito-java-unit-testing.md) |
 | `firecracker-microvm-operations` | `devops-cloud-sre` | 36563 | [中文/English](docs/skills/firecracker-microvm-operations.md) |
 | `airbyte-data-integration-development` | `data-ai-ml` | 21996 | [中文/English](docs/skills/airbyte-data-integration-development.md) |
 | `grype-vulnerability-scanning` | `security` | 12840 | [中文/English](docs/skills/grype-vulnerability-scanning.md) |
@@ -363,7 +363,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `godot-game-development` | `domain-specific` | 117879 | [中文/English](docs/skills/godot-game-development.md) |
 | `elixir-functional-service-development` | `software-engineering-development` | 26676 | [中文/English](docs/skills/elixir-functional-service-development.md) |
 | `sveltekit-full-stack-development` | `software-engineering-development` | 20829 | [中文/English](docs/skills/sveltekit-full-stack-development.md) |
-| `shellcheck-shell-quality` | `testing-qa` | 40090 | [中文/English](docs/skills/shellcheck-shell-quality.md) |
+| `shellcheck-shell-quality` | `testing-qa` | 40397 | [中文/English](docs/skills/shellcheck-shell-quality.md) |
 | `pyright-type-checking` | `software-engineering-development` | 15666 | [中文/English](docs/skills/pyright-type-checking.md) |
 | `pulsar-event-streaming-operations` | `devops-cloud-sre` | 15341 | [中文/English](docs/skills/pulsar-event-streaming-operations.md) |
 | `pino-nodejs-logging` | `software-engineering-development` | 18230 | [中文/English](docs/skills/pino-nodejs-logging.md) |

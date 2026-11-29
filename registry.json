@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T09:37:12.802913+00:00",
+  "generated_at": "2026-11-29T09:27:47.832758+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -7462,8 +7462,8 @@
       "tags": ["osv-scanner", "dependencies", "vulnerability-management", "sbom", "lockfiles", "triage"],
       "source_url": "https://github.com/google/osv-scanner",
       "evidence_url": "https://api.github.com/repos/google/osv-scanner",
-      "stars": 10939,
-      "stars_checked_at": "2026-08-29T17:34:38+08:00",
+      "stars": 11654,
+      "stars_checked_at": "2026-11-29T09:26:45.631160+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/osv-dependency-vulnerability-triage",
@@ -7728,8 +7728,8 @@
       "tags": ["sops", "secrets", "age", "kms", "pgp", "key-rotation"],
       "source_url": "https://github.com/getsops/sops",
       "evidence_url": "https://api.github.com/repos/getsops/sops",
-      "stars": 22973,
-      "stars_checked_at": "2026-08-31T17:34:40+08:00",
+      "stars": 23898,
+      "stars_checked_at": "2026-11-29T09:26:45.775937+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/sops-secrets-management",
@@ -7861,8 +7861,8 @@
       "tags": ["trufflehog", "secret-scanning", "credential-detection", "git-history", "incident-response", "ci"],
       "source_url": "https://github.com/trufflesecurity/trufflehog",
       "evidence_url": "https://api.github.com/repos/trufflesecurity/trufflehog",
-      "stars": 27654,
-      "stars_checked_at": "2026-09-02T17:33:59+08:00",
+      "stars": 29788,
+      "stars_checked_at": "2026-11-29T09:26:45.767438+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/trufflehog-secret-detection",

@@ -263,7 +263,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `apache-superset-data-exploration` | `data-ai-ml` | 74505 | [中文/English](docs/skills/apache-superset-data-exploration.md) |
 | `ast-grep-structural-refactor` | `software-engineering-development` | 15687 | [中文/English](docs/skills/ast-grep-structural-refactor.md) |
 | `fastmcp-server-development` | `software-engineering-development` | 27430 | [中文/English](docs/skills/fastmcp-server-development.md) |
-| `osv-dependency-vulnerability-triage` | `security` | 10939 | [中文/English](docs/skills/osv-dependency-vulnerability-triage.md) |
+| `osv-dependency-vulnerability-triage` | `security` | 11654 | [中文/English](docs/skills/osv-dependency-vulnerability-triage.md) |
 | `just-task-automation` | `productivity-automation` | 35534 | [中文/English](docs/skills/just-task-automation.md) |
 | `mdbook-technical-documentation` | `docs-knowledge` | 22104 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
 | `react-flow-diagram-development` | `product-design` | 38191 | [中文/English](docs/skills/react-flow-diagram-development.md) |
@@ -277,14 +277,14 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `opencode-agent-workflow` | `software-engineering-development` | 202469 | [中文/English](docs/skills/opencode-agent-workflow.md) |
 | `openhands-agent-workflow` | `software-engineering-development` | 85727 | [中文/English](docs/skills/openhands-agent-workflow.md) |
 | `dify-agentic-workflow-development` | `data-ai-ml` | 153979 | [中文/English](docs/skills/dify-agentic-workflow-development.md) |
-| `sops-secrets-management` | `security` | 22973 | [中文/English](docs/skills/sops-secrets-management.md) |
+| `sops-secrets-management` | `security` | 23898 | [中文/English](docs/skills/sops-secrets-management.md) |
 | `prowler-cloud-security-audit` | `security` | 14722 | [中文/English](docs/skills/prowler-cloud-security-audit.md) |
 | `hurl-http-integration-testing` | `testing-qa` | 19385 | [中文/English](docs/skills/hurl-http-integration-testing.md) |
 | `appwrite-backend-service-development` | `domain-specific` | 57186 | [中文/English](docs/skills/appwrite-backend-service-development.md) |
 | `redux-state-management` | `software-engineering-development` | 61508 | [中文/English](docs/skills/redux-state-management.md) |
 | `dagster-data-asset-orchestration` | `data-ai-ml` | 16082 | [中文/English](docs/skills/dagster-data-asset-orchestration.md) |
 | `streamlit-data-app-development` | `data-ai-ml` | 45662 | [中文/English](docs/skills/streamlit-data-app-development.md) |
-| `trufflehog-secret-detection` | `security` | 27654 | [中文/English](docs/skills/trufflehog-secret-detection.md) |
+| `trufflehog-secret-detection` | `security` | 29788 | [中文/English](docs/skills/trufflehog-secret-detection.md) |
 | `pocketbase-backend-development` | `domain-specific` | 60920 | [中文/English](docs/skills/pocketbase-backend-development.md) |
 | `typst-technical-document-authoring` | `docs-knowledge` | 55796 | [中文/English](docs/skills/typst-technical-document-authoring.md) |
 | `kubernetes-certificate-lifecycle` | `devops-cloud-sre` | 14060 | [中文/English](docs/skills/kubernetes-certificate-lifecycle.md) |

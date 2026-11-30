@@ -170,7 +170,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `docusaurus-docs-site-maintenance` | `docs-knowledge` | 66716 | [中文/English](docs/skills/docusaurus-docs-site-maintenance.md) |
 | `graphql-api-schema-review` | `docs-knowledge` | 14581 | [中文/English](docs/skills/graphql-api-schema-review.md) |
 | `markitdown-document-conversion` | `docs-knowledge` | 173058 | [中文/English](docs/skills/markitdown-document-conversion.md) |
-| `mermaid-diagram-documentation` | `docs-knowledge` | 89201 | [中文/English](docs/skills/mermaid-diagram-documentation.md) |
+| `mermaid-diagram-documentation` | `docs-knowledge` | 91312 | [中文/English](docs/skills/mermaid-diagram-documentation.md) |
 | `mkdocs-documentation-site` | `docs-knowledge` | 22544 | [中文/English](docs/skills/mkdocs-documentation-site.md) |
 | `mkdocs-documentation-site-maintenance` | `docs-knowledge` | 22544 | [中文/English](docs/skills/mkdocs-documentation-site-maintenance.md) |
 | `openapi-contract-review` | `docs-knowledge` | 31329 | [中文/English](docs/skills/openapi-contract-review.md) |
@@ -265,7 +265,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `fastmcp-server-development` | `software-engineering-development` | 27430 | [中文/English](docs/skills/fastmcp-server-development.md) |
 | `osv-dependency-vulnerability-triage` | `security` | 11654 | [中文/English](docs/skills/osv-dependency-vulnerability-triage.md) |
 | `just-task-automation` | `productivity-automation` | 35534 | [中文/English](docs/skills/just-task-automation.md) |
-| `mdbook-technical-documentation` | `docs-knowledge` | 22104 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
+| `mdbook-technical-documentation` | `docs-knowledge` | 22337 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
 | `react-flow-diagram-development` | `product-design` | 38191 | [中文/English](docs/skills/react-flow-diagram-development.md) |
 | `uptime-kuma-service-monitoring` | `devops-cloud-sre` | 90763 | [中文/English](docs/skills/uptime-kuma-service-monitoring.md) |
 | `tldraw-infinite-canvas-development` | `product-design` | 50035 | [中文/English](docs/skills/tldraw-infinite-canvas-development.md) |
@@ -315,7 +315,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `changesets-release-versioning` | `productivity-automation` | 12380 | [中文/English](docs/skills/changesets-release-versioning.md) |
 | `codeql-code-security-analysis` | `security` | 10083 | [中文/English](docs/skills/codeql-code-security-analysis.md) |
 | `openobserve-observability-investigation` | `devops-cloud-sre` | 21765 | [中文/English](docs/skills/openobserve-observability-investigation.md) |
-| `hugo-documentation-site` | `docs-knowledge` | 89810 | [中文/English](docs/skills/hugo-documentation-site.md) |
+| `hugo-documentation-site` | `docs-knowledge` | 90603 | [中文/English](docs/skills/hugo-documentation-site.md) |
 | `googletest-cpp-testing` | `testing-qa` | 39519 | [中文/English](docs/skills/googletest-cpp-testing.md) |
 | `envoy-proxy-configuration-review` | `devops-cloud-sre` | 28918 | [中文/English](docs/skills/envoy-proxy-configuration-review.md) |
 | `vscode-extension-development` | `software-engineering-development` | 192495 | [中文/English](docs/skills/vscode-extension-development.md) |

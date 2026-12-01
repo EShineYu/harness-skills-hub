@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T09:36:34.991945+00:00",
+  "generated_at": "2026-12-01T09:33:45.398470+00:00",
 
   "minimum_source_stars": 10000,
   "skills": [
@@ -10278,6 +10278,105 @@
       },
       "skill_path": "skills/testing-qa/sqlfluff-sql-linting",
       "usage_doc": "docs/skills/sqlfluff-sql-linting.md",
+      "status": "official"
+    },
+    {
+      "slug": "jujutsu-change-management",
+      "name": "jujutsu-change-management",
+      "category": "software-engineering-development",
+      "tags": [
+        "jujutsu",
+        "jj",
+        "version-control",
+        "git"
+      ],
+      "source_url": "https://github.com/jj-vcs/jj",
+      "evidence_url": "https://api.github.com/repos/jj-vcs/jj",
+      "stars": 32708,
+      "stars_checked_at": "2026-12-01T09:31:08.270590+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/jujutsu-change-management",
+        "claude-code": "~/.claude/skills/jujutsu-change-management"
+      },
+      "skill_path": "skills/software-engineering-development/jujutsu-change-management",
+      "usage_doc": "docs/skills/jujutsu-change-management.md",
+      "status": "official"
+    },
+    {
+      "slug": "difftastic-structural-diff-review",
+      "name": "difftastic-structural-diff-review",
+      "category": "software-engineering-development",
+      "tags": [
+        "difftastic",
+        "diff",
+        "code-review",
+        "syntax"
+      ],
+      "source_url": "https://github.com/Wilfred/difftastic",
+      "evidence_url": "https://api.github.com/repos/Wilfred/difftastic",
+      "stars": 26304,
+      "stars_checked_at": "2026-12-01T09:31:08.150008+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/difftastic-structural-diff-review",
+        "claude-code": "~/.claude/skills/difftastic-structural-diff-review"
+      },
+      "skill_path": "skills/software-engineering-development/difftastic-structural-diff-review",
+      "usage_doc": "docs/skills/difftastic-structural-diff-review.md",
+      "status": "official"
+    },
+    {
+      "slug": "git-cliff-changelog-generation",
+      "name": "git-cliff-changelog-generation",
+      "category": "productivity-automation",
+      "tags": [
+        "git-cliff",
+        "changelog",
+        "conventional-commits",
+        "release-notes"
+      ],
+      "source_url": "https://github.com/orhun/git-cliff",
+      "evidence_url": "https://api.github.com/repos/orhun/git-cliff",
+      "stars": 12443,
+      "stars_checked_at": "2026-12-01T09:31:08.177933+00:00",
+      "clients": [
+        "codex",
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "cline",
+        "roo-code",
+        "continue",
+        "windsurf",
+        "aider"
+      ],
+      "install_paths": {
+        "codex": "~/.codex/skills/git-cliff-changelog-generation",
+        "claude-code": "~/.claude/skills/git-cliff-changelog-generation"
+      },
+      "skill_path": "skills/productivity-automation/git-cliff-changelog-generation",
+      "usage_doc": "docs/skills/git-cliff-changelog-generation.md",
       "status": "official"
     }
   ]

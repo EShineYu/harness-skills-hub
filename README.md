@@ -33,6 +33,9 @@ High-quality, auditable, on-demand installable AI agent skills.
 
 | Skill | Category | Source stars | Usage |
 | --- | --- | ---: | --- |
+| `jujutsu-change-management` | `software-engineering-development` | 32708 | [中文/English](docs/skills/jujutsu-change-management.md) |
+| `difftastic-structural-diff-review` | `software-engineering-development` | 26304 | [中文/English](docs/skills/difftastic-structural-diff-review.md) |
+| `git-cliff-changelog-generation` | `productivity-automation` | 12443 | [中文/English](docs/skills/git-cliff-changelog-generation.md) |
 | `ripgrep-repository-search` | `productivity-automation` | 70085 | [中文/English](docs/skills/ripgrep-repository-search.md) |
 | `fzf-selection-workflows` | `productivity-automation` | 84303 | [中文/English](docs/skills/fzf-selection-workflows.md) |
 | `tmux-session-operations` | `productivity-automation` | 50571 | [中文/English](docs/skills/tmux-session-operations.md) |

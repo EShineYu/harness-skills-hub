@@ -7538,8 +7538,8 @@
       "tags": ["uptime-kuma", "monitoring", "status-page", "incident-response", "alerting", "synthetic-monitoring"],
       "source_url": "https://github.com/louislam/uptime-kuma",
       "evidence_url": "https://api.github.com/repos/louislam/uptime-kuma",
-      "stars": 90763,
-      "stars_checked_at": "2026-08-30T17:35:38+08:00",
+      "stars": 95115,
+      "stars_checked_at": "2026-12-02T09:29:36.276160+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/uptime-kuma-service-monitoring",
@@ -8070,8 +8070,8 @@
       "tags": ["restic", "backup", "recovery", "snapshots", "retention", "disaster-recovery"],
       "source_url": "https://github.com/restic/restic",
       "evidence_url": "https://api.github.com/repos/restic/restic",
-      "stars": 37329,
-      "stars_checked_at": "2026-11-21T09:36:07.429907+00:00",
+      "stars": 37616,
+      "stars_checked_at": "2026-12-02T09:29:35.784320+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/restic-backup-recovery",
@@ -8849,8 +8849,8 @@
       "tags": ["rclone", "cloud-storage", "sync", "backup", "encryption", "transfers", "mounts"],
       "source_url": "https://github.com/rclone/rclone",
       "evidence_url": "https://api.github.com/repos/rclone/rclone",
-      "stars": 61145,
-      "stars_checked_at": "2026-11-21T09:36:07.245152+00:00",
+      "stars": 61455,
+      "stars_checked_at": "2026-12-02T09:29:34.997379+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/rclone-cloud-data-sync",

@@ -6,15 +6,19 @@
 
 推荐客户端：Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Continue、Cline、Roo Code、Aider。
 
-安装示例：
+安装示例：从仓库根目录执行。仅当目标既不是已有路径也不是符号链接时复制；已有安装保持原样，更新时先比较内容。
 
 ```bash
-mkdir -p ~/.codex/skills ~/.claude/skills
-cp -R skills/devops-cloud-sre/rclone-cloud-data-sync ~/.codex/skills/rclone-cloud-data-sync
-cp -R skills/devops-cloud-sre/rclone-cloud-data-sync ~/.claude/skills/rclone-cloud-data-sync
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+if [ ! -e "$HOME/.codex/skills/rclone-cloud-data-sync" ] && [ ! -L "$HOME/.codex/skills/rclone-cloud-data-sync" ]; then
+  cp -R skills/devops-cloud-sre/rclone-cloud-data-sync "$HOME/.codex/skills/rclone-cloud-data-sync"
+fi
+if [ ! -e "$HOME/.claude/skills/rclone-cloud-data-sync" ] && [ ! -L "$HOME/.claude/skills/rclone-cloud-data-sync" ]; then
+  cp -R skills/devops-cloud-sre/rclone-cloud-data-sync "$HOME/.claude/skills/rclone-cloud-data-sync"
+fi
 ```
 
-来源证据：[`rclone/rclone`](https://github.com/rclone/rclone)，检查时 stars 为 `61145`，时间 `2026-11-21T09:36:07.245152+00:00`；实时证据见 [GitHub API](https://api.github.com/repos/rclone/rclone)。
+来源证据：[`rclone/rclone`](https://github.com/rclone/rclone)，检查时 stars 为 `61455`，时间 `2026-12-02T09:29:34.997379+00:00`；实时证据见 [GitHub API](https://api.github.com/repos/rclone/rclone)。
 
 官方文档：[rclone documentation](https://rclone.org/docs/)。
 
@@ -26,15 +30,19 @@ Purpose: design, review, debug, and operate rclone transfers, syncs, mounts, fil
 
 Recommended clients: Codex, Claude Code, Cursor, Gemini CLI, Windsurf, Continue, Cline, Roo Code, and Aider.
 
-Install example:
+Install example: Run from the repository root. Copy only when the destination is neither an existing path nor a symlink; existing installations are preserved, so compare contents before updating.
 
 ```bash
-mkdir -p ~/.codex/skills ~/.claude/skills
-cp -R skills/devops-cloud-sre/rclone-cloud-data-sync ~/.codex/skills/rclone-cloud-data-sync
-cp -R skills/devops-cloud-sre/rclone-cloud-data-sync ~/.claude/skills/rclone-cloud-data-sync
+mkdir -p "$HOME/.codex/skills" "$HOME/.claude/skills"
+if [ ! -e "$HOME/.codex/skills/rclone-cloud-data-sync" ] && [ ! -L "$HOME/.codex/skills/rclone-cloud-data-sync" ]; then
+  cp -R skills/devops-cloud-sre/rclone-cloud-data-sync "$HOME/.codex/skills/rclone-cloud-data-sync"
+fi
+if [ ! -e "$HOME/.claude/skills/rclone-cloud-data-sync" ] && [ ! -L "$HOME/.claude/skills/rclone-cloud-data-sync" ]; then
+  cp -R skills/devops-cloud-sre/rclone-cloud-data-sync "$HOME/.claude/skills/rclone-cloud-data-sync"
+fi
 ```
 
-Source evidence: [`rclone/rclone`](https://github.com/rclone/rclone), with `61145` stars at `2026-11-21T09:36:07.245152+00:00`; live evidence is available from the [GitHub API](https://api.github.com/repos/rclone/rclone).
+Source evidence: [`rclone/rclone`](https://github.com/rclone/rclone), with `61455` stars at `2026-12-02T09:29:34.997379+00:00`; live evidence is available from the [GitHub API](https://api.github.com/repos/rclone/rclone).
 
 Official documentation: [rclone documentation](https://rclone.org/docs/).
 

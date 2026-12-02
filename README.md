@@ -270,7 +270,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `just-task-automation` | `productivity-automation` | 35534 | [中文/English](docs/skills/just-task-automation.md) |
 | `mdbook-technical-documentation` | `docs-knowledge` | 22337 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
 | `react-flow-diagram-development` | `product-design` | 38191 | [中文/English](docs/skills/react-flow-diagram-development.md) |
-| `uptime-kuma-service-monitoring` | `devops-cloud-sre` | 90763 | [中文/English](docs/skills/uptime-kuma-service-monitoring.md) |
+| `uptime-kuma-service-monitoring` | `devops-cloud-sre` | 95115 | [中文/English](docs/skills/uptime-kuma-service-monitoring.md) |
 | `tldraw-infinite-canvas-development` | `product-design` | 50035 | [中文/English](docs/skills/tldraw-infinite-canvas-development.md) |
 | `tailscale-zero-trust-network-access` | `security` | 35791 | [中文/English](docs/skills/tailscale-zero-trust-network-access.md) |
 | `directus-data-platform-development` | `domain-specific` | 37702 | [中文/English](docs/skills/directus-data-platform-development.md) |
@@ -298,7 +298,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `google-workspace-cli-automation` | `productivity-automation` | 30711 | [中文/English](docs/skills/google-workspace-cli-automation.md) |
 | `cognee-agent-memory-engineering` | `data-ai-ml` | 30431 | [中文/English](docs/skills/cognee-agent-memory-engineering.md) |
 | `lazygit-terminal-git-workflow` | `productivity-automation` | 81977 | [中文/English](docs/skills/lazygit-terminal-git-workflow.md) |
-| `restic-backup-recovery` | `devops-cloud-sre` | 37329 | [中文/English](docs/skills/restic-backup-recovery.md) |
+| `restic-backup-recovery` | `devops-cloud-sre` | 37616 | [中文/English](docs/skills/restic-backup-recovery.md) |
 | `k9s-kubernetes-cluster-operations` | `devops-cloud-sre` | 34498 | [中文/English](docs/skills/k9s-kubernetes-cluster-operations.md) |
 | `harbor-artifact-registry-operations` | `devops-cloud-sre` | 29305 | [中文/English](docs/skills/harbor-artifact-registry-operations.md) |
 | `pgvector-postgres-vector-search` | `data-ai-ml` | 22897 | [中文/English](docs/skills/pgvector-postgres-vector-search.md) |
@@ -339,7 +339,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `openbb-financial-data-analysis` | `domain-specific` | 73229 | [中文/English](docs/skills/openbb-financial-data-analysis.md) |
 | `traefik-edge-routing-operations` | `devops-cloud-sre` | 64904 | [中文/English](docs/skills/traefik-edge-routing-operations.md) |
 | `etcd-distributed-key-value-operations` | `devops-cloud-sre` | 52644 | [中文/English](docs/skills/etcd-distributed-key-value-operations.md) |
-| `rclone-cloud-data-sync` | `devops-cloud-sre` | 61145 | [中文/English](docs/skills/rclone-cloud-data-sync.md) |
+| `rclone-cloud-data-sync` | `devops-cloud-sre` | 61455 | [中文/English](docs/skills/rclone-cloud-data-sync.md) |
 | `podman-container-operations` | `devops-cloud-sre` | 32898 | [中文/English](docs/skills/podman-container-operations.md) |
 | `influxdb-timeseries-engineering` | `data-ai-ml` | 31747 | [中文/English](docs/skills/influxdb-timeseries-engineering.md) |
 | `cockroachdb-distributed-sql-design` | `domain-specific` | 32476 | [中文/English](docs/skills/cockroachdb-distributed-sql-design.md) |

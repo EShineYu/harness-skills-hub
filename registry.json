@@ -6950,8 +6950,8 @@
       "tags": ["bruno", "api-testing", "collections", "assertions", "regression"],
       "source_url": "https://github.com/usebruno/bruno",
       "evidence_url": "https://api.github.com/repos/usebruno/bruno",
-      "stars": 46533,
-      "stars_checked_at": "2026-08-25T17:34:34+08:00",
+      "stars": 48710,
+      "stars_checked_at": "2026-12-03T09:27:50.775913+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/bruno-api-collection-testing",
@@ -7766,8 +7766,8 @@
       "tags": ["hurl", "http", "integration-testing", "contract-testing", "e2e", "api"],
       "source_url": "https://github.com/Orange-OpenSource/hurl",
       "evidence_url": "https://api.github.com/repos/Orange-OpenSource/hurl",
-      "stars": 19385,
-      "stars_checked_at": "2026-11-28T09:35:39.121115+00:00",
+      "stars": 19429,
+      "stars_checked_at": "2026-12-03T09:27:51.260174+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/hurl-http-integration-testing",
@@ -9362,8 +9362,8 @@
       "tags": ["shellcheck", "bash", "posix-shell", "static-analysis", "quoting", "portability", "security"],
       "source_url": "https://github.com/koalaman/shellcheck",
       "evidence_url": "https://api.github.com/repos/koalaman/shellcheck",
-      "stars": 40397,
-      "stars_checked_at": "2026-11-28T09:35:37.852754+00:00",
+      "stars": 40414,
+      "stars_checked_at": "2026-12-03T09:27:50.756895+00:00",
       "clients": ["codex", "claude-code", "cursor", "gemini-cli", "windsurf", "continue", "cline", "roo-code", "aider"],
       "install_paths": {
         "codex": "~/.codex/skills/shellcheck-shell-quality",

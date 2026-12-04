@@ -126,7 +126,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `minio-object-storage-review` | `devops-cloud-sre` | 61395 | [中文/English](docs/skills/minio-object-storage-review.md) |
 | `opentofu-infrastructure-review` | `devops-cloud-sre` | 29791 | [中文/English](docs/skills/opentofu-infrastructure-review.md) |
 | `nix-reproducible-development` | `devops-cloud-sre` | 17550 | [中文/English](docs/skills/nix-reproducible-development.md) |
-| `airflow-dag-pipeline-review` | `data-ai-ml` | 46209 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
+| `airflow-dag-pipeline-review` | `data-ai-ml` | 47839 | [中文/English](docs/skills/airflow-dag-pipeline-review.md) |
 | `ai-sdk-application-development` | `data-ai-ml` | 25978 | [中文/English](docs/skills/ai-sdk-application-development.md) |
 | `clickhouse-analytics-schema-review` | `data-ai-ml` | 48830 | [中文/English](docs/skills/clickhouse-analytics-schema-review.md) |
 | `dbt-data-transformation-review` | `data-ai-ml` | 14175 | [中文/English](docs/skills/dbt-data-transformation-review.md) |
@@ -135,11 +135,11 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `flink-stream-processing-review` | `data-ai-ml` | 26256 | [中文/English](docs/skills/flink-stream-processing-review.md) |
 | `great-expectations-data-quality` | `data-ai-ml` | 11711 | [中文/English](docs/skills/great-expectations-data-quality.md) |
 | `huggingface-datasets-pipeline` | `data-ai-ml` | 21830 | [中文/English](docs/skills/huggingface-datasets-pipeline.md) |
-| `jupyter-notebook-reproducibility` | `data-ai-ml` | 13241 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
+| `jupyter-notebook-reproducibility` | `data-ai-ml` | 13497 | [中文/English](docs/skills/jupyter-notebook-reproducibility.md) |
 | `langgraph-agent-workflow-review` | `data-ai-ml` | 38565 | [中文/English](docs/skills/langgraph-agent-workflow-review.md) |
 | `langfuse-llm-observability` | `data-ai-ml` | 33447 | [中文/English](docs/skills/langfuse-llm-observability.md) |
 | `meilisearch-index-integration` | `data-ai-ml` | 58980 | [中文/English](docs/skills/meilisearch-index-integration.md) |
-| `mlflow-experiment-lifecycle` | `data-ai-ml` | 27512 | [中文/English](docs/skills/mlflow-experiment-lifecycle.md) |
+| `mlflow-experiment-lifecycle` | `data-ai-ml` | 29080 | [中文/English](docs/skills/mlflow-experiment-lifecycle.md) |
 | `pandas-data-analysis` | `data-ai-ml` | 50611 | [中文/English](docs/skills/pandas-data-analysis.md) |
 | `pandas-data-analysis-review` | `data-ai-ml` | 50611 | [中文/English](docs/skills/pandas-data-analysis-review.md) |
 | `pandas-dataframe-analysis` | `data-ai-ml` | 50611 | [中文/English](docs/skills/pandas-dataframe-analysis.md) |

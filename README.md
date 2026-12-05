@@ -179,7 +179,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `openapi-contract-review` | `docs-knowledge` | 31329 | [中文/English](docs/skills/openapi-contract-review.md) |
 | `openapi-generator-client-development` | `docs-knowledge` | 26868 | [中文/English](docs/skills/openapi-generator-client-development.md) |
 | `swagger-ui-api-documentation` | `docs-knowledge` | 29089 | [中文/English](docs/skills/swagger-ui-api-documentation.md) |
-| `vitepress-documentation-site` | `docs-knowledge` | 18488 | [中文/English](docs/skills/vitepress-documentation-site.md) |
+| `vitepress-documentation-site` | `docs-knowledge` | 18545 | [中文/English](docs/skills/vitepress-documentation-site.md) |
 | `nextra-documentation-site` | `docs-knowledge` | 13905 | [中文/English](docs/skills/nextra-documentation-site.md) |
 | `chakra-ui-component-implementation` | `product-design` | 40577 | [中文/English](docs/skills/chakra-ui-component-implementation.md) |
 | `mui-component-system` | `product-design` | 98736 | [中文/English](docs/skills/mui-component-system.md) |
@@ -268,7 +268,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `fastmcp-server-development` | `software-engineering-development` | 27430 | [中文/English](docs/skills/fastmcp-server-development.md) |
 | `osv-dependency-vulnerability-triage` | `security` | 11654 | [中文/English](docs/skills/osv-dependency-vulnerability-triage.md) |
 | `just-task-automation` | `productivity-automation` | 35534 | [中文/English](docs/skills/just-task-automation.md) |
-| `mdbook-technical-documentation` | `docs-knowledge` | 22337 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
+| `mdbook-technical-documentation` | `docs-knowledge` | 22348 | [中文/English](docs/skills/mdbook-technical-documentation.md) |
 | `react-flow-diagram-development` | `product-design` | 38191 | [中文/English](docs/skills/react-flow-diagram-development.md) |
 | `uptime-kuma-service-monitoring` | `devops-cloud-sre` | 95115 | [中文/English](docs/skills/uptime-kuma-service-monitoring.md) |
 | `tldraw-infinite-canvas-development` | `product-design` | 50035 | [中文/English](docs/skills/tldraw-infinite-canvas-development.md) |
@@ -276,7 +276,7 @@ High-quality, auditable, on-demand installable AI agent skills.
 | `directus-data-platform-development` | `domain-specific` | 37702 | [中文/English](docs/skills/directus-data-platform-development.md) |
 | `haystack-rag-pipeline-engineering` | `data-ai-ml` | 26362 | [中文/English](docs/skills/haystack-rag-pipeline-engineering.md) |
 | `vllm-inference-serving-operations` | `data-ai-ml` | 90458 | [中文/English](docs/skills/vllm-inference-serving-operations.md) |
-| `docsify-documentation-site` | `docs-knowledge` | 31491 | [中文/English](docs/skills/docsify-documentation-site.md) |
+| `docsify-documentation-site` | `docs-knowledge` | 31624 | [中文/English](docs/skills/docsify-documentation-site.md) |
 | `opencode-agent-workflow` | `software-engineering-development` | 202469 | [中文/English](docs/skills/opencode-agent-workflow.md) |
 | `openhands-agent-workflow` | `software-engineering-development` | 85727 | [中文/English](docs/skills/openhands-agent-workflow.md) |
 | `dify-agentic-workflow-development` | `data-ai-ml` | 153979 | [中文/English](docs/skills/dify-agentic-workflow-development.md) |

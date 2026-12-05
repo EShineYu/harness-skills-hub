@@ -11,11 +11,14 @@
 ```bash
 mkdir -p "$HOME/.codex/skills"
 test ! -e "$HOME/.codex/skills/mdbook-technical-documentation" && test ! -L "$HOME/.codex/skills/mdbook-technical-documentation" && cp -R skills/docs-knowledge/mdbook-technical-documentation "$HOME/.codex/skills/mdbook-technical-documentation"
+```
+
+```bash
 mkdir -p "$HOME/.claude/skills"
 test ! -e "$HOME/.claude/skills/mdbook-technical-documentation" && test ! -L "$HOME/.claude/skills/mdbook-technical-documentation" && cp -R skills/docs-knowledge/mdbook-technical-documentation "$HOME/.claude/skills/mdbook-technical-documentation"
 ```
 
-来源证据：[rust-lang/mdBook](https://github.com/rust-lang/mdBook)，检查时 stars 为 22337，时间 2026-11-30T09:35:20.366457+00:00；实时证据见 [GitHub API](https://api.github.com/repos/rust-lang/mdBook)。
+来源证据：[rust-lang/mdBook](https://github.com/rust-lang/mdBook)，检查时 stars 为 22348，时间 2026-12-05T09:34:03.600464+00:00；实时证据见 [GitHub API](https://api.github.com/repos/rust-lang/mdBook)。
 
 官方文档：[Documentation](https://rust-lang.github.io/mdBook/)。
 
@@ -32,11 +35,14 @@ Install example: run from the repository root with an absent destination (includ
 ```bash
 mkdir -p "$HOME/.codex/skills"
 test ! -e "$HOME/.codex/skills/mdbook-technical-documentation" && test ! -L "$HOME/.codex/skills/mdbook-technical-documentation" && cp -R skills/docs-knowledge/mdbook-technical-documentation "$HOME/.codex/skills/mdbook-technical-documentation"
+```
+
+```bash
 mkdir -p "$HOME/.claude/skills"
 test ! -e "$HOME/.claude/skills/mdbook-technical-documentation" && test ! -L "$HOME/.claude/skills/mdbook-technical-documentation" && cp -R skills/docs-knowledge/mdbook-technical-documentation "$HOME/.claude/skills/mdbook-technical-documentation"
 ```
 
-Source evidence: [rust-lang/mdBook](https://github.com/rust-lang/mdBook), with 22337 stars at 2026-11-30T09:35:20.366457+00:00; live evidence is available from the [GitHub API](https://api.github.com/repos/rust-lang/mdBook).
+Source evidence: [rust-lang/mdBook](https://github.com/rust-lang/mdBook), with 22348 stars at 2026-12-05T09:34:03.600464+00:00; live evidence is available from the [GitHub API](https://api.github.com/repos/rust-lang/mdBook).
 
 Official documentation: [Documentation](https://rust-lang.github.io/mdBook/).
 
